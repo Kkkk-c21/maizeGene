@@ -563,7 +563,7 @@ def parse_args():
     parser.add_argument(
         "--project-root",
         type=Path,
-        default=Path(r"D:\cyq\maizeGene\maize_literature"),
+        default=Path(__file__).resolve().parents[2],
     )
     parser.add_argument("--output-dir", type=Path, default=None)
     parser.add_argument("--max-rows-per-csv", type=int, default=5000)

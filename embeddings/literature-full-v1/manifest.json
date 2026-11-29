@@ -1,0 +1,11 @@
+{
+  "model": "embeddinggemma-300m",
+  "model_sha256": "6fa0c02a9c302be6f977521d399b4de3a46310a4f2621ee0063747881b673f67",
+  "source_sha256": "50b21f2ea29a2625f9c496ee395664e84dce1260d200e47dfb92f65ae6283820",
+  "dimensions": 768,
+  "pooling": "mean",
+  "max_chars": 1100,
+  "aggregation": "character_length_weighted_mean_l2",
+  "batch_size": 100,
+  "version": 1
+}

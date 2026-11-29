@@ -19,7 +19,7 @@
 ## 脚本路径状态
 
 - `collect_maize.py`、`make_screening_sample.py`、`prelabel_screening_sample.py` 指向当前项目目录或脚本所在目录。
-- 5 个早期审计脚本仍硬编码旧路径 `D:\cyq\maize_literature\maize_papers.csv`：`audit_csv.py`、`audit_duplicates.py`、`classify_duplicates.py`、`inspect_record_id_duplicate.py`、`audit_source_record_id.py`。它们不能原样用于当前目录。
+- [已解决，2026-10-31] 5 个早期审计脚本曾硬编码旧路径 `D:\cyq\maize_literature\maize_papers.csv`：`audit_csv.py`、`audit_duplicates.py`、`classify_duplicates.py`、`inspect_record_id_duplicate.py`、`audit_source_record_id.py`。当前均通过 `Path(__file__).resolve().parents[2]` 定位 `maize_literature`，可用于现有目录结构。
 
 ## 原始 CSV 复核
 
