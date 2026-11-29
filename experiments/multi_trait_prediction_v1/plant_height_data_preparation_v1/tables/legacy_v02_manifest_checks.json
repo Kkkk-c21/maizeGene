@@ -1,0 +1,10 @@
+{
+  "code:ranker.py": true,
+  "code:ranker_config.json": true,
+  "code:run_height.py": true,
+  "output:coverage_group_summary.csv": true,
+  "output:height_novel_candidates_v0_2.csv": true,
+  "output:height_predictions_v0_2.csv": true,
+  "output:modality_score_comparison.csv": true,
+  "output:v0_2_model_report.md": true
+}

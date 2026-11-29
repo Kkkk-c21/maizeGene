@@ -1,0 +1,37 @@
+{
+  "status": "METHOD_REPRODUCTION",
+  "module": "direct",
+  "score_status": "NA_NO_PUBLISHED_GENE_SCORE_FOR_THIS_MODULE",
+  "retrieval": {
+    "status": "OK",
+    "trait_id": "kernel_development",
+    "seeds": [
+      {
+        "trait_id": "kernel_development",
+        "gene_id_v5": "Zm00001eb139600",
+        "gene_id_v4": "Zm00001d041935",
+        "approved": true,
+        "dois": [
+          "10.1038/s41477-026-02238-3"
+        ],
+        "source_evidence_ids": "prior_primary_seed_audit:9cecaed1ca70c74ec17b",
+        "admission": "reuse frozen v0.3, no new functional assertion"
+      }
+    ],
+    "retrieval_mode": "frozen_KG_exact_phenotype_and_alias_lookup",
+    "rag_hit_count": null,
+    "rag_admission_rule": "semantic hits alone do not admit functional seeds"
+  },
+  "seed_genes": [
+    "Zm00001d041935"
+  ],
+  "covered_seeds": [
+    "Zm00001d041935"
+  ],
+  "missing_seeds": [],
+  "candidate_count": 199,
+  "strict_v5_candidates": 137,
+  "selected_nodes": 200,
+  "induced_edge_records": 6480,
+  "warning": "Associations are hypotheses. ID display order is not a score ranking. No QTG score generated."
+}

@@ -1,0 +1,944 @@
+{
+  "gene_universe": {
+    "rows": 44303,
+    "unique_gene_ids": 44303,
+    "assembly_counts": {
+      "Zm-B73-REFERENCE-NAM-5.0": 44303
+    },
+    "annotation_release_counts": {
+      "Zm00001eb.1": 44303
+    },
+    "missing_strand": 4547
+  },
+  "resources": {
+    "GO": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_go.csv",
+      "rows": 187842,
+      "distinct_b73_gene_ids": 30337,
+      "distinct_target_ids": 7277,
+      "source_id_counts": {
+        "maizegdb": 187842
+      },
+      "dataset_release_counts": {
+        "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719": 187842
+      },
+      "b73_ids_not_in_universe": 0,
+      "universe_fraction": 0.6847617542830057,
+      "intersection_with_GSE199932_network": 19900
+    },
+    "ProteinDomain": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_domain.csv",
+      "rows": 73786,
+      "distinct_b73_gene_ids": 27512,
+      "distinct_target_ids": 4024,
+      "source_id_counts": {
+        "maizegdb": 73786
+      },
+      "dataset_release_counts": {
+        "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719": 73786
+      },
+      "b73_ids_not_in_universe": 0,
+      "universe_fraction": 0.620996320790917,
+      "intersection_with_GSE199932_network": 18185
+    },
+    "Ortholog": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\edges_gene_ortholog.csv",
+      "rows": 517530,
+      "distinct_b73_gene_ids": 29973,
+      "distinct_target_ids": 322682,
+      "source_id_counts": {
+        "ensembl_compara": 517530
+      },
+      "dataset_release_counts": {
+        "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719": 517530
+      },
+      "b73_ids_not_in_universe": 0,
+      "homology_type_counts": {
+        "ortholog_one2many": 233491,
+        "ortholog_many2many": 143892,
+        "ortholog_one2one": 140147
+      },
+      "universe_fraction": 0.6765456063923436,
+      "intersection_with_GSE199932_network": 20207
+    },
+    "PanGene": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_pan_gene.csv",
+      "rows": 36057,
+      "distinct_b73_gene_ids": 36057,
+      "distinct_target_ids": 35009,
+      "source_id_counts": {
+        "maizegdb": 36057
+      },
+      "dataset_release_counts": {
+        "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719": 36057
+      },
+      "b73_ids_not_in_universe": 0,
+      "universe_fraction": 0.8138726497076947,
+      "intersection_with_GSE199932_network": 21478
+    },
+    "GSE199932_Transcriptome": {
+      "path": "D:\\cyq\\maizeGene\\data\\raw\\GSE199932\\GSE199932_slim-transcriptome.tpm.txt",
+      "rows": 46272,
+      "columns": 27,
+      "expression_columns": 26,
+      "column_names": [
+        "gene",
+        "30-Embryo(15DAP)",
+        "32-Endosperm(15DAP)",
+        "23-1cmear",
+        "27-1cmtassel",
+        "31-Embryo(20DAP)",
+        "33-Endosperm(20DAP)",
+        "21-2mmear",
+        "26-2mmtassel",
+        "22-5mmear",
+        "01-Root(6DAS)",
+        "04-Seedling(6DAS)",
+        "29-Kernel(6DAP)",
+        "15-Ear-leaf",
+        "08-First Leaf-N(V3)",
+        "25-Inflorescence",
+        "20-Internode(V6)",
+        "19-Stem(V6)",
+        "06-Topmost Leaf-N(V3)",
+        "02-Primary Root(V1)",
+        "16-SAM(V1)",
+        "09-Third Leaf(V3)",
+        "17-SAM(V3)",
+        "12-Tip of Stage 2 leaf-L(V5)",
+        "11-Tip of Stage 2 Leaf-N(V5)",
+        "14-Base of Stage 2 leaf-L(V5)",
+        "13-Base of Stage 2 Leaf-N(V5)"
+      ],
+      "unique_source_ids": 46272,
+      "v4_regex_ids": 44146,
+      "strict_v5_mapped_genes": 27149,
+      "unresolved_or_nonreciprocal_source_ids": 19123,
+      "missing_or_nonnumeric_values": 0,
+      "negative_values": 0,
+      "zero_values": 351738,
+      "sha256": "83b74b8fb9c9918b9ebd9f56f201585090b52963dbde2c0b5233a67088c5f691",
+      "universe_fraction": 0.6128027447351195,
+      "intersection_with_GSE199932_network": 21939
+    },
+    "GSE199932_Translatome": {
+      "path": "D:\\cyq\\maizeGene\\data\\raw\\GSE199932\\GSE199932_translatome.tpm.txt",
+      "rows": 39498,
+      "columns": 17,
+      "expression_columns": 16,
+      "column_names": [
+        "gene",
+        "22-5mmear",
+        "08-First Leaf-N(V3)",
+        "25-Inflorescence",
+        "04-Seedling(6DAS)",
+        "30-Embryo(15DAP)",
+        "31-Embryo(20DAP)",
+        "32-Endosperm(15DAP)",
+        "33-Endosperm(20DAP)",
+        "01-Root(6DAS)",
+        "27-1cmtassel",
+        "07-Topmost Leaf-L(V3)",
+        "02-Primary Root(V1)",
+        "16-SAM(V1)",
+        "09-Third Leaf(V3)",
+        "17-SAM(V3)",
+        "29-Kernel(6DAP)"
+      ],
+      "unique_source_ids": 39498,
+      "v4_regex_ids": 39324,
+      "strict_v5_mapped_genes": 27149,
+      "unresolved_or_nonreciprocal_source_ids": 12349,
+      "missing_or_nonnumeric_values": 0,
+      "negative_values": 0,
+      "zero_values": 257379,
+      "sha256": "5f2315c7d9113f06a7f864824b6626aea716176f6eac7a6440e1d89ae4c1419f",
+      "universe_fraction": 0.6128027447351195,
+      "intersection_with_GSE199932_network": 21939
+    },
+    "GSE199932_network": {
+      "path": "D:\\cyq\\maizeGene\\data\\raw\\GSE199932\\edge-slimio-highconf.txt",
+      "rows": 2849794,
+      "columns": [
+        "Source",
+        "Target",
+        "chia-pet",
+        "trans",
+        "ribo",
+        "ppi",
+        "Weight"
+      ],
+      "distinct_source_gene_ids": 27875,
+      "strict_v5_mapped_genes": 21939,
+      "missing_component_counts": {
+        "chia-pet": 2835006,
+        "ribo": 1494368,
+        "ppi": 2793551,
+        "trans": 987262
+      },
+      "missing_component_interpretation": "na means source-specific edge absence/unavailable, not numerical zero; preserve omics support separately.",
+      "sha256": "dcb7186726fb7a59735edc72b5b412c33f18b41bdc9b7d1b9cd1b460c737540e",
+      "universe_fraction": 0.4952034850913031,
+      "intersection_with_GSE199932_network": 21939
+    }
+  },
+  "local_trait_evidence": {
+    "rows": 7380,
+    "tier_counts": {
+      "D": 7362,
+      "C": 7,
+      "A": 6,
+      "B": 5
+    },
+    "historical_reviewed_direct_anchor_rows": 3,
+    "historical_reviewed_direct_anchor_summary": [
+      {
+        "trait": "株高",
+        "rows": 1,
+        "unique_genes": 1,
+        "unique_papers": 1,
+        "tiers": {
+          "A": 1
+        }
+      },
+      {
+        "trait": "穗位高",
+        "rows": 1,
+        "unique_genes": 1,
+        "unique_papers": 1,
+        "tiers": {
+          "A": 1
+        }
+      },
+      {
+        "trait": "籽粒重量",
+        "rows": 1,
+        "unique_genes": 1,
+        "unique_papers": 1,
+        "tiers": {
+          "A": 1
+        }
+      }
+    ],
+    "by_trait": [
+      {
+        "trait": "",
+        "rows": 1910,
+        "unique_mapped_genes": 23,
+        "papers_with_identifier": 1437,
+        "tiers": {
+          "D": 1910
+        }
+      },
+      {
+        "trait": "Cd、Zn胁迫下的生物量",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "丝黑穗病抗性",
+        "rows": 2,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 2,
+        "tiers": {
+          "D": 2
+        }
+      },
+      {
+        "trait": "产量",
+        "rows": 560,
+        "unique_mapped_genes": 15,
+        "papers_with_identifier": 335,
+        "tiers": {
+          "D": 560
+        }
+      },
+      {
+        "trait": "低氮条件下生物量维持",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "低温响应",
+        "rows": 53,
+        "unique_mapped_genes": 2,
+        "papers_with_identifier": 44,
+        "tiers": {
+          "D": 53
+        }
+      },
+      {
+        "trait": "光合作用",
+        "rows": 129,
+        "unique_mapped_genes": 2,
+        "papers_with_identifier": 115,
+        "tiers": {
+          "D": 128,
+          "C": 1
+        }
+      },
+      {
+        "trait": "分蘖",
+        "rows": 27,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 19,
+        "tiers": {
+          "D": 27
+        }
+      },
+      {
+        "trait": "叶片发育",
+        "rows": 48,
+        "unique_mapped_genes": 2,
+        "papers_with_identifier": 42,
+        "tiers": {
+          "D": 48
+        }
+      },
+      {
+        "trait": "叶片衰老",
+        "rows": 1,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "叶角",
+        "rows": 30,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 21,
+        "tiers": {
+          "D": 30
+        }
+      },
+      {
+        "trait": "含油量",
+        "rows": 47,
+        "unique_mapped_genes": 7,
+        "papers_with_identifier": 19,
+        "tiers": {
+          "D": 46,
+          "B": 1
+        }
+      },
+      {
+        "trait": "大斑病抗性",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "干旱响应",
+        "rows": 239,
+        "unique_mapped_genes": 2,
+        "papers_with_identifier": 180,
+        "tiers": {
+          "D": 238,
+          "C": 1
+        }
+      },
+      {
+        "trait": "开花",
+        "rows": 331,
+        "unique_mapped_genes": 6,
+        "papers_with_identifier": 116,
+        "tiers": {
+          "D": 331
+        }
+      },
+      {
+        "trait": "开花时间",
+        "rows": 213,
+        "unique_mapped_genes": 5,
+        "papers_with_identifier": 107,
+        "tiers": {
+          "D": 213
+        }
+      },
+      {
+        "trait": "抗倒伏",
+        "rows": 28,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 18,
+        "tiers": {
+          "D": 28
+        }
+      },
+      {
+        "trait": "抗病性",
+        "rows": 197,
+        "unique_mapped_genes": 11,
+        "papers_with_identifier": 83,
+        "tiers": {
+          "D": 197
+        }
+      },
+      {
+        "trait": "抗虫性",
+        "rows": 24,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 18,
+        "tiers": {
+          "D": 24
+        }
+      },
+      {
+        "trait": "抽穗期（原文 heading date）",
+        "rows": 3,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 2,
+        "tiers": {
+          "D": 3
+        }
+      },
+      {
+        "trait": "木质素含量",
+        "rows": 17,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 15,
+        "tiers": {
+          "D": 17
+        }
+      },
+      {
+        "trait": "株高",
+        "rows": 268,
+        "unique_mapped_genes": 11,
+        "papers_with_identifier": 143,
+        "tiers": {
+          "D": 265,
+          "A": 3
+        }
+      },
+      {
+        "trait": "根毛发育",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "根毛长度",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "根系发育",
+        "rows": 62,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 53,
+        "tiers": {
+          "D": 62
+        }
+      },
+      {
+        "trait": "根系构型",
+        "rows": 35,
+        "unique_mapped_genes": 6,
+        "papers_with_identifier": 19,
+        "tiers": {
+          "D": 35
+        }
+      },
+      {
+        "trait": "根系生物量",
+        "rows": 10,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 5,
+        "tiers": {
+          "D": 10
+        }
+      },
+      {
+        "trait": "根系生长",
+        "rows": 84,
+        "unique_mapped_genes": 8,
+        "papers_with_identifier": 47,
+        "tiers": {
+          "D": 84
+        }
+      },
+      {
+        "trait": "根长",
+        "rows": 69,
+        "unique_mapped_genes": 7,
+        "papers_with_identifier": 48,
+        "tiers": {
+          "D": 69
+        }
+      },
+      {
+        "trait": "棉子糖含量",
+        "rows": 1,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "B": 1
+        }
+      },
+      {
+        "trait": "植株生长",
+        "rows": 283,
+        "unique_mapped_genes": 16,
+        "papers_with_identifier": 199,
+        "tiers": {
+          "D": 283
+        }
+      },
+      {
+        "trait": "气孔调节",
+        "rows": 33,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 29,
+        "tiers": {
+          "D": 33
+        }
+      },
+      {
+        "trait": "氧化胁迫响应",
+        "rows": 50,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 47,
+        "tiers": {
+          "D": 50
+        }
+      },
+      {
+        "trait": "氮利用效率",
+        "rows": 22,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 13,
+        "tiers": {
+          "D": 22
+        }
+      },
+      {
+        "trait": "氮吸收效率",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "淀粉含量",
+        "rows": 61,
+        "unique_mapped_genes": 4,
+        "papers_with_identifier": 40,
+        "tiers": {
+          "D": 61
+        }
+      },
+      {
+        "trait": "淀粉品质",
+        "rows": 2,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 2
+        }
+      },
+      {
+        "trait": "淀粉生物合成",
+        "rows": 58,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 25,
+        "tiers": {
+          "D": 58
+        }
+      },
+      {
+        "trait": "淀粉积累",
+        "rows": 25,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 10,
+        "tiers": {
+          "D": 25
+        }
+      },
+      {
+        "trait": "淹水响应",
+        "rows": 52,
+        "unique_mapped_genes": 2,
+        "papers_with_identifier": 32,
+        "tiers": {
+          "D": 52
+        }
+      },
+      {
+        "trait": "灰斑病抗性",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "生物量",
+        "rows": 106,
+        "unique_mapped_genes": 2,
+        "papers_with_identifier": 61,
+        "tiers": {
+          "D": 106
+        }
+      },
+      {
+        "trait": "生物量积累",
+        "rows": 13,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 10,
+        "tiers": {
+          "D": 13
+        }
+      },
+      {
+        "trait": "盐胁迫响应",
+        "rows": 141,
+        "unique_mapped_genes": 3,
+        "papers_with_identifier": 100,
+        "tiers": {
+          "D": 140,
+          "C": 1
+        }
+      },
+      {
+        "trait": "磷吸收",
+        "rows": 2,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 2,
+        "tiers": {
+          "D": 2
+        }
+      },
+      {
+        "trait": "种子发育",
+        "rows": 97,
+        "unique_mapped_genes": 2,
+        "papers_with_identifier": 92,
+        "tiers": {
+          "D": 96,
+          "C": 1
+        }
+      },
+      {
+        "trait": "种子萌发",
+        "rows": 66,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 49,
+        "tiers": {
+          "D": 66
+        }
+      },
+      {
+        "trait": "穗位高",
+        "rows": 1,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "A": 1
+        }
+      },
+      {
+        "trait": "穗发育",
+        "rows": 24,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 22,
+        "tiers": {
+          "D": 24
+        }
+      },
+      {
+        "trait": "籽粒产量",
+        "rows": 6,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 3,
+        "tiers": {
+          "D": 6
+        }
+      },
+      {
+        "trait": "籽粒品质",
+        "rows": 25,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 22,
+        "tiers": {
+          "D": 25
+        }
+      },
+      {
+        "trait": "籽粒大小",
+        "rows": 77,
+        "unique_mapped_genes": 9,
+        "papers_with_identifier": 44,
+        "tiers": {
+          "D": 75,
+          "C": 2
+        }
+      },
+      {
+        "trait": "籽粒数量",
+        "rows": 20,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 15,
+        "tiers": {
+          "D": 20
+        }
+      },
+      {
+        "trait": "籽粒硬度",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "籽粒组成",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "籽粒重量",
+        "rows": 119,
+        "unique_mapped_genes": 7,
+        "papers_with_identifier": 70,
+        "tiers": {
+          "D": 118,
+          "A": 1
+        }
+      },
+      {
+        "trait": "糖含量",
+        "rows": 8,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 8,
+        "tiers": {
+          "D": 8
+        }
+      },
+      {
+        "trait": "细胞壁形成",
+        "rows": 6,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 6,
+        "tiers": {
+          "D": 6
+        }
+      },
+      {
+        "trait": "耐冷性",
+        "rows": 70,
+        "unique_mapped_genes": 4,
+        "papers_with_identifier": 35,
+        "tiers": {
+          "D": 70
+        }
+      },
+      {
+        "trait": "耐旱性",
+        "rows": 665,
+        "unique_mapped_genes": 15,
+        "papers_with_identifier": 246,
+        "tiers": {
+          "D": 662,
+          "B": 1,
+          "C": 1,
+          "A": 1
+        }
+      },
+      {
+        "trait": "耐热性",
+        "rows": 101,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 47,
+        "tiers": {
+          "D": 101
+        }
+      },
+      {
+        "trait": "耐盐性",
+        "rows": 277,
+        "unique_mapped_genes": 19,
+        "papers_with_identifier": 115,
+        "tiers": {
+          "D": 276,
+          "B": 1
+        }
+      },
+      {
+        "trait": "胚/胚乳比",
+        "rows": 1,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "B": 1
+        }
+      },
+      {
+        "trait": "胚乳发育",
+        "rows": 41,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 38,
+        "tiers": {
+          "D": 41
+        }
+      },
+      {
+        "trait": "胚发育",
+        "rows": 57,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 45,
+        "tiers": {
+          "D": 57
+        }
+      },
+      {
+        "trait": "花发育",
+        "rows": 7,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 7,
+        "tiers": {
+          "D": 7
+        }
+      },
+      {
+        "trait": "苗期活力",
+        "rows": 1,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "萌发",
+        "rows": 223,
+        "unique_mapped_genes": 6,
+        "papers_with_identifier": 127,
+        "tiers": {
+          "D": 223
+        }
+      },
+      {
+        "trait": "萌发期ABA敏感性",
+        "rows": 1,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 1,
+        "tiers": {
+          "D": 1
+        }
+      },
+      {
+        "trait": "营养生长",
+        "rows": 29,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 22,
+        "tiers": {
+          "D": 29
+        }
+      },
+      {
+        "trait": "营养胁迫响应",
+        "rows": 9,
+        "unique_mapped_genes": 0,
+        "papers_with_identifier": 9,
+        "tiers": {
+          "D": 9
+        }
+      },
+      {
+        "trait": "蛋白含量",
+        "rows": 27,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 23,
+        "tiers": {
+          "D": 27
+        }
+      },
+      {
+        "trait": "雄性育性",
+        "rows": 81,
+        "unique_mapped_genes": 2,
+        "papers_with_identifier": 63,
+        "tiers": {
+          "D": 81
+        }
+      },
+      {
+        "trait": "高温响应",
+        "rows": 96,
+        "unique_mapped_genes": 1,
+        "papers_with_identifier": 70,
+        "tiers": {
+          "D": 96
+        }
+      }
+    ]
+  },
+  "source_status": "Recomputed local contents; historical curation is not newly verified primary literature.",
+  "v4_v5_mapping": {
+    "source_ids": 38356,
+    "unique_target_in_current_universe": 29213,
+    "strict_reciprocal_one_to_one": 27149,
+    "multiple_targets_source_ids": 4027,
+    "rule": "All official candidates preserved. Strict coverage only one-source/one-target relationships in current 44303 universe."
+  },
+  "flowering_historical_review": {
+    "evidence_class_counts": {
+      "needs_review": 595,
+      "unlabeled": 34,
+      "strict_functional_positive": 10
+    },
+    "rows": 639,
+    "strict_dta50_true_rows": 0,
+    "independent_validation_values": {
+      "not_established": 639
+    }
+  },
+  "local_gwas": {
+    "rows": 43015,
+    "unique_pmids": 157,
+    "unique_study_ids": 616,
+    "unique_trait_accessions": 321,
+    "evidence_level_counts": {
+      "locus_only": 31793,
+      "reported_gene_candidate_single": 6230,
+      "reported_gene_candidates_list": 3004,
+      "reported_gene_tokens_unresolved": 1784,
+      "symbol_only": 145,
+      "reported_intergenic_or_no_gene_in_window": 59
+    },
+    "v5_coordinate_status_counts": {
+      "unique_reciprocal_coordinate": 42925,
+      "no_aligned_block": 90
+    },
+    "candidate_gene_numbers_are_not_causal": true
+  },
+  "all_seven_modality_intersection": 16541
+}

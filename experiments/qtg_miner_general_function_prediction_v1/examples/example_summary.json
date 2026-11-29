@@ -1,0 +1,50 @@
+[
+  {
+    "status": "SCORED",
+    "trait": "kernel_development",
+    "algorithm": "QTG-Miner public SD; not established equivalent to MaizeNetome QTGFinder",
+    "reference_seeds": [
+      "Zm00001d041935"
+    ],
+    "missing_reference_seeds": [],
+    "native_nonseed_positive_score_count": 15912,
+    "strict_v5_nonseed_positive_score_count_before_region": 12608,
+    "candidate_count": 12608,
+    "mapping_loss_count": 3304,
+    "region": null,
+    "tie_rule": "same integer hundredths score -> same competition rank; ID order is display only"
+  },
+  {
+    "status": "SCORED",
+    "trait": "tassel_branch_number",
+    "algorithm": "QTG-Miner public SD; not established equivalent to MaizeNetome QTGFinder",
+    "reference_seeds": [
+      "Zm00001d013603"
+    ],
+    "missing_reference_seeds": [],
+    "native_nonseed_positive_score_count": 14520,
+    "strict_v5_nonseed_positive_score_count_before_region": 11511,
+    "candidate_count": 11511,
+    "mapping_loss_count": 3009,
+    "region": null,
+    "tie_rule": "same integer hundredths score -> same competition rank; ID order is display only"
+  },
+  {
+    "status": "SCORED",
+    "trait": "days_to_anthesis",
+    "algorithm": "QTG-Miner public SD; not established equivalent to MaizeNetome QTGFinder",
+    "reference_seeds": [
+      "Zm00001d002323",
+      "Zm00001d007240",
+      "Zm00001d016442",
+      "Zm00001d043205"
+    ],
+    "missing_reference_seeds": [],
+    "native_nonseed_positive_score_count": 17162,
+    "strict_v5_nonseed_positive_score_count_before_region": 13606,
+    "candidate_count": 13606,
+    "mapping_loss_count": 3556,
+    "region": null,
+    "tie_rule": "same integer hundredths score -> same competition rank; ID order is display only"
+  }
+]

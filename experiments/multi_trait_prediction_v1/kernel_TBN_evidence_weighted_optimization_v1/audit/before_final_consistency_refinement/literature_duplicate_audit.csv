@@ -1,0 +1,36 @@
+﻿trait,doi,pmid,title,existing_key,duplicate,basis
+kernel,10.1016/j.jia.2026.11.018,NA,ZmMORF3 orchestrates mitochondrial RNA editing and kernel development through ZmMORF1/8-PPR module in maize,NA,False,NO_MATCH
+kernel,10.1016/j.cj.2024.12.002,NA,ZmADT2 regulates maize kernel development via the auxin signaling pathway,NA,False,NO_MATCH
+TBN,10.3724/SP.J.1006.2026.63022,NA,干旱胁迫下玉米雄穗结构性状的GWAS及全基因组选择,NA,False,NO_MATCH
+kernel,10.1093/jxb/ery432,30535370,The mitochondrial pentatricopeptide repeat protein EMP12 is involved in the splicing of three nad2 introns and seed development in maize.,DOI:10.1093/jxb/ery432,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1534/genetics.117.300602,29301905,Maize Dek37 Encodes a P-type PPR Protein That Affects cis -Splicing of Mitochondrial nad2 Intron 1 and Seed Development.,DOI:10.1534/genetics.117.300602,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1104/pp.18.01419,31189659,Dek40 Encodes a PBAC4 Protein Required for 20S Proteasome Biogenesis and Seed Development.,DOI:10.1104/pp.18.01419,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1038/ng.3422,26523777,Seed filling in domesticated maize and rice depends on SWEET-mediated hexose transport.,DOI:10.1038/ng.3422,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1093/jxb/erx212,28981788,EMPTY PERICARP11 serves as a factor for splicing of mitochondrial nad1 intron and is required to ensure proper seed development in maize.,DOI:10.1093/jxb/erx212,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1105/tpc.110.075267,21335375,vanishing tassel2 encodes a grass-specific tryptophan aminotransferase required for vegetative and reproductive development in maize.,DOI:10.1105/tpc.110.075267,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1038/nature03892,16041362,Architecture of floral branch systems in maize and related grasses.,DOI:10.1038/nature03892,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1038/nature04725,16688177,A trehalose metabolic enzyme controls inflorescence architecture in maize.,DOI:10.1038/nature04725,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1073/pnas.1407401112,25512525,Maize SBP-box transcription factors unbranched2 and unbranched3 affect yield traits by regulating the rate of lateral primordia initiation.,DOI:10.1073/pnas.1407401112,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1073/pnas.0805596105,18799737,sparse inflorescence1 encodes a monocot-specific YUCCA-like gene required for vegetative and reproductive development in maize.,DOI:10.1073/pnas.0805596105,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1105/tpc.006726,12468731,Empty pericarp2 encodes a negative regulator of the heat shock response and is required for maize embryogenesis.,DOI:10.1105/tpc.006726,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1105/tpc.112.106781,23463776,Empty pericarp5 encodes a pentatricopeptide repeat protein that is required for mitochondrial RNA editing and seed development in maize.,DOI:10.1105/tpc.112.106781,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1111/jipb.12234,24985738,A putative plant organelle RNA recognition protein gene is essential for maize kernel development.,DOI:10.1111/jipb.12234,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1016/j.molp.2016.08.008,27596292,Dek35 Encodes a PPR Protein that Affects cis-Splicing of Mitochondrial nad4 Intron 1 and Seed Development in Maize.,DOI:10.1016/j.molp.2016.08.008,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1111/jipb.12602,28981206,Defective Kernel 39 encodes a PPR protein required for seed development in maize.,DOI:10.1111/jipb.12602,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1242/dev.129.22.5217,12399313,The maize dek1 gene functions in embryonic pattern formation and cell fate specification.,DOI:10.1242/dev.129.22.5217,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1126/science.273.5280.1406,8703079,CRINKLY4: A TNFR-like receptor kinase involved in maize epidermal differentiation.,DOI:10.1126/science.273.5280.1406,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1038/s41477-026-02238-3,41857407,ZmMYB127 controls maize endosperm filling via dual-transcriptional regulation to improve grain yield and quality.,DOI:10.1038/s41477-026-02238-3,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1016/j.molp.2021.11.013,34848346,The O2-ZmGRAS11 transcriptional regulatory network orchestrates the coordination of endosperm cell expansion and grain filling in maize.,DOI:10.1016/j.molp.2021.11.013,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1093/plcell/koaa008,33751093,The B3 domain-containing transcription factor ZmABI19 coordinates expression of key factors required for maize seed development and grain filling.,DOI:10.1093/plcell/koaa008,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1002/tpg2.70210,41728667,Quick creation and mapping of EMS-induced maize kernel mutants identifies classical gene ZmBT1 and novel gene ZmTOP6A.,DOI:10.1002/tpg2.70210,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1111/nph.71543,42713704,Polycomb protein ZmEMF1a restricts endosperm proliferation and directs differentiation via stage-specific H2Aub1 and H3K27me3 landscapes in maize.,DOI:10.1111/nph.71543,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1093/plcell/koad215,37542515,The transcription factors ZmNAC128 and ZmNAC130 coordinate with Opaque2 to promote endosperm filling in maize.,DOI:10.1093/plcell/koad215,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1007/s00122-012-1926-3,22772589,A transposable element insertion within ZmGE2 gene is associated with increase in embryo to endosperm ratio in maize.,DOI:10.1007/s00122-012-1926-3,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1038/s41467-023-41022-1,37633966,QTG-Miner aids rapid dissection of the genetic base of tassel branch number in maize.,DOI:10.1038/s41467-023-41022-1,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1371/journal.pgen.1008764,32330129,"UNBRANCHED3 Expression and Inflorescence Development is Mediated by UNBRANCHED2 and the Distal Enhancer, KRN4, in Maize.",DOI:10.1371/journal.pgen.1008764,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.3390/ijms23052586,35269730,Genetic Variation in ZmPAT7 Contributes to Tassel Branch Number in Maize.,DOI:10.3390/ijms23052586,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1111/pbi.14463,39302972,KRN5b regulates maize kernel row number through mediating phosphoinositol signalling.,DOI:10.1111/pbi.14463,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1038/s41477-025-02007-8,40506505,Transcription factor binding divergence drives transcriptional and phenotypic variation in maize.,DOI:10.1038/s41477-025-02007-8,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.1111/j.1365-313x.2009.03802.x,19154226,Natural variation in maize architecture is mediated by allelic differences at the PINOID co-ortholog barren inflorescence2.,DOI:10.1111/j.1365-313x.2009.03802.x,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+kernel,10.1104/pp.17.00708,28811335,The Conserved and Unique Genetic Architecture of Kernel Size and Weight in Maize and Rice.,DOI:10.1104/pp.17.00708,True,DOI_OR_PMID_OR_NORMALIZED_TITLE
+TBN,10.3389/fpls.2023.1183697,37332723,Genetic mapping and functional analysis of a classical tassel branch number mutant Tp2 in maize.,DOI:10.3389/fpls.2023.1183697,True,DOI_OR_PMID_OR_NORMALIZED_TITLE

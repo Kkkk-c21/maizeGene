@@ -14,6 +14,8 @@ from neo4j.exceptions import AuthError, Neo4jError, ServiceUnavailable, SessionE
 from fastapi import FastAPI, HTTPException, Path as ApiPath, Query, Request
 from pydantic import BaseModel, Field
 
+from .api_v1_graph import router as graph_v1_router
+from .api_v1_prediction import router as prediction_v1_router
 from .gene_literature import GENE_ID_PATTERN, GeneLiterature, gene_literature
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,6 +53,8 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="MaizeGene API", lifespan=lifespan)
 app.include_router(literature_router)
+app.include_router(graph_v1_router)
+app.include_router(prediction_v1_router)
 
 class GeneDetail(BaseModel):
     gene: dict[str, Any]

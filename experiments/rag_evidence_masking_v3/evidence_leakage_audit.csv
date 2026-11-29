@@ -1,0 +1,10 @@
+﻿evidence_type,records,genes,reason,source_independence,time_independence,duplicate_policy
+expression,52972,26637,V2 B73 developmental expression retained except fold expression-source conflicts.,V2_CONDITIONAL,NA,shared database source is not an independent experiment
+domain,12598,11878,V2 generic sequence-derived signature retained without additional phenotype annotation.,V2_CONDITIONAL,NA,shared database source is not an independent experiment
+GO,155215,30337,"Upstream gene-GO rows lack per-annotation reference, EXP/IEA code, qualifier and derivation chain.",UNRESOLVED,NA,shared database source is not an independent experiment
+equivalence_orthology,125838,29257,Orthology assertion lacks independently sourced experimental functional text for the ortholog.,UNRESOLVED,NA,shared database source is not an independent experiment
+literature,79578,24624,PMID/title association is not a reviewed gene-specific molecular mechanism or independent experiment.,UNRESOLVED,NA,shared database source is not an independent experiment
+pathway,15493,6443,"KEGG gene membership lacks per-assignment reference, date and verified sequence-only derivation.",UNRESOLVED,NA,shared database source is not an independent experiment
+genetic_association,10987,10987,Trait-specific statement has no demonstrated isolation from test-paper derivation.,UNRESOLVED,NA,shared database source is not an independent experiment
+experimental_label,189,115,Explicit phenotype statement generated from the functional label registry reveals target answers.,UNRESOLVED,NA,shared database source is not an independent experiment
+network,25289,25289,Frozen V2 graph; train-only seeds and known source-conflict abstentions preserved.,V2_CONDITIONAL,NA,shared database source is not an independent experiment

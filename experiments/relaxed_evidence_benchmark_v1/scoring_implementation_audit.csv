@@ -1,0 +1,5 @@
+﻿trait,fold,method,RRF_exact,semantic_missing,network_missing,network_zero,semantic_range,network_range,reason
+cold_tolerance,loo_01,S7_INM_RRF,True,10006,19014,24993,0.3153705298900604..0.6658165454864502,0.0..0.014847846772912466,"Ranks over finite values, average ties, missing contribution0, zero-network finite tie kept, no missing-branch renormalization"
+cold_tolerance,loo_01,S11_cached_core_INM_RRF,True,10006,19014,24993,0.14764155447483063..0.6658165454864502,0.0..0.014847846772912466,"Ranks over finite values, average ties, missing contribution0, zero-network finite tie kept, no missing-branch renormalization"
+cold_tolerance,loo_02,S7_INM_RRF,True,10006,19014,25256,0.3153705298900604..0.6658165454864502,0.0..0.030316953129541614,"Ranks over finite values, average ties, missing contribution0, zero-network finite tie kept, no missing-branch renormalization"
+cold_tolerance,loo_02,S11_cached_core_INM_RRF,True,10006,19014,25256,0.14764155447483063..0.6658165454864502,0.0..0.030316953129541614,"Ranks over finite values, average ties, missing contribution0, zero-network finite tie kept, no missing-branch renormalization"

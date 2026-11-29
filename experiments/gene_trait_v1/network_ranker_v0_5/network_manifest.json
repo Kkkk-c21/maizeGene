@@ -1,0 +1,2646 @@
+{
+  "config": {
+    "model_version": "MaizeGene Network Ranker v0.5",
+    "alpha": 0.3,
+    "l1_tolerance": 1e-10,
+    "max_iterations": 250,
+    "projection": "Within each observed shared feature group, add 1/(number of distinct B73 members - 1) to each undirected gene pair. Exclude self-loops and singleton groups.",
+    "multiplex": "Row-normalize layers independently; average equally over layers with outgoing edges at that gene.",
+    "dangling": "Return dangling mass to the uniform distribution on training seeds.",
+    "layer_fusion": "Mean empirical mid-percentiles of reachable layer scores within the exact set of layers with fitted distributions.",
+    "top_k": [
+      10,
+      20,
+      50,
+      100
+    ],
+    "random_seed_start": 20261111,
+    "random_replicates": 100,
+    "ties": "Published order: score descending, canonical gene ID ascending. Preserve minimum and maximum tied ranks.",
+    "family_sensitivity": "Remove training seeds directly connected to the held-out gene through a shared external ortholog or PanGene; component exclusion reported as an upper bound on dependency, not as a biological family definition.",
+    "fixed_scopes": {
+      "feature_group": "All v0.4 raw coverage groups independently. M1 must retain its frozen exact group.",
+      "feature_and_network_group": "Fixed v0.4 feature group intersected with the exact reachable and calibrated layer subset computed for every candidate from training seeds only. M4 evaluated here.",
+      "global_network": "A single whole-pool ranking per fold for scores sharing a common PPR scale. M1/M4 excluded."
+    }
+  },
+  "scope": "exploratory_development_no_independent_validation",
+  "raw_network_provenance": {
+    "domain": {
+      "source_files": [
+        "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_domain.csv",
+        "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_protein_domain.csv"
+      ],
+      "relation": "HAS_DOMAIN",
+      "raw_rows": 73786,
+      "raw_row_groups": {
+        "Pfam": 73786
+      },
+      "unique_gene_feature_edges": 37230,
+      "source_ids": [
+        "maizegdb"
+      ],
+      "release_ids": [
+        "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+      ],
+      "evidence_ids": [
+        "EVIDENCE:55213ee5f5ceb2db"
+      ],
+      "connector_count": 4024,
+      "singleton_connectors": 1055,
+      "shared_connectors": 2969,
+      "connector_b73_size_histogram": {
+        "1": 1055,
+        "2": 731,
+        "3": 391,
+        "4": 280,
+        "5": 194,
+        "6": 163,
+        "7": 151,
+        "8": 112,
+        "9": 89,
+        "10": 66,
+        "11": 70,
+        "12": 59,
+        "13": 64,
+        "14": 56,
+        "15": 26,
+        "16": 34,
+        "17": 33,
+        "18": 38,
+        "19": 24,
+        "20": 24,
+        "21": 23,
+        "22": 23,
+        "23": 20,
+        "24": 11,
+        "25": 9,
+        "26": 11,
+        "27": 12,
+        "28": 9,
+        "29": 13,
+        "30": 7,
+        "31": 9,
+        "32": 8,
+        "33": 6,
+        "34": 5,
+        "35": 8,
+        "36": 5,
+        "37": 4,
+        "38": 6,
+        "39": 7,
+        "40": 8,
+        "41": 8,
+        "42": 3,
+        "43": 3,
+        "44": 5,
+        "45": 2,
+        "46": 4,
+        "47": 8,
+        "48": 3,
+        "49": 1,
+        "50": 8,
+        "51": 1,
+        "52": 6,
+        "53": 5,
+        "54": 2,
+        "55": 2,
+        "56": 6,
+        "57": 3,
+        "58": 2,
+        "59": 3,
+        "60": 3,
+        "61": 4,
+        "62": 2,
+        "63": 1,
+        "64": 2,
+        "65": 2,
+        "67": 2,
+        "68": 3,
+        "69": 1,
+        "70": 2,
+        "71": 2,
+        "72": 1,
+        "73": 2,
+        "74": 1,
+        "75": 2,
+        "77": 1,
+        "78": 3,
+        "80": 1,
+        "82": 1,
+        "84": 3,
+        "85": 1,
+        "87": 2,
+        "88": 1,
+        "89": 1,
+        "90": 1,
+        "91": 1,
+        "92": 1,
+        "94": 2,
+        "96": 1,
+        "97": 2,
+        "98": 1,
+        "99": 1,
+        "100": 1,
+        "105": 1,
+        "110": 2,
+        "114": 1,
+        "122": 1,
+        "126": 1,
+        "127": 3,
+        "141": 1,
+        "150": 1,
+        "155": 1,
+        "163": 1,
+        "167": 1,
+        "169": 1,
+        "173": 1,
+        "182": 1,
+        "194": 2,
+        "227": 1,
+        "256": 1,
+        "262": 1,
+        "301": 1,
+        "326": 1,
+        "333": 1,
+        "359": 1,
+        "365": 1,
+        "460": 1,
+        "532": 1,
+        "1052": 1
+      },
+      "projected_pair_contributions": 1780529
+    },
+    "ortholog": {
+      "source_files": [
+        "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\edges_gene_ortholog.csv",
+        "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\nodes_ortholog.csv"
+      ],
+      "relation": "ORTHOLOG_OF",
+      "raw_rows": 517530,
+      "raw_row_groups": {
+        "Oryza sativa|ortholog_one2many": 29948,
+        "Oryza sativa|ortholog_one2one": 20719,
+        "Oryza sativa|ortholog_many2many": 11038,
+        "Triticum aestivum|ortholog_one2many": 203543,
+        "Triticum aestivum|ortholog_one2one": 119428,
+        "Triticum aestivum|ortholog_many2many": 132854
+      },
+      "unique_gene_feature_edges": 517530,
+      "source_ids": [
+        "ensembl_compara"
+      ],
+      "release_ids": [
+        "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+      ],
+      "evidence_ids": [
+        "EVIDENCE:compara_rice_0",
+        "EVIDENCE:compara_rice_1",
+        "EVIDENCE:compara_wheat_0",
+        "EVIDENCE:compara_wheat_1"
+      ],
+      "connector_count": 322682,
+      "singleton_connectors": 206365,
+      "shared_connectors": 116317,
+      "connector_b73_size_histogram": {
+        "1": 206365,
+        "2": 85593,
+        "3": 13735,
+        "4": 6585,
+        "5": 4277,
+        "6": 2113,
+        "7": 1387,
+        "8": 923,
+        "9": 218,
+        "10": 242,
+        "11": 508,
+        "12": 102,
+        "13": 236,
+        "14": 56,
+        "15": 78,
+        "16": 29,
+        "17": 33,
+        "18": 141,
+        "19": 8,
+        "20": 11,
+        "26": 7,
+        "27": 35
+      },
+      "projected_pair_contributions": 428407,
+      "raw_quality": {
+        "field": "target_perc_id",
+        "minimum": 0.0,
+        "maximum": 100.0,
+        "interpretation": "Source percent identity retained in the raw edge table; no cross-species probability or weight calibration."
+      }
+    },
+    "pan": {
+      "source_files": [
+        "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_pan_gene.csv",
+        "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_pan_gene.csv"
+      ],
+      "relation": "MEMBER_OF_PAN_GENE",
+      "raw_rows": 36057,
+      "raw_row_groups": {
+        "pan-zea.v4": 36057
+      },
+      "unique_gene_feature_edges": 36057,
+      "source_ids": [
+        "maizegdb"
+      ],
+      "release_ids": [
+        "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+      ],
+      "evidence_ids": [],
+      "connector_count": 35009,
+      "singleton_connectors": 34109,
+      "shared_connectors": 900,
+      "connector_b73_size_histogram": {
+        "1": 34109,
+        "2": 793,
+        "3": 83,
+        "4": 17,
+        "5": 3,
+        "6": 2,
+        "9": 2
+      },
+      "projected_pair_contributions": 1276
+    }
+  },
+  "inputs_sha256": {
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_domain.csv": "d21191fe0b20328dc341b9f220fb086f595c678469ee462699939e7de374e5b9",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_protein_domain.csv": "8696e8f5ccb3b5a62b4d10e547c346d8ce128b36ce8756168e7089517a2e18bd",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\edges_gene_ortholog.csv": "4a021f4323c64746745c92ecd47ef9868546001a8d167f7e863c7476f458dea9",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\nodes_ortholog.csv": "9303e43bc99efa5bd934a34441c275048b6223f32d0b5a347880e030c4ab4f2c",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_pan_gene.csv": "ea2d43da487afe8dc6a3e7ccbb750bab6fb6d852efd2d61aaa773f3a55e2bcd2",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_pan_gene.csv": "627d559616724342f634540d0f63fdd41eaf9a9cbafff1d92854492597d60bb9",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\run.py": "9ad5bb9a5aaaed36b998daf6516ab8162712c6d90774917f8c300b6ba80a8d18",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\trait_ranker.py": "6b7939d41b752073bfbfee2ec04c1c96d5e9fc66f9bd75dabde70fa97f19976c",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\ranker_config.json": "37a927121321bcaf9c8bca064f56f3f1577d44a8e440903ac4da2e46c8a3186e",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\seed_evidence.csv": "0f7773a1831277dc5ce2edb45503b605791a308e0220133ee5d9bbba7117e0ed",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\flowering_loocv_metrics.csv": "ae1128eed7de1c9e5b4437e6cb8980e358acd5d6917b64397c8c6690c484a7af",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\flowering_heldout_ranks.csv": "51bfab89426bc46ee3323aa47409e5334cd89a6bcff193da863981e71bd3def2",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\SHA256SUMS.txt": "56ff8c938efe62239007cf7b1c0819e9c405d9846ecb1474a9fc7c97bb1d192b",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\height_predictions_v0_2.csv": "84675d0289cb0be320d6e848c36e14d0cdc41f95891363fc1e438449d960fc31",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_seed_genes.csv": "2e8c83a2f6869a6eb56a0895a7b32280d95a529c53f25cee9f1729e8b0243166",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\flowering_seed_review.csv": "3a29f52b694d51544039051ecca454cd907b8cba9981fbf59b0a250149304635",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\input_manifest.json": "2ed28838ccdb0ca01aad97575d110181e51bb446326a04079aae409256058cca",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\SHA256SUMS.txt": "f273b480ce4dacc2708f1d8397ab202fafec0c674da80c31cc6b8e694857b3a7",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_gene_mapping_audit.csv": "711edba07f745ad292151d1d14c379e401b62a61482ef0a57b9079374638fc72",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_xref.csv": "4df21cb655f6f370cfce9acc5bc992fa0cc1d4faccdbd817671ae0e3fe5c27e0",
+    "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet": "b4b424f2f4ec2d5a13bb0afbbb0b551cecc1d245e4a3bcc00f0fb336eda2cee3",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker.py": "e92802bdb6c79464a84e133dadbb501c9a93a5d29862af57819ed1d8e29a1833",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker_config.json": "a665ccc2c3371be938cd577bd9141da956015da0bb84dade898985d11a5a1df3",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\v0_2_run_manifest.json": "2364168a59d6724bf5031d0301107b20050a5e6b1517c9d3cc777ae8966af3c5"
+  },
+  "code_sha256": {
+    "evaluate.py": "175b4104e7f293c3cdf1452f755864f3eca5880cad69ffe66335410263339df2",
+    "model_config.json": "2721ad266027767b57d5dcf6b83ef422db2daec65fa79d4f136bb19edca4a657",
+    "network_builder.py": "c3a3fe2a7de47d4c3acf9b236063191643343113e05e0117d65a678b884f5c77",
+    "network_rwr.py": "582495dd1ebb0c32cea9618d324824a1eb9747e7a9bd268d43304c932697cd42",
+    "predict.py": "9773727ee79fcc33a4330304bbfc3b704d55d20391fb1e87a91a3c8f4ace00ac",
+    "run.py": "2f22d69902a1af31fe23e5cf3beb6aae1e797202f1dce3dac8dd0c3acf744686",
+    "test_network.py": "e308a6ffebd67712af124dfc09f0f819f120d8a5682b98536aecbd0a30822d2f",
+    "verify_results.py": "3992e75a7c7b16076e9422ab9edd1043a322c902455b8ac98bbf52f80196c047"
+  },
+  "versions": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "scipy": "1.16.0"
+  },
+  "gene_order_sha256": "9ed9cbca5f9df658e4ea7554ed1202d9fb8632bc5df68d311342eed381459427",
+  "traits": {
+    "height": {
+      "definition": {
+        "trait_id": "PPTO:0000126",
+        "name": "株高",
+        "definition": "沿用株高 v0.2 审计的玉米株高关联任务和冻结的 29 个 GWAS 弱种子。"
+      },
+      "seeds": {
+        "Zm00001eb001650": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:580:GRMZM2G176840"
+        },
+        "Zm00001eb046510": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:643:GRMZM2G008607"
+        },
+        "Zm00001eb051220": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:614:GRMZM2G099056"
+        },
+        "Zm00001eb084160": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:5635:GRMZM2G073054"
+        },
+        "Zm00001eb099080": {
+          "reference": "PMID:27379126",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:29776:Zm00001d005707"
+        },
+        "Zm00001eb122690": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:8811:GRMZM5G830695"
+        },
+        "Zm00001eb124570": {
+          "reference": "PMID:27379126",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:29782:Zm00001d039884"
+        },
+        "Zm00001eb124940": {
+          "reference": "PMID:27379126",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:29785:Zm00001d039933"
+        },
+        "Zm00001eb129710": {
+          "reference": "PMID:27379126",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:29786:Zm00001d040555"
+        },
+        "Zm00001eb153590": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:8891:GRMZM2G177970"
+        },
+        "Zm00001eb184010": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:12492:GRMZM2G021607"
+        },
+        "Zm00001eb203260": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:12456:GRMZM2G156238"
+        },
+        "Zm00001eb217560": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:15086:GRMZM2G165901"
+        },
+        "Zm00001eb219680": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:15066:GRMZM2G001724"
+        },
+        "Zm00001eb229010": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:15057:GRMZM2G132060"
+        },
+        "Zm00001eb280090": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:17963:GRMZM2G060000"
+        },
+        "Zm00001eb282220": {
+          "reference": "PMID:27379126",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:29793:Zm00001d037529"
+        },
+        "Zm00001eb295670": {
+          "reference": "PMID:27379126",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:29796:Zm00001d038991"
+        },
+        "Zm00001eb295790": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:17929:GRMZM2G040102"
+        },
+        "Zm00001eb349870": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:22246:GRMZM2G089308"
+        },
+        "Zm00001eb352180": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:22261:GRMZM2G142640"
+        },
+        "Zm00001eb352820": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:22250:GRMZM2G157631"
+        },
+        "Zm00001eb356710": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:22318:GRMZM2G106960"
+        },
+        "Zm00001eb358400": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:22319:GRMZM2G052844"
+        },
+        "Zm00001eb359660": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:22281:GRMZM2G002297"
+        },
+        "Zm00001eb404000": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:25825:GRMZM2G064612"
+        },
+        "Zm00001eb406780": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:27609:GRMZM2G051637"
+        },
+        "Zm00001eb407530": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:27638:GRMZM2G136266"
+        },
+        "Zm00001eb419480": {
+          "reference": "PMID:29754325",
+          "endpoint": "height_GWAS_weak_seed",
+          "evidence_ids": "atlas:27628:GRMZM2G143725|atlas:27664:GRMZM2G143725"
+        }
+      },
+      "historical_exclusions": [
+        "Zm00001eb001570",
+        "Zm00001eb034820",
+        "Zm00001eb038710",
+        "Zm00001eb051050",
+        "Zm00001eb077980",
+        "Zm00001eb122370",
+        "Zm00001eb144810",
+        "Zm00001eb199950",
+        "Zm00001eb238780",
+        "Zm00001eb241240",
+        "Zm00001eb305750",
+        "Zm00001eb327210",
+        "Zm00001eb357740"
+      ]
+    },
+    "flowering": {
+      "definition": {
+        "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+        "name": "广义开花相关性",
+        "definition": "玉米单基因扰动影响生殖转换、开花或其原始文献中定义的代理终点。保留终点、测量单位、效应方向和环境，涵盖散粉、吐丝、抽雄、热时和花转变，不等同于播种至50%植株开始散粉。"
+      },
+      "seeds": {
+        "Zm00001eb380460": {
+          "gene_id": "Zm00001eb380460",
+          "symbol": "conz1",
+          "original_gene_id": "Zm00001d045735",
+          "endpoint": "DTA",
+          "effect_direction": "later after knockout under natural short and long days; no DTA difference under artificial 16 h",
+          "pmid": "37558498",
+          "doi": "10.1111/pbi.14148",
+          "source": "https://onlinelibrary.wiley.com/doi/full/10.1111/pbi.14148",
+          "experiment_context": "Maize knockout vs WT, Fig. 1g–i; B73 × TIL11 segregating material for separate qPR9 mapping",
+          "historical_training_member": "True",
+          "reference": "PMID:37558498"
+        },
+        "Zm00001eb396030": {
+          "gene_id": "Zm00001eb396030",
+          "symbol": "phyB2",
+          "original_gene_id": "Zm00001d047632",
+          "endpoint": "flowering time in days after sowing",
+          "effect_direction": "earlier in phyb2-F2 single mutant under field long days",
+          "pmid": "17181778",
+          "doi": "10.1111/j.1365-313X.2006.02962.x",
+          "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-313X.2006.02962.x",
+          "experiment_context": "Maize segregating mutant vs WT, Fig. 10c; paper also reports double mutant",
+          "historical_training_member": "True",
+          "reference": "PMID:17181778"
+        },
+        "Zm00001eb391230": {
+          "gene_id": "Zm00001eb391230",
+          "symbol": "ZmCCT9/cct2",
+          "original_gene_id": "Zm00001d000176",
+          "endpoint": "DTA;DTS",
+          "effect_direction": "earlier after knockout under long day",
+          "pmid": "29279404",
+          "doi": "10.1073/pnas.1718058115",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5777075/",
+          "experiment_context": "ZC01 maize; independent knockout lines vs wild type, natural long days; Fig. 2D/E",
+          "historical_training_member": "True",
+          "reference": "PMID:29279404"
+        },
+        "Zm00001eb353250": {
+          "gene_id": "Zm00001eb353250",
+          "symbol": "ZCN8",
+          "original_gene_id": "Zm00001d010752",
+          "endpoint": "floral transition proxy: total leaf number",
+          "effect_direction": "earlier transition with ectopic expression; later with silencing",
+          "pmid": "21441432",
+          "doi": "10.1105/tpc.110.081406",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3082274/",
+          "experiment_context": "Maize transgenic vs nontransgenic siblings; ectopic expression and artificial miRNA, leaf count endpoint",
+          "historical_training_member": "True",
+          "reference": "PMID:21441432"
+        },
+        "Zm00001eb403750": {
+          "gene_id": "Zm00001eb403750",
+          "symbol": "ZmMADS1",
+          "original_gene_id": "Zm00001d048474",
+          "endpoint": "flowering and floral transition measures; see strong overexpression treatment",
+          "effect_direction": "earlier with strong overexpression; weak lines do not establish same effect",
+          "pmid": "27457125",
+          "doi": "10.1104/pp.16.00285",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5074603/",
+          "experiment_context": "Maize overexpression vs controls; publication distinguishes Arabidopsis complementation",
+          "historical_training_member": "True",
+          "reference": "PMID:27457125"
+        },
+        "Zm00001eb181410": {
+          "gene_id": "Zm00001eb181410",
+          "symbol": "ZCN2",
+          "original_gene_id": "Zm00001d050649",
+          "endpoint": "flowering time under ectopic expression; growing degree units",
+          "effect_direction": "later",
+          "pmid": "20200067",
+          "doi": "10.1104/pp.110.154211",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/20200067/",
+          "experiment_context": "Constitutive maize ZCN2 overexpression vs nontransgenic siblings; separates paralogs ZCN3 and ZCN6",
+          "historical_training_member": "True",
+          "reference": "PMID:20200067"
+        },
+        "Zm00001eb337600": {
+          "gene_id": "Zm00001eb337600",
+          "symbol": "gi1",
+          "original_gene_id": "Zm00001d008826",
+          "endpoint": "flowering time with anthesis and silking observations",
+          "effect_direction": "earlier after mutation under long days; no flowering difference under short days",
+          "pmid": "23336247",
+          "doi": "10.1111/pce.12067",
+          "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/pce.12067",
+          "experiment_context": "Maize A632 and Mu insertion alleles gi1-m1/gi1-m2, field/photoperiod comparisons, Fig. 1",
+          "historical_training_member": "True",
+          "reference": "PMID:23336247"
+        },
+        "Zm00001eb363080": {
+          "gene_id": "Zm00001eb363080",
+          "symbol": "elm1",
+          "original_gene_id": "Zm00001d011876",
+          "endpoint": "flowering time under long days",
+          "effect_direction": "earlier in elm1 mutants",
+          "pmid": "12226496",
+          "doi": "10.1104/pp.006411",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC166549/",
+          "experiment_context": "Maize elm1 mutant vs near-isogenic WT; flowering and phytochrome chromophore defect",
+          "historical_training_member": "True",
+          "reference": "PMID:12226496"
+        },
+        "Zm00001eb216610": {
+          "gene_id": "Zm00001eb216610",
+          "symbol": "d9",
+          "original_gene_id": "Zm00001d013465",
+          "endpoint": "flowering time under maize overexpression",
+          "effect_direction": "D9-1 delays; WT d9 allele overexpression advances",
+          "pmid": "20937610",
+          "doi": "10.1093/pcp/pcq153",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/20937610/",
+          "experiment_context": "Maize transgenic observations distinguished from Arabidopsis assay; dominant allele and background are part of interpretation",
+          "historical_training_member": "True",
+          "reference": "PMID:20937610"
+        },
+        "Zm00001eb418700": {
+          "gene_id": "Zm00001eb418700",
+          "symbol": "ZmCCT10/cct1",
+          "original_gene_id": "Zm00001eb418700",
+          "endpoint": "DTA from transplantation under long days; DTT in follow-up experiment",
+          "effect_direction": "later anthesis or tasseling after expression increase in long day",
+          "pmid": "24089449",
+          "doi": "10.1073/pnas.1310949110",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3801022/",
+          "experiment_context": "Yang et al. maize transgenics, 16 h/8 h, Fig. 3; B104 overexpression follow-up PMID 34615461. Both evidence sources retained in note. Separate from priority SNP assignments.",
+          "historical_training_member": "False",
+          "reference": "PMID:24089449"
+        }
+      },
+      "historical_exclusions": []
+    }
+  },
+  "comparison": {
+    "flowering_v04_heldout_model_ranks_exact_match": 20,
+    "random_generator": "numpy.PCG64 independent fixed seeds"
+  },
+  "folds": [
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb001650",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15979,
+          "distinct": 2619
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.20454421614724e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.63267290060608e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205152491746532e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb046510",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2596
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.935535611255513e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.447704814161008e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.934278701451937e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.448303836789444e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb051220",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15990,
+          "distinct": 2612
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 58,
+          "residual_l1": 7.08145595351313e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 58,
+          "residual_l1": 7.568942849149926e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 58,
+          "residual_l1": 7.079470876730925e-11
+        },
+        "without_pan": {
+          "iterations": 58,
+          "residual_l1": 7.570249758971326e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb084160",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15978,
+          "distinct": 2615
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.20454421614724e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.63267290060608e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205152491746532e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb099080",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15991,
+          "distinct": 2612
+        },
+        "ortholog": {
+          "size": 11,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 58,
+          "residual_l1": 7.081455953513129e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 58,
+          "residual_l1": 7.568942849149926e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "without_ortholog": {
+          "iterations": 58,
+          "residual_l1": 7.079470876730925e-11
+        },
+        "without_pan": {
+          "iterations": 58,
+          "residual_l1": 7.570249758971325e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb122690",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15986,
+          "distinct": 2619
+        },
+        "ortholog": {
+          "size": 11,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.20454421614724e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.63267290060608e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205152491746532e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb124570",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2626
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.609755694792448e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.185859322222965e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.608162980030418e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.186613671054445e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb124940",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2599
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.607613366010002e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.190685763223332e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.609494507496891e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.190591743017005e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb129710",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15978,
+          "distinct": 2617
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.20445527904303e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.632665126876503e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205146897263322e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb153590",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2604
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.612692142336551e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.186603763791698e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.611262513116586e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.18732671756157e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb184010",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2614
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.610267678030375e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.186273193186402e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.608890562571736e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.187283051643693e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb203260",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2621
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.616536680646216e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.190171201925927e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.614921258665675e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.190860156360164e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb217560",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2622
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.611069645042101e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.188394520682092e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.60930302193376e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.189136215090961e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb219680",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15984,
+          "distinct": 2619
+        },
+        "ortholog": {
+          "size": 11,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.20454421614724e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.63267290060608e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205152491746532e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb229010",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15990,
+          "distinct": 2618
+        },
+        "ortholog": {
+          "size": 11,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633943656666291e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.203306100634348e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.632672293452864e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.20391437623364e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb280090",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2609
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.614467212833883e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.187259136211979e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.61231450693338e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.187926984633562e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb282220",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2596
+        },
+        "ortholog": {
+          "size": 11,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.623380698446912e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.193143875206956e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.621586692058804e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.194175681458167e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb295670",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2604
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.63549809026647e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.206891883367912e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.634792748661573e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.207461656168862e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb295790",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2596
+        },
+        "ortholog": {
+          "size": 10,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.935535611255513e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.204543522257849e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.474237978006727e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.474237978006727e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.934278701451937e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205151797857142e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb349870",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15990,
+          "distinct": 2619
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.204543522257849e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.63267290060608e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205151797857142e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb352180",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15989,
+          "distinct": 2619
+        },
+        "ortholog": {
+          "size": 10,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.20454421614724e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.474237978006727e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.474237978006727e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.63267290060608e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205152491746532e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb352820",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2596
+        },
+        "ortholog": {
+          "size": 11,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.935535611255513e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.192720417471662e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.934278701451937e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.193138314944242e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb356710",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2583
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.616790453103623e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.194557080900041e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.61598515180219e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.195066918561014e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb358400",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15924,
+          "distinct": 2616
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.204544202594712e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.632672884343048e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205152491746532e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb359660",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15987,
+          "distinct": 2619
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.204544107727022e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.63267290060608e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205152383326315e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb404000",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2605
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.611050385092745e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.188393478108048e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.609303349373893e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.189138735099784e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb406780",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2603
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.635170062544585e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.206657081858674e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.658471162270587e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.634479079804853e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.207263070070747e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb407530",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15850,
+          "distinct": 2605
+        },
+        "ortholog": {
+          "size": 11,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.63372215975287e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.198110958223871e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.632457203666062e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.198610757582627e-11
+        }
+      }
+    },
+    {
+      "trait_id": "PPTO:0000126",
+      "heldout_gene_id": "Zm00001eb419480",
+      "fold_candidate_count": 44262,
+      "calibration": {
+        "domain": {
+          "size": 15968,
+          "distinct": 2612
+        },
+        "ortholog": {
+          "size": 11,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.633944263819507e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 7.204522793667564e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 1.942890293094024e-16
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 7.414958230755886e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.63267290060608e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 7.205131069266857e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb181410",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2564
+        },
+        "ortholog": {
+          "size": 8,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 51,
+          "residual_l1": 8.538578837911518e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 61,
+          "residual_l1": 7.297180508815628e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 65,
+          "residual_l1": 7.115252831368934e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 2.498001805406602e-16
+        },
+        "without_domain": {
+          "iterations": 65,
+          "residual_l1": 7.115252831368934e-11
+        },
+        "without_ortholog": {
+          "iterations": 51,
+          "residual_l1": 8.385602672214961e-11
+        },
+        "without_pan": {
+          "iterations": 61,
+          "residual_l1": 7.301533209605394e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb216610",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15723,
+          "distinct": 2560
+        },
+        "ortholog": {
+          "size": 7,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 51,
+          "residual_l1": 8.390858460314713e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 61,
+          "residual_l1": 7.29340742308316e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 2.498001805406602e-16
+        },
+        "without_domain": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "without_ortholog": {
+          "iterations": 51,
+          "residual_l1": 8.314663714382017e-11
+        },
+        "without_pan": {
+          "iterations": 61,
+          "residual_l1": 7.29406107762919e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb337600",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2570
+        },
+        "ortholog": {
+          "size": 7,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 51,
+          "residual_l1": 7.45141052247782e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 51,
+          "residual_l1": 7.723057220840664e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 2.498001805406602e-16
+        },
+        "without_domain": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "without_ortholog": {
+          "iterations": 51,
+          "residual_l1": 7.318250369110866e-11
+        },
+        "without_pan": {
+          "iterations": 51,
+          "residual_l1": 7.84885010950337e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb353250",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2564
+        },
+        "ortholog": {
+          "size": 7,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 51,
+          "residual_l1": 8.538578837911518e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 61,
+          "residual_l1": 7.29718033534328e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 0.0
+        },
+        "without_domain": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "without_ortholog": {
+          "iterations": 51,
+          "residual_l1": 8.385602672214961e-11
+        },
+        "without_pan": {
+          "iterations": 61,
+          "residual_l1": 7.301533036133046e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb363080",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2570
+        },
+        "ortholog": {
+          "size": 8,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 51,
+          "residual_l1": 7.45141052247782e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 61,
+          "residual_l1": 8.066628634584625e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 65,
+          "residual_l1": 7.115252831368934e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 0.0
+        },
+        "without_domain": {
+          "iterations": 65,
+          "residual_l1": 7.115252831368934e-11
+        },
+        "without_ortholog": {
+          "iterations": 51,
+          "residual_l1": 7.318250369110866e-11
+        },
+        "without_pan": {
+          "iterations": 61,
+          "residual_l1": 8.070503008051757e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb380460",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2577
+        },
+        "ortholog": {
+          "size": 8,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 50,
+          "residual_l1": 9.59261066895555e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 61,
+          "residual_l1": 7.255613270302727e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 65,
+          "residual_l1": 7.115252831368934e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 0.0
+        },
+        "without_domain": {
+          "iterations": 65,
+          "residual_l1": 7.115252831368934e-11
+        },
+        "without_ortholog": {
+          "iterations": 50,
+          "residual_l1": 9.388700846023782e-11
+        },
+        "without_pan": {
+          "iterations": 61,
+          "residual_l1": 7.260019144759275e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb391230",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2580
+        },
+        "ortholog": {
+          "size": 7,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 50,
+          "residual_l1": 9.678148365442225e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 61,
+          "residual_l1": 7.257022640979263e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 0.0
+        },
+        "without_domain": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "without_ortholog": {
+          "iterations": 50,
+          "residual_l1": 9.472892744757784e-11
+        },
+        "without_pan": {
+          "iterations": 61,
+          "residual_l1": 7.261086643595099e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb396030",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2575
+        },
+        "ortholog": {
+          "size": 5,
+          "distinct": 1
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 50,
+          "residual_l1": 9.775625026851288e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 61,
+          "residual_l1": 7.25786664541627e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 64,
+          "residual_l1": 9.382772336863354e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 0.0
+        },
+        "without_domain": {
+          "iterations": 64,
+          "residual_l1": 9.382772336863354e-11
+        },
+        "without_ortholog": {
+          "iterations": 50,
+          "residual_l1": 9.57588021770567e-11
+        },
+        "without_pan": {
+          "iterations": 61,
+          "residual_l1": 7.262657961760973e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb403750",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2590
+        },
+        "ortholog": {
+          "size": 7,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 51,
+          "residual_l1": 7.65674782154417e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 61,
+          "residual_l1": 7.280202442927085e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 0.0
+        },
+        "without_domain": {
+          "iterations": 64,
+          "residual_l1": 7.506217869490683e-11
+        },
+        "without_ortholog": {
+          "iterations": 51,
+          "residual_l1": 7.537545522361809e-11
+        },
+        "without_pan": {
+          "iterations": 61,
+          "residual_l1": 7.28412829127078e-11
+        }
+      }
+    },
+    {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "heldout_gene_id": "Zm00001eb418700",
+      "fold_candidate_count": 44294,
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2579
+        },
+        "ortholog": {
+          "size": 8,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 50,
+          "residual_l1": 9.678149319398143e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 61,
+          "residual_l1": 7.257635747385922e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 65,
+          "residual_l1": 7.115252831368934e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 0.0
+        },
+        "without_domain": {
+          "iterations": 65,
+          "residual_l1": 7.115252831368934e-11
+        },
+        "without_ortholog": {
+          "iterations": 50,
+          "residual_l1": 9.472892744757784e-11
+        },
+        "without_pan": {
+          "iterations": 61,
+          "residual_l1": 7.261532689826126e-11
+        }
+      }
+    }
+  ],
+  "predictions": {
+    "height": {
+      "calibration": {
+        "domain": {
+          "size": 15992,
+          "distinct": 2602
+        },
+        "ortholog": {
+          "size": 12,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.33092957674694e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 59,
+          "residual_l1": 9.953757954723284e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 62,
+          "residual_l1": 8.297676434843027e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 0.0
+        },
+        "without_domain": {
+          "iterations": 62,
+          "residual_l1": 8.297676434843027e-11
+        },
+        "without_ortholog": {
+          "iterations": 59,
+          "residual_l1": 9.32972859164736e-11
+        },
+        "without_pan": {
+          "iterations": 59,
+          "residual_l1": 9.954579494894577e-11
+        }
+      }
+    },
+    "flowering": {
+      "calibration": {
+        "domain": {
+          "size": 15822,
+          "distinct": 2578
+        },
+        "ortholog": {
+          "size": 8,
+          "distinct": 2
+        },
+        "pan": {
+          "size": 0,
+          "distinct": 0
+        }
+      },
+      "convergence": {
+        "M2_domain_RWR": {
+          "iterations": 51,
+          "residual_l1": 7.466834508752615e-11
+        },
+        "M3_multiplex_RWR": {
+          "iterations": 60,
+          "residual_l1": 9.474418598522158e-11
+        },
+        "ortholog_RWR": {
+          "iterations": 64,
+          "residual_l1": 8.712565391366667e-11
+        },
+        "pan_RWR": {
+          "iterations": 1,
+          "residual_l1": 0.0
+        },
+        "without_domain": {
+          "iterations": 64,
+          "residual_l1": 8.712565391366667e-11
+        },
+        "without_ortholog": {
+          "iterations": 51,
+          "residual_l1": 7.333128070489365e-11
+        },
+        "without_pan": {
+          "iterations": 60,
+          "residual_l1": 9.479901784982783e-11
+        }
+      }
+    }
+  },
+  "prediction_counts": {
+    "height": {
+      "abstained": 27081,
+      "scored": 17222,
+      "unrecorded_scored": 16969
+    },
+    "flowering": {
+      "abstained": 27339,
+      "scored": 16964,
+      "unrecorded_scored": 16886
+    }
+  }
+}

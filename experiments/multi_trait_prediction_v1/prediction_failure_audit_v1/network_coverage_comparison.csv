@@ -1,0 +1,3 @@
+trait,known_positive,network_covered,strict_v5_mapped,isolated_positive,has_direct_other_positive,only_twohop_to_other_positive,farther_than_two_connected,unreachable_from_all_other_positives,heldout_positive_appearances,fold_onehop,fold_only_twohop,fold_farther_connected,fold_unreachable
+kernel,62,62,60,0,37,23,2,0,1700,894,734,72,0
+TBN,57,57,53,0,24,28,4,1,1100,444,557,80,19

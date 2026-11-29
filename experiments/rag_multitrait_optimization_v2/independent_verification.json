@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "historical_inputs_hash_verified": 64,
+  "model_sha256": "6fa0c02a9c302be6f977521d399b4de3a46310a4f2621ee0063747881b673f67",
+  "genes": 44303,
+  "strict_INM_identity": 25289,
+  "evaluated_traits": 76,
+  "historical_folds": 32,
+  "new_folds": 142,
+  "disjoint_split_candidate_hashes": 174,
+  "per_fold_records": 22968,
+  "unavailable": 4504,
+  "positive_rank_records": 28884,
+  "sample_raw_score_recomputations": 32,
+  "legacy_fusion_exact_score_recomputations": 96,
+  "direct_label_and_GO_removed_from_strict_bank": true,
+  "code_sha256": {
+    "benchmark_cost_v2.py": "17d91f6b84dee2f82b5f8f49f9153f29ef64db43d957afd77e008fc22979fd1b",
+    "encode_v2.py": "bd0c8bb3e6acb52c78576ae02d8a13ca8402f2f5327028c620295b122f488205",
+    "evaluate_v2.py": "72a9a7c86656239a71de521399de7d711283c0953496321a8b27377eee6a3e8c",
+    "late_v2.py": "4e1d7deb92e572a0cc58bb24260513938ee0b1475054bf824dd3fdf96358b359",
+    "prepare_v2.py": "2da8c494e5dddbc0404efc19aa39330f3e217a949d14fe6abbcefb84a53e8973",
+    "report_v2.py": "61713a905d2c920d4f2463e45af59b8825316a3757094e3e1a7f3a671040e5db",
+    "supplement_v2.py": "47072fbcd1134551b3a6c67c7269dbcdf81cce92ca07110ecae26e0e54215890",
+    "verify_v2.py": "214433532b04d2b56b67d023f17ee1c58ba62990d40dac22b18e79f2bf6e636b"
+  },
+  "method_note": "Verification checks traceable rules, not untraceable upstream publication or model pretraining leakage"
+}

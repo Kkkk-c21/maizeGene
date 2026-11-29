@@ -1,0 +1,11 @@
+{
+  "model_config_sha256": "f37865911e8d617032dc27eb3b41df7098a4dc9cb9b02650642c1e86fa9f8898",
+  "sha256": {
+    "BP_neighbors.npz": "9ad1ecc5d8ba7fc3ff269fc0d253bf1bf0694518469f1c06867678776edcb2c8",
+    "BP_scores.npz": "865cf7776d576e266893449276defd0afcbd3eb12a0186bde5cafd3d8d6557af",
+    "CC_neighbors.npz": "6557ff7fc0f96bd8a0c4e03fde8117e069f5c325e061db094c30641a77b7b9b9",
+    "CC_scores.npz": "58a78f490142a5ee154834ef668c8bf2103f9356da86df17215533324f520535",
+    "MF_neighbors.npz": "a963a41fb73af36d134fc66d2cbc3c82a1ce96b4347b367b6e841a1df748059d",
+    "MF_scores.npz": "debbb5b8b01d4720b7df03d8fed7098ce84e5f7b604e85f5dc34328cedfa5a66"
+  }
+}

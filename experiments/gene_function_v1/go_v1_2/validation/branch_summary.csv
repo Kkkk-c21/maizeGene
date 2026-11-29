@@ -1,0 +1,9 @@
+﻿namespace,source,raw_experimental_annotations,raw_excluded_rows,new_to_model_gene_rosters_relations,unique_B73_v5_genes,unique_GO_terms,unique_papers,relations_first_seen_in_retrieved_current_export,needs_manual_review_relations,needs_manual_review_genes,excluded_mapped_relations,strict_independent_relations
+BP,GOA_prior_2026-07-28,324,323,72,48,59,45,,1,1,71,0
+BP,combined,324,323,72,48,59,45,,1,1,71,0
+MF,GOA_prior_2026-07-28,329,329,80,52,55,48,,0,0,80,0
+MF,combined,329,329,80,52,55,48,,0,0,80,0
+CC,GOA_prior_2026-07-28,118,118,26,24,16,24,,0,0,26,0
+CC,combined,118,118,26,24,16,24,,0,0,26,0
+ALL,GOA_prior_2026-07-28,771,770,178,75,130,74,,1,1,177,0
+ALL,combined,771,770,178,75,130,74,,1,1,177,0

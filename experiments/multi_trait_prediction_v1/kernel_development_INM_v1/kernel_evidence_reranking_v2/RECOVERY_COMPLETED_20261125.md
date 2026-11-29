@@ -1,0 +1,1 @@
+Completed recovery and100-split evaluation. Current results: recovered_run_20261125_v3/. Previous root and completed_attempt2 failures are preserved history. See recovered_run_20261125_v3/recovery_summary.md and validation_summary.md.

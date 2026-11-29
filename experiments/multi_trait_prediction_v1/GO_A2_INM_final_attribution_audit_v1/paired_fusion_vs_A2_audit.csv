@@ -1,0 +1,7 @@
+trait,metric,paired_mean_pp,paired_SD_pp,empirical_Q025_pp,median_pp,empirical_Q975_pp,win_rounds,tie_rounds,loss_rounds,interpretation
+kernel,Recall@50,-1.0284313725490195,5.191698406551716,-12.5,0.0,6.666666666666667,22,44,34,"correlated repeat splits, empirical distribution not independent biological CI"
+kernel,Recall@100,-0.03799019607843142,4.7917730398965155,-6.468749999999999,0.0,6.666666666666667,26,48,26,"correlated repeat splits, empirical distribution not independent biological CI"
+kernel,Recall@500,7.275000000000001,7.698245090771172,-6.25,6.25,23.52941176470588,67,27,6,"correlated repeat splits, empirical distribution not independent biological CI"
+TBN,Recall@50,-1.1517676767676766,6.131866557199691,-14.823232323232322,0.0,10.583333333333323,9,72,19,"correlated repeat splits, empirical distribution not independent biological CI"
+TBN,Recall@100,-1.47979797979798,6.472444496798138,-15.482954545454545,0.0,10.583333333333325,12,63,25,"correlated repeat splits, empirical distribution not independent biological CI"
+TBN,Recall@500,-3.1396464646464644,12.39097945972889,-27.272727272727277,0.0,20.0,25,32,43,"correlated repeat splits, empirical distribution not independent biological CI"

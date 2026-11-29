@@ -1,0 +1,1868 @@
+{
+  "experiment": "predeclared direct-query vs trait-primary mechanism retrieval",
+  "candidate_order": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\common_gene_identity_order.csv",
+  "candidate_order_rows": 25289,
+  "fold_candidate_indices": "exact existing per-repeat NPZ candidate_common_indices; kernel from execution_20261127_v1, TBN from weak_seed_execution_20261127_v2; train seeds already excluded in these index arrays",
+  "splits": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\config\\historical_splits_unchanged.json",
+  "embedding_model": "EmbeddingGemma-300m Q8_0, reused 44,303 existing gene vectors; no new gene-vector encoding",
+  "gene_vector_sha256": "af2cd616677db9397e004f72cde3e3e0b9378496a857731dd6eda820ba8dfe4f",
+  "gene_id_sidecar_sha256": "b17031fc6159433304433e425b469e1988e59991f297ef8563e6c1eb8a33d3b9",
+  "query_cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\overnight_optimization_v1\\embeddings\\fixed_mechanism_query_vectors.npz",
+  "query_cache_sha256": "b5db31405ae3828922aadf163f604a3ec32a1cc5c2680e4e5c7c7f0857eb1b21",
+  "query_configuration": {
+    "kernel": [
+      "maize kernel development and seed development",
+      "maize kernel embryo development embryogenesis and cell differentiation",
+      "maize seed endosperm development cellularization and cell fate differentiation",
+      "maize developing kernel regulation of cell division and proliferation",
+      "maize endosperm transfer cells nutrient sugar amino acid transport to developing seed"
+    ],
+    "TBN": [
+      "maize tassel branch number",
+      "maize tassel inflorescence meristem maintenance and stem cell proliferation",
+      "maize tassel branch meristem initiation and axillary meristem formation",
+      "maize inflorescence branch meristem determinacy and spikelet pair meristem identity",
+      "maize tassel branching regulation by auxin biosynthesis transport and hormone signaling"
+    ]
+  },
+  "M2": "75% direct-query candidate percentile + 25% mean mechanism-query candidate percentile; ranks calculated separately within exact per-fold candidate set",
+  "M3": "equal mean of independent mechanism-query candidate percentiles within exact per-fold candidate set",
+  "tie_policy": "expected Recall for boundary ties; average ranks for positive diagnostics; no ID-order tie break",
+  "evaluation_scope": "conditional known-positive recovery under current embedding knowledge; gene-card vectors may encode target-function knowledge",
+  "historical_comparison": "included as context with explicit scope mismatch; no paired claim against historical methods",
+  "per_fold_candidate_validation": {
+    "n_folds": 200,
+    "all_test_positive_coverage_counts": [
+      {
+        "trait": "kernel",
+        "repeat": 1,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_001_complete_common_scores.npz",
+        "cache_sha256": "74f83c73e8ed51b96b804e9fdaf1761658535094c8e88395c38d45d8c0f3ba7a"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 2,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_002_complete_common_scores.npz",
+        "cache_sha256": "8eaebd56b58eb2a3819cb43992917e3d4f87619cc57d9a53c87ade45f9a71604"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 3,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_003_complete_common_scores.npz",
+        "cache_sha256": "0f41f2f7d17ef5b199ae6a4c2d48c53e6ac9f9c1c92ff31ec619eeedc22cc6e1"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 4,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_004_complete_common_scores.npz",
+        "cache_sha256": "30482ac5378a5fed03c861b153bed1d984c0f4796883c0a11ec5543441015f74"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 5,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_005_complete_common_scores.npz",
+        "cache_sha256": "43a70f8ec84aaa231c62c1d5f308e863da30266001884d14f83b15754fdb66be"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 6,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_006_complete_common_scores.npz",
+        "cache_sha256": "92ed2aea76e828be6863528f35203b6947194a75d3632705db5fd4298724e7f4"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 7,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_007_complete_common_scores.npz",
+        "cache_sha256": "f5db18a8f6c1d1be2a025f46933817d714e87263f994a1de603b275a14941614"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 8,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_008_complete_common_scores.npz",
+        "cache_sha256": "28b5ac002120fbb4042e6ce710edd64748771b330d06fa8a07f16acd6f04a7e3"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 9,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_009_complete_common_scores.npz",
+        "cache_sha256": "4b188d094082ba2c40b3ef49ec11cc7db9ccfe4e8de36974cfc332ea8bbce944"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 10,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_010_complete_common_scores.npz",
+        "cache_sha256": "abfde840cdfed26a46ebecdc63bb8cb06f38361bca31e80b2ff14296d21a6617"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 11,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_011_complete_common_scores.npz",
+        "cache_sha256": "7c8ecce129863e4e97eaa31c30c7dafabe2a75cff688032a8e37d1eec40fec5d"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 12,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_012_complete_common_scores.npz",
+        "cache_sha256": "f56b3fdfa02b6e5022e2eb1f379e985e1c9f9083e3544f3f5c2bf8cc563a7fda"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 13,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_013_complete_common_scores.npz",
+        "cache_sha256": "551ffe900c6a8dc2ef6eeb1ca4e38fca56255b3233fdc5fab5e74d6d5ea82e5d"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 14,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_014_complete_common_scores.npz",
+        "cache_sha256": "541cc28154b943c1343f350f8ea619de2ffc602d678f45aa6575e89e00dbf0fb"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 15,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_015_complete_common_scores.npz",
+        "cache_sha256": "d5fc8c71b469ef8bcad869884f4af4a2ef93df81d5a02efad43d6efaca7d8edb"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 16,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_016_complete_common_scores.npz",
+        "cache_sha256": "1fb8327bf28f3fc14010a5238ad5ac41a6002a6f2ed12781c387d19ce96dcc01"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 17,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_017_complete_common_scores.npz",
+        "cache_sha256": "7ac158d8bb04ae095f5b64dc482ef793a22c0addc3c3392a077bc19b22ea5561"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 18,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_018_complete_common_scores.npz",
+        "cache_sha256": "70cdfd4a9a4911e41330163703eda8c36490c2381abdea27ba5e9d62c6809c2a"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 19,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_019_complete_common_scores.npz",
+        "cache_sha256": "6d17597de7ffe0a6b3f517bfef98f5e85e1b5195459806e0096debe44389754f"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 20,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_020_complete_common_scores.npz",
+        "cache_sha256": "70263b5586d127aadf600fc9dda6090a7af37ce1c7cbee856ea59afcf1ed32a5"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 21,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_021_complete_common_scores.npz",
+        "cache_sha256": "b1dc482574c7d2f6cfd70152f3eb380765c105b820b2f08d154dda291bdcbeb4"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 22,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_022_complete_common_scores.npz",
+        "cache_sha256": "8c6c786238568198623662cf2ca55f6bcfd3ac2ce0b5d91a5a4005e7d8b0fd1d"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 23,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_023_complete_common_scores.npz",
+        "cache_sha256": "637e247fabe7e548c95ef2b0c153c57263b429339883ca117d11655b6af755c2"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 24,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_024_complete_common_scores.npz",
+        "cache_sha256": "77e2d9c2ca3a9c9150ae78c4964f99e854696f203f7f2eacda7c0000f8c75aec"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 25,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_025_complete_common_scores.npz",
+        "cache_sha256": "70c1154537df4b28cbbc4937cca3caf11b8eee97a0d42a7485c3af258d89f027"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 26,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_026_complete_common_scores.npz",
+        "cache_sha256": "c215d7a8e2a42e4055eaef6d056aa617149175fc13ad19e19fb7980b15b8aa9c"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 27,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_027_complete_common_scores.npz",
+        "cache_sha256": "540a84b689edf73afefde18d8501017f4b30443440750788fa3871825c938534"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 28,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_028_complete_common_scores.npz",
+        "cache_sha256": "d1e35340620f393bd2fd5dc49bb69fb8a4b61040c4feb5e09adbf49388cc0205"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 29,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_029_complete_common_scores.npz",
+        "cache_sha256": "cb8a8da71de93472a6854f77362f06fa8fb2d40004ed4f002cc80ddc303acf88"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 30,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_030_complete_common_scores.npz",
+        "cache_sha256": "aec279ff5ed7247bff9f6ef646beb8a08296b3c6c2e3a80528aee49e6ca6c9c0"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 31,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_031_complete_common_scores.npz",
+        "cache_sha256": "f42304b2c9e12cc0e96fe875c6d569b0def5f9360b77a11f08eeed72f893b370"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 32,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_032_complete_common_scores.npz",
+        "cache_sha256": "05e922255961e6678bbf0a598c2666ce9730f9195f335b3e10dcf809b305f332"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 33,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_033_complete_common_scores.npz",
+        "cache_sha256": "a6302f767ba105a6b686e3952f21cdb991e4ef59d98f2eee56771a036e78ee46"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 34,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_034_complete_common_scores.npz",
+        "cache_sha256": "38bbb2c1d3bf9e0ec02fd024e6c16de68708938357abf073aca206fdca0efcee"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 35,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_035_complete_common_scores.npz",
+        "cache_sha256": "944c8be5c4fc100a90250fbcded77caba6226c10c6af9d297a1109ec7721e5a4"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 36,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_036_complete_common_scores.npz",
+        "cache_sha256": "0850e4f2eee0db68b9fbd305e5d519d900614ae2fed58ca48a45e648fd9da11f"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 37,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_037_complete_common_scores.npz",
+        "cache_sha256": "cfb06ea777ee44ac543b10be19a0c47f70fe8bbda37310489b4b2b9c116e9240"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 38,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_038_complete_common_scores.npz",
+        "cache_sha256": "f07c37c4449d497eae0645d1494584dc69d3dc1f4f06d3629e8a2b675e200117"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 39,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_039_complete_common_scores.npz",
+        "cache_sha256": "5c671aea78c3237628cc850b93568643b3a865f8e559eada1dc54f71fa2fcf2c"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 40,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_040_complete_common_scores.npz",
+        "cache_sha256": "8c3843d19d1ebe75dcdd4681237fac6dc1350d1c575a98d3c0c2f640571a8153"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 41,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_041_complete_common_scores.npz",
+        "cache_sha256": "64710dcc989c41bb0d7324943eaa7c2ac7ab0f28b60217f53caf2a2763fa5c6a"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 42,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_042_complete_common_scores.npz",
+        "cache_sha256": "6cb6ef7b750f94252136d844c95774f006f545d7224185c8a2c59f4df1cdbf16"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 43,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_043_complete_common_scores.npz",
+        "cache_sha256": "7d61cc527dd408bd7d04c2d8b271b1fff568d6ebaf8ad1f3da5810ad7488e75b"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 44,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_044_complete_common_scores.npz",
+        "cache_sha256": "a73fba366da90466277ae5631fa5f8b3bd6bb03466bba7a85d9e4ee7a3e749be"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 45,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_045_complete_common_scores.npz",
+        "cache_sha256": "6cf0f2c353830b10b55f62f8e783168505dae3febc61f7c193289d14702126ac"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 46,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_046_complete_common_scores.npz",
+        "cache_sha256": "6dd91948d34dc8b51739deca321eff44b7e33097ac9a490be8426b974fbbfb30"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 47,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_047_complete_common_scores.npz",
+        "cache_sha256": "b2a316201859395fb2791c772c7b989a449acc20d0ada5c0947977205714bd44"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 48,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_048_complete_common_scores.npz",
+        "cache_sha256": "5bb6b1577f92128fc0ba79a7501cb7adc02a102198f6a6fb275983f65182353e"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 49,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_049_complete_common_scores.npz",
+        "cache_sha256": "bfc8a306cc31b27916c321803dafa1701a21b24f3590655b03d2171ae8c7ece7"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 50,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_050_complete_common_scores.npz",
+        "cache_sha256": "8d9b42aead766501abe2f3c8a42a2b5a03caed74d97e65114065cc64916071e4"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 51,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_051_complete_common_scores.npz",
+        "cache_sha256": "7ff922fe9011e65311e993749d1aed7eb8794e39de5946a048bfc86de2a66c96"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 52,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_052_complete_common_scores.npz",
+        "cache_sha256": "3045c21f3fb76044da59bf6a636e801807f32f1743562379ff9563e0228a72b8"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 53,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_053_complete_common_scores.npz",
+        "cache_sha256": "47120c15ee6911f3c356ecd30b5c8127692647007ec31b00711968f6c8732b9e"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 54,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_054_complete_common_scores.npz",
+        "cache_sha256": "69274c5193d948ae7cf171167325d8e07ca300434ee2ec87ea9c47b53e20a287"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 55,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_055_complete_common_scores.npz",
+        "cache_sha256": "44e799199648cf59a278b1e22f1eb76236634fc66b4a6bc3d02baf0761a56437"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 56,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_056_complete_common_scores.npz",
+        "cache_sha256": "26fc14d03ac6904fc55a930f97bb940e156cfda82660aa6e8fdb77b420d0b523"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 57,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_057_complete_common_scores.npz",
+        "cache_sha256": "98db77d0837aff2fe1ccbc9c7b491d7868e001b3efe98c90b0d1eb959740e848"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 58,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_058_complete_common_scores.npz",
+        "cache_sha256": "16a1d5c049bbae65d5ddd09beb84400d79c059f038859cdc125032f837e2ee2c"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 59,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_059_complete_common_scores.npz",
+        "cache_sha256": "9a2134ab9e32fec16733fa4cb4b491d32e40c9d78df919b0f25b15ca48d864c4"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 60,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_060_complete_common_scores.npz",
+        "cache_sha256": "483d3960b0e7bb9f5f2a5f8613ade5de377f24ec492ac77870e1104348522828"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 61,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_061_complete_common_scores.npz",
+        "cache_sha256": "0cf1baac6b79e02582c56efb256a32fcd039f5e10c4eb63ca72b3cffdf1dfbfa"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 62,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_062_complete_common_scores.npz",
+        "cache_sha256": "254b07edff033f74b3bdfc2f37acbd2c33a377dfe4e969dad69fd75138162d42"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 63,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_063_complete_common_scores.npz",
+        "cache_sha256": "731ef3f1d2347553c84cd0ad2d42bd29ec5356e1a8bd8da06c51dad43fbea4ec"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 64,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_064_complete_common_scores.npz",
+        "cache_sha256": "1173abd344438028730cf2a3f5f8217d131b8e8e7a3947cd83258d05b5875d39"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 65,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_065_complete_common_scores.npz",
+        "cache_sha256": "93ede722f2a494b0327b9ce151628a1965b27c46adf45d87a74e0f98c34347a6"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 66,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_066_complete_common_scores.npz",
+        "cache_sha256": "21e58c1f49a6ee7c3b559780c75f9816db3adc62f1beb8a0e76352078fb06a02"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 67,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_067_complete_common_scores.npz",
+        "cache_sha256": "54827a43e2d16ae49c105c93162fdc800e8903da2d942445c5cb5b3297fd1e77"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 68,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_068_complete_common_scores.npz",
+        "cache_sha256": "af9ecce0f3b36ebb519023776fd28e15f06a949dd1da497c7a43b2671949b242"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 69,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_069_complete_common_scores.npz",
+        "cache_sha256": "b49b2a67b84e87e8b39627bcc9c5ba0af041be98e1c72bcc0a3aff2d3476a358"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 70,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_070_complete_common_scores.npz",
+        "cache_sha256": "f3641c1b64a6b1d9a4defbd8fbb7970d76ad1a29a8476e1e3a589e3ff5d4f92e"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 71,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_071_complete_common_scores.npz",
+        "cache_sha256": "3b87141a5370b815df2ec5dc50140046cf0559b81ee38982d6f0688d42a25397"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 72,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_072_complete_common_scores.npz",
+        "cache_sha256": "e9c5077132c5b667b14d816bc60748fef455a35ff687dec60b0ae3c2b5482a89"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 73,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_073_complete_common_scores.npz",
+        "cache_sha256": "b53cee88c15b7d28cec28a1db558f23c27ccb8a7f711a5ca3ad9596fdd6a6731"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 74,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_074_complete_common_scores.npz",
+        "cache_sha256": "ed5c7aede2cd88cbd150b811dfc5b9561db7cc7b8df3ee993027c69d792ca37f"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 75,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_075_complete_common_scores.npz",
+        "cache_sha256": "d05cc9176869e58439ec22a167a82d25fa56ef559c74be10c98187f6e2e13dde"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 76,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_076_complete_common_scores.npz",
+        "cache_sha256": "12fd30b987395a70c9f43c407fdaf61ba3f74a346aca648f368ee00417237a73"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 77,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_077_complete_common_scores.npz",
+        "cache_sha256": "3769fbe72303106f3411b3dad932ba88c15f51c4bc55ae708cb3b046972f52ab"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 78,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_078_complete_common_scores.npz",
+        "cache_sha256": "c88bd1ebdc5450089d65c93e006fa3e241838e2179fd8b1291a9be6d0322261e"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 79,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_079_complete_common_scores.npz",
+        "cache_sha256": "a96e15db31713f17b5a0b9362e4a0d7df30808cc6b61874fb75c215e0bca6d1b"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 80,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_080_complete_common_scores.npz",
+        "cache_sha256": "5347fc6f363b14c4c22b242ed8196b2e4031bd597ddfb42a9fe3610c56eb946c"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 81,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_081_complete_common_scores.npz",
+        "cache_sha256": "337a76cb873deafb8d319ae9c6926875d159830834eea6ada3759db41cc2be86"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 82,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_082_complete_common_scores.npz",
+        "cache_sha256": "881a215377c0ee3d5327e8d688ceb3d3deddb180673ba35d5f2a8fc35f3de594"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 83,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_083_complete_common_scores.npz",
+        "cache_sha256": "67c96a6a16e9ef40d5cbbdd0091ed99b943206a2086bc1b14b55eaa75385edcb"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 84,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_084_complete_common_scores.npz",
+        "cache_sha256": "f751552e7fdccfa78da5b8139b8ef7c88a13ef212bde841ebccb30b1e1d33c7a"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 85,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_085_complete_common_scores.npz",
+        "cache_sha256": "34b77dc1934d8e5fbc4634ffd94a58d010805221f4c53041089a0dc850601bf0"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 86,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_086_complete_common_scores.npz",
+        "cache_sha256": "50c3e73211a87a2dd27d990df9f8ccee37d441b3b36e83930231bd6a63acf89a"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 87,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_087_complete_common_scores.npz",
+        "cache_sha256": "889e959f8eb4d2afc218942b5066e3bd71f254af93effe74f8a1a61573bf4bb3"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 88,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_088_complete_common_scores.npz",
+        "cache_sha256": "1caec95976d0f124d60538a95942ab4c0a337392d7d863f24a59848c0586e849"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 89,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_089_complete_common_scores.npz",
+        "cache_sha256": "17dffea7591106fe8c49694579930885117f456b4084ef7a9f3eae4884672b91"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 90,
+        "candidate_count": 25241,
+        "mapped_test": 15,
+        "candidate_test": 15,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_090_complete_common_scores.npz",
+        "cache_sha256": "b85d291f8070e605d58affd4e093a0b0ac4aca640009fd8cbd7b067174f4252b"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 91,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_091_complete_common_scores.npz",
+        "cache_sha256": "a16af3e5e0167bf1c62a4e103634d693cd1b83aa27607585d2ea4b77cbe32ecf"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 92,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_092_complete_common_scores.npz",
+        "cache_sha256": "6497772869e266fc65d28df8819f0696522bf5e6018c534c67fcaa5aec332c97"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 93,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_093_complete_common_scores.npz",
+        "cache_sha256": "a82dab4d6b196e8fbca58f97c67e7642fe23429e34650ae253f8ce44fd915054"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 94,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_094_complete_common_scores.npz",
+        "cache_sha256": "3cd57e5380cd4bd2414bb952140aff5d6fb7aeca5231d8ea496e8f1a5b5cfc73"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 95,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_095_complete_common_scores.npz",
+        "cache_sha256": "23b66751ce14dd89bcfc6a576805af949bb342609c192fa180eac44f4300b0d9"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 96,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_096_complete_common_scores.npz",
+        "cache_sha256": "7165c0961dc2f8696f6af1e771fc2c70e61307fb583cb910812459133039f255"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 97,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_097_complete_common_scores.npz",
+        "cache_sha256": "0e58aac1232fbd2fc9745e04eb8f13ee8975549e6dde84fe03ab279a2c9eb8c8"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 98,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_098_complete_common_scores.npz",
+        "cache_sha256": "8c27fee555bd121a599a0274810b5ff782d61dcbb066bc0b80e4bc7e0eecf128"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 99,
+        "candidate_count": 25243,
+        "mapped_test": 17,
+        "candidate_test": 17,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_099_complete_common_scores.npz",
+        "cache_sha256": "bcd07cad748f3f7f3fdb49d3d512d8ad9558b97e99ed73e9ba93313a7c069797"
+      },
+      {
+        "trait": "kernel",
+        "repeat": 100,
+        "candidate_count": 25242,
+        "mapped_test": 16,
+        "candidate_test": 16,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_100_complete_common_scores.npz",
+        "cache_sha256": "eb69127d9976805029844874f5674a4728c2b910cdb26e0dad8f4a4d5f2bda57"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 1,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_001_complete_common_scores.npz",
+        "cache_sha256": "48a07262bda84e03d252ab707dc967a7127883b1545d7ae95693bc2d53e1167b"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 2,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_002_complete_common_scores.npz",
+        "cache_sha256": "923acedbef9939e6a2ae18baeb1031573902f9d2ba473951080cd22d820ec264"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 3,
+        "candidate_count": 25233,
+        "mapped_test": 9,
+        "candidate_test": 9,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_003_complete_common_scores.npz",
+        "cache_sha256": "a473729e08d902062f139e9cb99654a4c96766e0d01ee54570d11f75c6b9c0e1"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 4,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_004_complete_common_scores.npz",
+        "cache_sha256": "d47fabe54cf48be9ca0f198609b790ef21d63a93e578bf6d0a198be910c976b6"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 5,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_005_complete_common_scores.npz",
+        "cache_sha256": "3b800888808f930ba9ac6b953f059eb874a174e27675feccb1506cfbba4e0365"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 6,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_006_complete_common_scores.npz",
+        "cache_sha256": "c0735945db7b085a8f94588f9d346338160978970134c5a6d7b2029cfe04f3fb"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 7,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_007_complete_common_scores.npz",
+        "cache_sha256": "006fb59e125930ecca29cba4f98cf7f09c4602f72fd7eba2b2d9b458b3d47488"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 8,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_008_complete_common_scores.npz",
+        "cache_sha256": "8b903e966fee7c2815883cfea6393873823c648a722a864f64d2cfee4dc7fee7"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 9,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_009_complete_common_scores.npz",
+        "cache_sha256": "7e4b1212e1d37aa37873d0e0c80c74e343dce089015fdb3e4187352c4e6ee07a"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 10,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_010_complete_common_scores.npz",
+        "cache_sha256": "0ae6f5ffb44235800a51a79987dabd239a992c6ec2c411e33800ce8638f3c421"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 11,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_011_complete_common_scores.npz",
+        "cache_sha256": "32f84f3506d44b86f7cd1e24c261369844baaa08ba57f5b6dfdff59db3a8f2ec"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 12,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_012_complete_common_scores.npz",
+        "cache_sha256": "3876c1b86d16a5e0a4638396dc5b2494aaf6aaf57bfd98d328c08b8c60e11812"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 13,
+        "candidate_count": 25232,
+        "mapped_test": 8,
+        "candidate_test": 8,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_013_complete_common_scores.npz",
+        "cache_sha256": "b052da53ce3dfc2aed1ed1eee863c7b4e015016d66c172c22c8e2809fb3bbecf"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 14,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_014_complete_common_scores.npz",
+        "cache_sha256": "ae30486a590db7be1f1ed58399d97468dccc0a7124c17a035a61cc41cd54d6a1"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 15,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_015_complete_common_scores.npz",
+        "cache_sha256": "4c3d1b53f1df5b029342092b42183f2fb5d2ad557f5e103c898c4740669a808f"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 16,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_016_complete_common_scores.npz",
+        "cache_sha256": "730f7b86cd4851d4c8fa4b8a0e2cf8ee06619c9c16a99b349046bf57d38f187b"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 17,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_017_complete_common_scores.npz",
+        "cache_sha256": "3eba0cf19544d80cf18aa0e320c46a70889ec2016dd6281ede90f76f0e325293"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 18,
+        "candidate_count": 25233,
+        "mapped_test": 9,
+        "candidate_test": 9,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_018_complete_common_scores.npz",
+        "cache_sha256": "a9212de7f6b0af2753144a28e18251d8081806bc60c27ff5a59ae207b99a5929"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 19,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_019_complete_common_scores.npz",
+        "cache_sha256": "9b748cccfc61737891a5fe0f5fc6f2e26777f07f0827fcfc16c63928c119c6ab"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 20,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_020_complete_common_scores.npz",
+        "cache_sha256": "cdbad7c18f2b9d90ecea7963acd82c1ee7512823531fbf12ce0d9f00c5814ae4"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 21,
+        "candidate_count": 25233,
+        "mapped_test": 9,
+        "candidate_test": 9,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_021_complete_common_scores.npz",
+        "cache_sha256": "3240b25f2bca7696bcfcd21d85dc0ddd5e6c9242f7e637dfb6f84b606a828ee3"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 22,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_022_complete_common_scores.npz",
+        "cache_sha256": "6605dfc036650486d58797130a9b9458df1021e052ba32eb5c4af1c583467196"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 23,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_023_complete_common_scores.npz",
+        "cache_sha256": "a3367a22436c4f7975dc8821494b270d52ccee8a8f81d7d836310869450c748e"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 24,
+        "candidate_count": 25233,
+        "mapped_test": 9,
+        "candidate_test": 9,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_024_complete_common_scores.npz",
+        "cache_sha256": "e8952c4a3d73e828703c900a0d44c7cd69171a5bc8179880f6534178295cf93c"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 25,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_025_complete_common_scores.npz",
+        "cache_sha256": "2a515b5dfa9489998cc099665ffacd1cef1bb169e74499e72ae89727cc9eb9f9"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 26,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_026_complete_common_scores.npz",
+        "cache_sha256": "23b4285cbbddea635f58d569834544b510be89a798725f93bca63dfc17b942bb"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 27,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_027_complete_common_scores.npz",
+        "cache_sha256": "ccddeab506464b6a1e7b7f5c7d9749e93f03b369dfa6726b34416b8e149b135b"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 28,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_028_complete_common_scores.npz",
+        "cache_sha256": "709ba31e516fc333ffd82ea9eea57121ec56193700c747a4faa4ba66ff02604f"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 29,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_029_complete_common_scores.npz",
+        "cache_sha256": "70270be6f56cebf1035e1bf56550ce57578ab362b7c29abb128fe767c7973d5f"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 30,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_030_complete_common_scores.npz",
+        "cache_sha256": "d8cf19b6a5c540386eb26a2a0d19d2242a79ebd7d389632afbf690495ee27bda"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 31,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_031_complete_common_scores.npz",
+        "cache_sha256": "9262b6e20d93d4de85bf1d5042bddedc40ec05ff272135e03d54d6ac1404ec62"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 32,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_032_complete_common_scores.npz",
+        "cache_sha256": "51862b50a5d3a1a6e90895bf87548125231615b4a8ebaaacfcba5a51abe1c14d"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 33,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_033_complete_common_scores.npz",
+        "cache_sha256": "58f96c13db64207dddb96af54ababb474839dec0166b689f39ca8df605ecf55a"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 34,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_034_complete_common_scores.npz",
+        "cache_sha256": "cc340704574d8fbede0730f7c618916cc0920a4678f8ee262dfd8aa8627fbe58"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 35,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_035_complete_common_scores.npz",
+        "cache_sha256": "073296e1afb61a16c7768bde2cfdc2a79ee8d74234186bf096786f63b45190e3"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 36,
+        "candidate_count": 25233,
+        "mapped_test": 9,
+        "candidate_test": 9,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_036_complete_common_scores.npz",
+        "cache_sha256": "c6e38e564142262447ecd419c7e9d99467f739890077e5f19bdd2085f2b9788c"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 37,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_037_complete_common_scores.npz",
+        "cache_sha256": "827f4c91a094527baccdd8d6d150595614729ddd1d78f8dc69ced60c4fd7f5f0"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 38,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_038_complete_common_scores.npz",
+        "cache_sha256": "93514f5ab84271152ea6a4ca6941eb311bab2f9726c1194a9dcc499607384b29"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 39,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_039_complete_common_scores.npz",
+        "cache_sha256": "f4357fae1ca54c65c40f8fcb877af1641e7811b8b8829498aae40edd6a8d8507"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 40,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_040_complete_common_scores.npz",
+        "cache_sha256": "69cb8f380d8baf85c7d5749216a0e75c21ef24e3a954b03c42485d7a2c274a16"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 41,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_041_complete_common_scores.npz",
+        "cache_sha256": "dea9152cbee96c17830dc240d31deb6fa99493552b879cc344a3e3446a6c10cb"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 42,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_042_complete_common_scores.npz",
+        "cache_sha256": "4aad2eff27df03aec396ff9f51e70ad27f7020d81974a25de719ad9e31d47c59"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 43,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_043_complete_common_scores.npz",
+        "cache_sha256": "d27fb85be86452a7031056cd41beb681eb97a26d810d377ef528b06bf108c0ab"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 44,
+        "candidate_count": 25233,
+        "mapped_test": 9,
+        "candidate_test": 9,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_044_complete_common_scores.npz",
+        "cache_sha256": "258da6faf60e08c77f7f8156789096b6aca30e5e43274483a1ce9f2a5c41f0b9"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 45,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_045_complete_common_scores.npz",
+        "cache_sha256": "5f063a786225e4064a7923dc50bf88753803248e2b45e3b98e0d0b930e56c98e"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 46,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_046_complete_common_scores.npz",
+        "cache_sha256": "a6e7ff0b98039d0bca6a7967f7f092d0867e96bd87176da241b8fbc96de2b882"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 47,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_047_complete_common_scores.npz",
+        "cache_sha256": "d5ddb9753f2c8e714c1c69b30d5516c392b233161593926c87338282db1f9eba"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 48,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_048_complete_common_scores.npz",
+        "cache_sha256": "c90d8ec9ab40d655680bc785feec5eb0e14269d4e49efababf9940ab3721d160"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 49,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_049_complete_common_scores.npz",
+        "cache_sha256": "9e738cfcbc4647189c1e62a907a636c04c8e1be39720c8eb5b3a78c095310f65"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 50,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_050_complete_common_scores.npz",
+        "cache_sha256": "a8f0a04bf9f7ab83989c15b6c4549280453cdb22ff3f3fb2154eb5f0bc16d62b"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 51,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_051_complete_common_scores.npz",
+        "cache_sha256": "6d2f2a6ed33b4927f4716a2c98becaf2488ece940d84c4aa4c5ebb8a0245b0fd"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 52,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_052_complete_common_scores.npz",
+        "cache_sha256": "b3b45cccfb8fa1efa4ebaa25a159b51f9c3c8b65d6adffcc26ce7c50c3aa829b"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 53,
+        "candidate_count": 25232,
+        "mapped_test": 8,
+        "candidate_test": 8,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_053_complete_common_scores.npz",
+        "cache_sha256": "6b80eb0d74baba1119cde270a4d96d9cf335115d21952fac454fa277f626d1f7"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 54,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_054_complete_common_scores.npz",
+        "cache_sha256": "5ad01dcda314b40fcd2dab87fe0a6c00af68fea4cc2eb99aa4ea655420ef03eb"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 55,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_055_complete_common_scores.npz",
+        "cache_sha256": "5b6fd848bfc5cbb595618461c54d962410941780c5cf3459d6bdd46eb47280c9"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 56,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_056_complete_common_scores.npz",
+        "cache_sha256": "70f37d6617df2e52e8256370be6ae6ba89514b8ce93625fcb71a3b2568ef1255"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 57,
+        "candidate_count": 25233,
+        "mapped_test": 9,
+        "candidate_test": 9,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_057_complete_common_scores.npz",
+        "cache_sha256": "4b4eb9227a218e74cbbb7ff65046737efed2d36fcb4eaa6f000c0b55abac0135"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 58,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_058_complete_common_scores.npz",
+        "cache_sha256": "4d6a51be43bdb29bd1c043ae06b2ca0acee021bb836efb737747e76dbd160d4a"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 59,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_059_complete_common_scores.npz",
+        "cache_sha256": "e2f09dc60ae1a8c892808610547da9d435b745590e5bf96bf2ed84db70115a22"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 60,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_060_complete_common_scores.npz",
+        "cache_sha256": "6bd724910167dfdf12846d080526630f1cf74d5800c9456db2b947644a5d1869"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 61,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_061_complete_common_scores.npz",
+        "cache_sha256": "d74b3bc5aa245b1b07d8eddeff69970d628037995fda4265141f684ae8861933"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 62,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_062_complete_common_scores.npz",
+        "cache_sha256": "2b91e84f7c46d8ab749f3e778a5f276fd9c4b6bef18dd45324548db09ff938cb"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 63,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_063_complete_common_scores.npz",
+        "cache_sha256": "b72ffa1dd70f0301fe8fb3a6df94f52926382cb644a62deb0da650fb707b5cec"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 64,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_064_complete_common_scores.npz",
+        "cache_sha256": "d5d971e71667415622341744f95fabb1ce9610ad552886e79380deb77000a35a"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 65,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_065_complete_common_scores.npz",
+        "cache_sha256": "f0a923453155e7752483235b0b5e61a97845430f70eeea7b5c0505b4514710dd"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 66,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_066_complete_common_scores.npz",
+        "cache_sha256": "0356b8563a7b1b01480a2aa3b2ebdd4ef94f03f4bcb650508fed1acad5b74f11"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 67,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_067_complete_common_scores.npz",
+        "cache_sha256": "53ec594abf843352cb7559833bb1adf3401d5813b0c417644f034175a744a7c7"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 68,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_068_complete_common_scores.npz",
+        "cache_sha256": "4525f3190a8a0679c29f2f09097400de8934fa219995040aecb483926ac05c0d"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 69,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_069_complete_common_scores.npz",
+        "cache_sha256": "4a11151fdc0a5de312590ddbbda0cebc3c2e97ac0c0282d94326f0bfd1d4395d"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 70,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_070_complete_common_scores.npz",
+        "cache_sha256": "cf1a1c312a11e936cca4ee3b381157c38c9b0ecb5d5f1ba90683491b82dbf0b7"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 71,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_071_complete_common_scores.npz",
+        "cache_sha256": "fa4a53adb51bb505f5abaa77f8f1b29a964f34c5b934fe211c925ceec8856b6a"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 72,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_072_complete_common_scores.npz",
+        "cache_sha256": "7363f0d91ef6966030a5cab575a738473e29682a7f5540dd2ce677607c6c0b50"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 73,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_073_complete_common_scores.npz",
+        "cache_sha256": "db80de31545127ab3713bb597f3402e16353d50eab1659538f97990c56902af9"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 74,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_074_complete_common_scores.npz",
+        "cache_sha256": "d62c6ea31a52396c497564077750a49dfcbb03060d380dc48c4a12dc1f2ac78f"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 75,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_075_complete_common_scores.npz",
+        "cache_sha256": "9a06c55ec1bdc5e436412ee17dc656aeb5f761dfee67af5f41a00852a6703d41"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 76,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_076_complete_common_scores.npz",
+        "cache_sha256": "b0dddaf3e77ee4ca818edc2f29be9a922a24c805954e8bcb6a5b13b87f42d133"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 77,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_077_complete_common_scores.npz",
+        "cache_sha256": "f925cfc89cf4a9b2f72a1480fcc2e19f48e7b69baf89401c61b7c73ef474463d"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 78,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_078_complete_common_scores.npz",
+        "cache_sha256": "c509eeacb6df8b8ac96e4411ad3ad9f69b8ad2f8ca022fd15c38b1ade78bde80"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 79,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_079_complete_common_scores.npz",
+        "cache_sha256": "95c343ca4511e73a28c3355710f12e5fc1bd51bff97507695a926987d704a51e"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 80,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_080_complete_common_scores.npz",
+        "cache_sha256": "3aa8c86471c4400d9bd07ec54589815c3365128423d270f289edc441bf3c89bd"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 81,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_081_complete_common_scores.npz",
+        "cache_sha256": "a51d893c3dee9f77bd887248925e159fc64aea45bdfede4f22f9e9c440aecc3f"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 82,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_082_complete_common_scores.npz",
+        "cache_sha256": "3c8b58aaf2b5f8b1d385d359d288278be16f387cb23948c9fa54073f4aaab7b9"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 83,
+        "candidate_count": 25233,
+        "mapped_test": 9,
+        "candidate_test": 9,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_083_complete_common_scores.npz",
+        "cache_sha256": "a13895f7b0a5fd08f4458976f819e9dcba93daea037a4955c10e88f2b0ad340a"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 84,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_084_complete_common_scores.npz",
+        "cache_sha256": "bcf66685f4755fa6c3a27942a5b6256e3c8110b4fce3197e45c1fa76f09745e5"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 85,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_085_complete_common_scores.npz",
+        "cache_sha256": "8cb6a6d816659599f93f0745e77e562279f85f07e9e596103779aa2b6b9c78f1"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 86,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_086_complete_common_scores.npz",
+        "cache_sha256": "609fee28cb904380b5d866c980c75a386fa061eb86d406768b2432b75cfaaa1b"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 87,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_087_complete_common_scores.npz",
+        "cache_sha256": "b7b8f886e6bbf581bc7920c11560c5a1a94f081b765199d5d770934af4b69fda"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 88,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_088_complete_common_scores.npz",
+        "cache_sha256": "de2fbd2426deb01e3bab8ca1e15aaae4bcd62311adfa3b6442f8d021c646e28a"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 89,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_089_complete_common_scores.npz",
+        "cache_sha256": "e32b9e356d69e5ed0f3a482d3bcc59c11ffd51c5a5f486469bbeac66a558e2f8"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 90,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_090_complete_common_scores.npz",
+        "cache_sha256": "37f20bf4b15c51a215f956a0fa3e200ee8d91ac383cf87a9e8f9c0d6ba29be6e"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 91,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_091_complete_common_scores.npz",
+        "cache_sha256": "f42374e297d15b5c862d38ce769c1e40f8457dc76552b591159ac12b8b222953"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 92,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_092_complete_common_scores.npz",
+        "cache_sha256": "e8d61474c350801a562797b12a9966ef4b07792933b72560b5eaf1f003668d8d"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 93,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_093_complete_common_scores.npz",
+        "cache_sha256": "57bbaca88f9e19855c2af0e9e35ecddd1b3b455052f6c86fbbb9ffe76c9d8c92"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 94,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_094_complete_common_scores.npz",
+        "cache_sha256": "79400873d8904f3b9cf38b5d3484aab8288a2207934eb1dd1bdc1103696c95c0"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 95,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_095_complete_common_scores.npz",
+        "cache_sha256": "80daad2d5c90cec6b122c2ba3f33e2c2d58ece0d3dfff1d65e1584f165f05c13"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 96,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_096_complete_common_scores.npz",
+        "cache_sha256": "e94fd3f12f1afb270be00db7c7f8dbcfb284dd55c555a69a1676ffd1e433f8f1"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 97,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_097_complete_common_scores.npz",
+        "cache_sha256": "106a13216c1797990b7b04a85dd870986b7eb2ea6aae7c927e075dd5b9ef0c80"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 98,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_098_complete_common_scores.npz",
+        "cache_sha256": "05da85dc751fa2770a4ad61e01d4aba753ee286eb4c7c23e716989658ab2f33d"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 99,
+        "candidate_count": 25234,
+        "mapped_test": 10,
+        "candidate_test": 10,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_099_complete_common_scores.npz",
+        "cache_sha256": "b635b3350eee81e473e6380b3347838e670d7fbf818d338752c3bdd26918144a"
+      },
+      {
+        "trait": "TBN",
+        "repeat": 100,
+        "candidate_count": 25235,
+        "mapped_test": 11,
+        "candidate_test": 11,
+        "cache": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_100_complete_common_scores.npz",
+        "cache_sha256": "702c82d445ddb447498edea81189fb5972bac4b45ad58f4f3bf0e681dd23de2d"
+      }
+    ]
+  },
+  "inputs": {
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\common_gene_identity_order.csv": {
+      "bytes": 6170504,
+      "sha256": "0c9e0bd0fb11779e60fa56253a52427996aedf96fe20e078eaf241642facda16"
+    },
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\config\\historical_splits_unchanged.json": {
+      "bytes": 650144,
+      "sha256": "cb0cd238b3408aef6398bdabf322fbc12dd3678e61d18a95fb3593b09d40c75d"
+    },
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\execution_20261127_v1\\rankings\\kernel_001_complete_common_scores.npz": {
+      "bytes": 1288532,
+      "sha256": "74f83c73e8ed51b96b804e9fdaf1761658535094c8e88395c38d45d8c0f3ba7a"
+    },
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\weak_seed_execution_20261127_v2\\rankings\\TBN_001_complete_common_scores.npz": {
+      "bytes": 1731739,
+      "sha256": "48a07262bda84e03d252ab707dc967a7127883b1545d7ae95693bc2d53e1167b"
+    },
+    "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full\\maize_gene_emb.npy": {
+      "bytes": 136098944,
+      "sha256": "af2cd616677db9397e004f72cde3e3e0b9378496a857731dd6eda820ba8dfe4f"
+    },
+    "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full\\maize_gene_ids.txt": {
+      "bytes": 708848,
+      "sha256": "b17031fc6159433304433e425b469e1988e59991f297ef8563e6c1eb8a33d3b9"
+    },
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\ranking_optimization_v1\\config\\predeclared_protocol.json": {
+      "bytes": 4283,
+      "sha256": "a7c14f2ba5d259d3dd22bb1632701e6986dafb01af5cb106582ba6aa0dffe2e2"
+    }
+  }
+}

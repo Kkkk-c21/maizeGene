@@ -1,0 +1,272 @@
+{
+  "counts": {
+    "atlas_candidate_study_ids": 29,
+    "atlas_candidates_without_old_pair": 316,
+    "atlas_gene_mapping_audit_rows": 4196,
+    "atlas_height_pmids_all_locus_records": 24,
+    "atlas_mapped_candidate_genes": 316,
+    "atlas_original_single_intragenic_priority_genes": 94,
+    "atlas_raw_height_rows": 3908,
+    "confirmed_independent_cohorts": null,
+    "eligible_source_components": 3,
+    "eligible_weak_genes": 39,
+    "eligible_weak_papers": 5,
+    "genome_count": 44303,
+    "harmonized_LD_block_count": null,
+    "literature_records": 268,
+    "mapped_candidate_papers": 10,
+    "partition_genes": {
+      "functional_case": 3,
+      "test": 6,
+      "train": 29,
+      "validation": 4
+    },
+    "partition_groups": {
+      "test": 1,
+      "train": 1,
+      "validation": 1
+    },
+    "priority_genes_by_row_decision": {
+      "quarantine_feature_dependent_nomination": 37,
+      "quarantine_seedling_endpoint": 20,
+      "reported_candidate_outside_single_gene_intragenic_numeric_P_subset": 224,
+      "unmapped_or_locus_only": 0,
+      "weak_GWAS_seed_candidate": 39
+    },
+    "provisional_components_all_mapped_papers": 6,
+    "repeat_genes_multi_paper": 2,
+    "reported_panel_collections": 12
+  },
+  "execution_utc": "2026-11-09T14:08:03.746367+00:00",
+  "inputs": {
+    "decision_report.md": {
+      "bytes": 8556,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\decision_report.md",
+      "sha256": "cb347cbc13884da5529ccc79d4060e7d1defecfc31bd408e9f42f3c3e72b58f1"
+    },
+    "feature_aliases": {
+      "bytes": 2977994,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\query_aliases.parquet",
+      "sha256": "96c6ca7a5b49fefdd0ea7cb8f6686a00c7aead8c6ae8423369a96bf765942a54"
+    },
+    "feature_builder": {
+      "bytes": 8699,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\src\\build_features.py",
+      "sha256": "29967bfb49a527e959782838e719b8b86d07cd68bb0067729b51afb0d763fe49"
+    },
+    "feature_manifest": {
+      "bytes": 11324,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\manifest.json",
+      "sha256": "d8e74e285f7a2361ef1fddab889bbe8e5cf7d4490b5c8e3634b8cb4e1225fb3d"
+    },
+    "feature_matrix": {
+      "bytes": 2254981,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet",
+      "sha256": "b4b424f2f4ec2d5a13bb0afbbb0b551cecc1d245e4a3bcc00f0fb336eda2cee3"
+    },
+    "feature_provenance": {
+      "bytes": 1973,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\feature_provenance.json",
+      "sha256": "b917b155507bf038d53910af23e9faccf7000352d5e8821789d6e627e798278f"
+    },
+    "gene_id_mapping.csv": {
+      "bytes": 777245,
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_id_mapping.csv",
+      "sha256": "8dca47e6ad885a178bcec87dd499cbadf596d0c1bfab5a0e19509775a637cc1b"
+    },
+    "gene_trait_evidence.csv": {
+      "bytes": 17852702,
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_trait_evidence.csv",
+      "sha256": "16d71af0fdc38d2970bcbbb318916b867805bcc5153229075cded684d1028802"
+    },
+    "gene_trait_labels.csv": {
+      "bytes": 7980234,
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_trait_labels.csv",
+      "sha256": "dd189378803c24556b5fdd0495744fb46097a0bb2807d8a9f952d0bac83358a2"
+    },
+    "gene_xrefs": {
+      "bytes": 12072760,
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_xref.csv",
+      "sha256": "4df21cb655f6f370cfce9acc5bc992fa0cc1d4faccdbd817671ae0e3fe5c27e0"
+    },
+    "genes": {
+      "bytes": 15532737,
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv",
+      "sha256": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3"
+    },
+    "gwas_evidence_levels.csv": {
+      "bytes": 23344967,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_evidence_levels.csv",
+      "sha256": "e87665f1207b77c53f7b2a16292e64c75ac789c814ea968613751cde9a3f5443"
+    },
+    "gwas_existing_overlap.csv": {
+      "bytes": 1440282,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_existing_overlap.csv",
+      "sha256": "56939f692703275be773d251003128c2fcb75eb65612063f261fe9a1af4bf066"
+    },
+    "gwas_gene_mapping_audit.csv": {
+      "bytes": 32439743,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_gene_mapping_audit.csv",
+      "sha256": "711edba07f745ad292151d1d14c379e401b62a61482ef0a57b9079374638fc72"
+    },
+    "gwas_raw": {
+      "bytes": 1142883,
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-09\\files-pasted-by-the-user-v1\\outputs\\experiments\\gene_trait_v1\\height_ranker_v0_1\\inputs\\gwas_association_result_for_maize.txt.gz",
+      "sha256": "08e8e8304b9aae9beee3b399bcd5566847887296456bf951cb90bd543d7a84c7"
+    },
+    "gwas_source_manifest.json": {
+      "bytes": 10966,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_source_manifest.json",
+      "sha256": "7913dda6e1d058d0f1f4ef39ed90c8c50c9b05f2a6018e4fe26c526842f2e8f0"
+    },
+    "gwas_trait_coverage.csv": {
+      "bytes": 85561,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_trait_coverage.csv",
+      "sha256": "a894fcfd5982fa095990a2568fdeaf23603e6c07ef55536f8282a1765fa7ea72"
+    },
+    "paper_classification.csv": {
+      "bytes": 123490820,
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\paper_classification.csv",
+      "sha256": "99199c3a0742b68fb6882820734cf500e9388ee7cf6374ce14ed62d0b1c54adc"
+    },
+    "papers_master.csv": {
+      "bytes": 265377642,
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\papers_master.csv",
+      "sha256": "50b21f2ea29a2625f9c496ee395664e84dce1260d200e47dfb92f65ae6283820"
+    },
+    "prior_model_config_context_only": {
+      "bytes": 71300,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\models\\model_config.json",
+      "sha256": "f37865911e8d617032dc27eb3b41df7098a4dc9cb9b02650642c1e86fa9f8898"
+    },
+    "trait_model_readiness_after_gwas.csv": {
+      "bytes": 113267,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\trait_model_readiness_after_gwas.csv",
+      "sha256": "668507d0b98301228e79e4955a3ef0396eda7f12b815a92670c060b5910a9d50"
+    },
+    "trait_sample_statistics.csv": {
+      "bytes": 27418,
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\trait_sample_statistics.csv",
+      "sha256": "451bc42b9c0d021ffdcda12d3f063c899d4adae4161d11891a5884899aa74060"
+    },
+    "trait_tiers": {
+      "bytes": 6461236,
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\trait_evidence_tiers.csv",
+      "sha256": "16651bc8db4163cad21f0538efa9433c380ff817441fb60308786e26673332de"
+    }
+  },
+  "model_config": {
+    "annotation_release": "Zm00001eb.1",
+    "evaluation_k": [
+      20,
+      50,
+      100
+    ],
+    "genome_gene_count": 44303,
+    "k_neighbors": 5,
+    "min_modalities": 1,
+    "name": "MaizeGene-Trait Similarity Ranker v0.1",
+    "primary_test_anchor_pmid": "31590656",
+    "random_seed": "height-ranker-v0.1/20261109",
+    "score_spec": {
+      "domain": "Jaccard on frozen InterPro/Pfam composite signatures",
+      "fusion": "equal average of available modality top-k means",
+      "ortholog": "Average species-specific cosine among shared represented taxa, log1p counts / log(101), identities / 100",
+      "pan": "0.5 Jaccard on PanGene IDs + 0.5 min/max on member-model totals"
+    },
+    "target_validation_fraction": 0.15,
+    "tie_score_decimal_places": 12,
+    "trait_aliases": [
+      "株高",
+      "plant height",
+      "height",
+      "PPTO:0000126"
+    ],
+    "trait_id": "PPTO:0000126",
+    "trait_name": "株高",
+    "weights": {
+      "domain": 1,
+      "ortholog": 1,
+      "pan": 1
+    }
+  },
+  "model_feature_source": {
+    "coverage": {
+      "has_domain": 27512,
+      "has_ortholog": 29973,
+      "has_pan": 36057
+    },
+    "domain_evidence_ids": [
+      "EVIDENCE:55213ee5f5ceb2db"
+    ],
+    "domain_gene_pairs": 37230,
+    "domain_nodes": 4024,
+    "domain_provenance": "MaizeGDB B73 v5 InterProScan-derived hit edges",
+    "domain_raw_hits": 73786,
+    "domain_signature_combinations": 4842,
+    "material_coverage": "Excluded: no verified model-to-material mapping",
+    "model_numeric_columns": {
+      "ortholog": [
+        "ortholog_4530_count",
+        "ortholog_4530_one2one",
+        "ortholog_4530_one2many",
+        "ortholog_4530_many2many",
+        "ortholog_4530_identity_mean",
+        "ortholog_4530_identity_max",
+        "ortholog_4530_identity_sd",
+        "ortholog_4565_count",
+        "ortholog_4565_one2one",
+        "ortholog_4565_one2many",
+        "ortholog_4565_many2many",
+        "ortholog_4565_identity_mean",
+        "ortholog_4565_identity_max",
+        "ortholog_4565_identity_sd"
+      ],
+      "pan": [
+        "pan_group_count",
+        "pan_member_models"
+      ]
+    },
+    "no_features": 6232,
+    "ortholog_by_taxon": {
+      "4530": {
+        "edges": 61705,
+        "genes": 27447,
+        "identity_missing": 0,
+        "species": [
+          "Oryza sativa"
+        ]
+      },
+      "4565": {
+        "edges": 455825,
+        "genes": 27734,
+        "identity_missing": 0,
+        "species": [
+          "Triticum aestivum"
+        ]
+      }
+    },
+    "ortholog_edges": 517530,
+    "ortholog_evidence_ids": [
+      "EVIDENCE:compara_rice_0",
+      "EVIDENCE:compara_rice_1",
+      "EVIDENCE:compara_wheat_0",
+      "EVIDENCE:compara_wheat_1"
+    ],
+    "ortholog_nodes": 322682,
+    "ortholog_provenance": "Ensembl Plants release-63, Compara.116",
+    "pan_all_groups": 97202,
+    "pan_all_member_entries": 2280569,
+    "pan_b73_groups": 35009,
+    "pan_b73_pairs": 36057,
+    "pan_provenance": "MaizeGDB pan-zea.v4 Pandagma 20260719",
+    "sequence_expression": "Not activated in this first-pass protocol"
+  },
+  "prior_inputs_hash_only": [
+    "papers_master.csv",
+    "paper_classification.csv",
+    "trait_sample_statistics.csv",
+    "decision_report.md",
+    "prior_model_config_context_only"
+  ]
+}

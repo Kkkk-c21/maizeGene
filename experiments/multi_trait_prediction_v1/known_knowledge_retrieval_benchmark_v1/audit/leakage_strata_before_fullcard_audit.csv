@@ -1,0 +1,121 @@
+trait,method,stratum,K,stratum_positive_denominator,Hit_at_K_count,Recall_at_K_within_stratum,positive_rank_median,Hit_share_among_all_hits,direct_knowledge_interpretation,functional_sample_warning
+kernel,A0,ALL_MAPPED,20,60,0,0.0,12537.0,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,DIRECT_TARGET_TEXT,20,16,0,0.0,7846.0,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,NO_DIRECT_TARGET_TEXT_DETECTED,20,44,0,0.0,19660.0,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,POTENTIAL_SOURCE_ONLY,20,43,0,0.0,19013,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,UNRESOLVED_NOT_PROVEN_SAFE,20,1,0,0.0,21022,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,20,3,0,0.0,27652,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+kernel,A0,ALL_MAPPED,50,60,0,0.0,12537.0,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,DIRECT_TARGET_TEXT,50,16,0,0.0,7846.0,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,NO_DIRECT_TARGET_TEXT_DETECTED,50,44,0,0.0,19660.0,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,POTENTIAL_SOURCE_ONLY,50,43,0,0.0,19013,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,UNRESOLVED_NOT_PROVEN_SAFE,50,1,0,0.0,21022,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,50,3,0,0.0,27652,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+kernel,A0,ALL_MAPPED,100,60,2,0.03333333333333333,12537.0,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,DIRECT_TARGET_TEXT,100,16,2,0.125,7846.0,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,NO_DIRECT_TARGET_TEXT_DETECTED,100,44,0,0.0,19660.0,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,POTENTIAL_SOURCE_ONLY,100,43,0,0.0,19013,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,UNRESOLVED_NOT_PROVEN_SAFE,100,1,0,0.0,21022,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,100,3,0,0.0,27652,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+kernel,A0,ALL_MAPPED,500,60,3,0.05,12537.0,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,DIRECT_TARGET_TEXT,500,16,2,0.125,7846.0,0.6666666666666666,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,NO_DIRECT_TARGET_TEXT_DETECTED,500,44,1,0.022727272727272728,19660.0,0.3333333333333333,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,POTENTIAL_SOURCE_ONLY,500,43,1,0.023255813953488372,19013,0.3333333333333333,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,UNRESOLVED_NOT_PROVEN_SAFE,500,1,0,0.0,21022,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,500,3,0,0.0,27652,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+kernel,A0,ALL_MAPPED,1000,60,6,0.1,12537.0,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,DIRECT_TARGET_TEXT,1000,16,2,0.125,7846.0,0.3333333333333333,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,NO_DIRECT_TARGET_TEXT_DETECTED,1000,44,4,0.09090909090909091,19660.0,0.6666666666666666,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,POTENTIAL_SOURCE_ONLY,1000,43,4,0.09302325581395349,19013,0.6666666666666666,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,UNRESOLVED_NOT_PROVEN_SAFE,1000,1,0,0.0,21022,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,1000,3,0,0.0,27652,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+kernel,A1,ALL_MAPPED,20,60,0,0.0,12384.0,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,DIRECT_TARGET_TEXT,20,16,0,0.0,3423.5,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,NO_DIRECT_TARGET_TEXT_DETECTED,20,44,0,0.0,19878.5,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,POTENTIAL_SOURCE_ONLY,20,43,0,0.0,19574,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,UNRESOLVED_NOT_PROVEN_SAFE,20,1,0,0.0,24124,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,20,3,0,0.0,26923,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+kernel,A1,ALL_MAPPED,50,60,0,0.0,12384.0,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,DIRECT_TARGET_TEXT,50,16,0,0.0,3423.5,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,NO_DIRECT_TARGET_TEXT_DETECTED,50,44,0,0.0,19878.5,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,POTENTIAL_SOURCE_ONLY,50,43,0,0.0,19574,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,UNRESOLVED_NOT_PROVEN_SAFE,50,1,0,0.0,24124,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,50,3,0,0.0,26923,NA,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+kernel,A1,ALL_MAPPED,100,60,1,0.016666666666666666,12384.0,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,DIRECT_TARGET_TEXT,100,16,1,0.0625,3423.5,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,NO_DIRECT_TARGET_TEXT_DETECTED,100,44,0,0.0,19878.5,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,POTENTIAL_SOURCE_ONLY,100,43,0,0.0,19574,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,UNRESOLVED_NOT_PROVEN_SAFE,100,1,0,0.0,24124,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,100,3,0,0.0,26923,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+kernel,A1,ALL_MAPPED,500,60,5,0.08333333333333333,12384.0,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,DIRECT_TARGET_TEXT,500,16,5,0.3125,3423.5,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,NO_DIRECT_TARGET_TEXT_DETECTED,500,44,0,0.0,19878.5,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,POTENTIAL_SOURCE_ONLY,500,43,0,0.0,19574,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,UNRESOLVED_NOT_PROVEN_SAFE,500,1,0,0.0,24124,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,500,3,0,0.0,26923,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+kernel,A1,ALL_MAPPED,1000,60,8,0.13333333333333333,12384.0,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,DIRECT_TARGET_TEXT,1000,16,6,0.375,3423.5,0.75,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,NO_DIRECT_TARGET_TEXT_DETECTED,1000,44,2,0.045454545454545456,19878.5,0.25,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,POTENTIAL_SOURCE_ONLY,1000,43,2,0.046511627906976744,19574,0.25,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,UNRESOLVED_NOT_PROVEN_SAFE,1000,1,0,0.0,24124,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+kernel,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,1000,3,0,0.0,26923,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A0,ALL_MAPPED,20,53,4,0.07547169811320754,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,DIRECT_TARGET_TEXT,20,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,NO_DIRECT_TARGET_TEXT_DETECTED,20,53,4,0.07547169811320754,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,POTENTIAL_SOURCE_ONLY,20,14,4,0.2857142857142857,400.5,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,UNRESOLVED_NOT_PROVEN_SAFE,20,39,0,0.0,6858,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,20,2,0,0.0,19601.5,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A0,ALL_MAPPED,50,53,5,0.09433962264150944,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,DIRECT_TARGET_TEXT,50,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,NO_DIRECT_TARGET_TEXT_DETECTED,50,53,5,0.09433962264150944,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,POTENTIAL_SOURCE_ONLY,50,14,5,0.35714285714285715,400.5,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,UNRESOLVED_NOT_PROVEN_SAFE,50,39,0,0.0,6858,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,50,2,0,0.0,19601.5,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A0,ALL_MAPPED,100,53,7,0.1320754716981132,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,DIRECT_TARGET_TEXT,100,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,NO_DIRECT_TARGET_TEXT_DETECTED,100,53,7,0.1320754716981132,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,POTENTIAL_SOURCE_ONLY,100,14,5,0.35714285714285715,400.5,0.7142857142857143,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,UNRESOLVED_NOT_PROVEN_SAFE,100,39,2,0.05128205128205128,6858,0.2857142857142857,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,100,2,0,0.0,19601.5,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A0,ALL_MAPPED,500,53,14,0.2641509433962264,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,DIRECT_TARGET_TEXT,500,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,NO_DIRECT_TARGET_TEXT_DETECTED,500,53,14,0.2641509433962264,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,POTENTIAL_SOURCE_ONLY,500,14,8,0.5714285714285714,400.5,0.5714285714285714,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,UNRESOLVED_NOT_PROVEN_SAFE,500,39,6,0.15384615384615385,6858,0.42857142857142855,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,500,2,1,0.5,19601.5,0.07142857142857142,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A0,ALL_MAPPED,1000,53,18,0.33962264150943394,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,DIRECT_TARGET_TEXT,1000,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,NO_DIRECT_TARGET_TEXT_DETECTED,1000,53,18,0.33962264150943394,3646,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,POTENTIAL_SOURCE_ONLY,1000,14,10,0.7142857142857143,400.5,0.5555555555555556,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,UNRESOLVED_NOT_PROVEN_SAFE,1000,39,8,0.20512820512820512,6858,0.4444444444444444,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A0,VERIFIED_TARGET_FUNCTION_STRICT_V5,1000,2,1,0.5,19601.5,0.05555555555555555,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A1,ALL_MAPPED,20,53,1,0.018867924528301886,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,DIRECT_TARGET_TEXT,20,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,NO_DIRECT_TARGET_TEXT_DETECTED,20,53,1,0.018867924528301886,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,POTENTIAL_SOURCE_ONLY,20,14,0,0.0,418.0,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,UNRESOLVED_NOT_PROVEN_SAFE,20,39,1,0.02564102564102564,6870,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,20,2,0,0.0,19613.5,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A1,ALL_MAPPED,50,53,5,0.09433962264150944,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,DIRECT_TARGET_TEXT,50,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,NO_DIRECT_TARGET_TEXT_DETECTED,50,53,5,0.09433962264150944,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,POTENTIAL_SOURCE_ONLY,50,14,4,0.2857142857142857,418.0,0.8,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,UNRESOLVED_NOT_PROVEN_SAFE,50,39,1,0.02564102564102564,6870,0.2,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,50,2,0,0.0,19613.5,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A1,ALL_MAPPED,100,53,6,0.11320754716981132,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,DIRECT_TARGET_TEXT,100,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,NO_DIRECT_TARGET_TEXT_DETECTED,100,53,6,0.11320754716981132,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,POTENTIAL_SOURCE_ONLY,100,14,5,0.35714285714285715,418.0,0.8333333333333334,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,UNRESOLVED_NOT_PROVEN_SAFE,100,39,1,0.02564102564102564,6870,0.16666666666666666,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,100,2,0,0.0,19613.5,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A1,ALL_MAPPED,500,53,14,0.2641509433962264,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,DIRECT_TARGET_TEXT,500,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,NO_DIRECT_TARGET_TEXT_DETECTED,500,53,14,0.2641509433962264,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,POTENTIAL_SOURCE_ONLY,500,14,8,0.5714285714285714,418.0,0.5714285714285714,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,UNRESOLVED_NOT_PROVEN_SAFE,500,39,6,0.15384615384615385,6870,0.42857142857142855,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,500,2,1,0.5,19613.5,0.07142857142857142,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference
+TBN,A1,ALL_MAPPED,1000,53,18,0.33962264150943394,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,DIRECT_TARGET_TEXT,1000,0,0,NA,NA,0.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,NO_DIRECT_TARGET_TEXT_DETECTED,1000,53,18,0.33962264150943394,3659,1.0,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,POTENTIAL_SOURCE_ONLY,1000,14,10,0.7142857142857143,418.0,0.5555555555555556,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,UNRESOLVED_NOT_PROVEN_SAFE,1000,39,8,0.20512820512820512,6870,0.4444444444444444,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,NA
+TBN,A1,VERIFIED_TARGET_FUNCTION_STRICT_V5,1000,2,1,0.5,19613.5,0.05555555555555555,NO_DIRECT group not certified safe; strata are descriptive not randomized/causal,3kernel+2TBN only; no significance inference

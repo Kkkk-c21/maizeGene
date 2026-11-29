@@ -1,0 +1,17 @@
+﻿trait,evidence_tier,unique_entities_highest_tier,unique_entities_any_support,strict_v5_highest_tier,strict_INM_common_highest_tier,original_historical_positive_in_tier,count_unit,caveat
+kernel,A1,18,18,13,13,12,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+kernel,A2,2,2,2,2,0,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+kernel,B1,2,2,2,2,0,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+kernel,B2,0,0,0,0,0,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+kernel,B3,334,334,334,297,3,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+kernel,C,426,437,426,378,9,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+kernel,待核实,623,623,623,565,38,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+kernel,U,42903,42903,42903,24032,0,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+TBN,A1,13,13,11,11,3,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+TBN,A2,4,4,4,4,4,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+TBN,B1,1,1,1,1,1,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+TBN,B2,0,0,0,0,0,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+TBN,B3,225,226,225,205,0,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+TBN,C,47,47,47,37,1,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+TBN,待核实,697,697,693,619,48,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1
+TBN,U,43326,43326,43322,24412,0,unique gene entity; unresolved source symbol/legacy ID retained separately,B2 repeated source support is not proven independent populations; C GO auxiliary is not causal; A2 not A1

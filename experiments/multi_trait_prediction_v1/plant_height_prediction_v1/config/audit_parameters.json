@@ -1,0 +1,12 @@
+{
+  "evidence_A": "traceable maize intervention supports height-related change; not necessarily standardized mature PH",
+  "main_PH_cohort": "requires homogeneous height landmark/stage and independently attributable locus; none frozen in this audit",
+  "strict_mapping": "global AGPv4<->B73v5 reciprocal 1:1; exact unique alias/nativev5 do not override legacy merge ambiguity",
+  "pending_no_forced_ID": true,
+  "tiers_not_derived_from_model_score": true,
+  "no_training": true,
+  "no_Recall": true,
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "cpu_only": true,
+  "scope": "all prior PH evidence rows plus bounded reuse of existing flowering papers; not exhaustive field literature"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "pmid": "25465405",
+    "doi": "10.1105/tpc.114.132670",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25465405/",
+    "read_scope": "PubMedabstract andfigurecaptions confirmfzt reducedheight; priorlocalreview supplies geneticvalidation details",
+    "gene": "fzt/dcl101",
+    "target_v5": "Zm00001eb001570"
+  },
+  {
+    "pmid": "31834482",
+    "doi": "10.1007/s00299-019-02498-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31834482/",
+    "read_scope": "PubMedabstract confirmsbr2-silinsertion andshortenedinternodes/height",
+    "gene": "br2",
+    "target_v5": "Zm00001eb038710"
+  },
+  {
+    "pmid": "39823309",
+    "doi": "10.1093/plcell/koaf017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39823309/",
+    "read_scope": "PubMedabstract andfigurecaption confirmspar1reducedheight; CRISPR/EMS/overexpression details from priorlocalfulltextreview notnewlyreverifiedhere",
+    "gene": "par1",
+    "target_v5": "Zm00001eb034820"
+  }
+]

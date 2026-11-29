@@ -1,0 +1,46 @@
+{
+  "target_tier": "snapshot_proxy",
+  "branches": {
+    "BP": {
+      "gene_status": {
+        "暂不可评分": 6064,
+        "模型预测": 14057,
+        "证据不足": 124
+      },
+      "output_rows": 76242,
+      "no_GO_any_branch": {
+        "暂不可评分": 5962,
+        "模型预测": 7963,
+        "证据不足": 41
+      }
+    },
+    "MF": {
+      "gene_status": {
+        "暂不可评分": 6044,
+        "模型预测": 12629,
+        "证据不足": 56
+      },
+      "output_rows": 69114,
+      "no_GO_any_branch": {
+        "暂不可评分": 5962,
+        "模型预测": 7966,
+        "证据不足": 38
+      }
+    },
+    "CC": {
+      "gene_status": {
+        "暂不可评分": 6052,
+        "模型预测": 12929,
+        "证据不足": 159
+      },
+      "output_rows": 70575,
+      "no_GO_any_branch": {
+        "暂不可评分": 5962,
+        "模型预测": 7946,
+        "证据不足": 58
+      }
+    }
+  },
+  "no_GO_any_branch_genes": 13966,
+  "scope": "Genes without an annotation in the target branch of the local snapshot"
+}

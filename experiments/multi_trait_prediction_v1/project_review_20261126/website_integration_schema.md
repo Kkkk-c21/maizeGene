@@ -1,0 +1,13 @@
+# 后续网站导入规范（仅准备，不部署）
+
+字段：trait_id、trait_name_zh、gene_id_v5、gene_id_v4、mapping_status、mapping_source、network_score、network_method、network_rank、rag_score、rag_rank、fusion_score、fusion_rank、rank_scope、zero_network_score_flag、known_label_flag、evidence_sources、evidence_level、model_version、data_version、validation_status、limitations、input_sha256。未提供的通道用空值而不是0，零网络证据与未映射/缺失不同。
+
+network_score为原方法网络关联分数；rag_score是检索相关性；fusion_score是RRF排序分数，均不是实验功能概率。TBN lr_score仅是作者阳性/弱对照条件下分类模型输出，不当作基因组真实功能概率。普通提及只能标automatic_mention_unreviewed；GO/Domain注释与表达为辅助证据，未经人工核验不得标experimental_functional。
+
+导入文件：
+
+- 开花期flowering_reproduction/full_prediction_20261123/results/predresult_raw_five_models.csv，结合original_candidate_v4_v5_mapping.csv（12705严格映射），各模型分开保存。
+- 籽粒kernel_rag_inm_fusion_v1/results/fusion_main_A50_N50_k60_zero_tied_all25229.csv。N、RAG和融合字段均保留。
+- TBN tassel_branch_number_INM_v1/results/TBN_candidates_strict_v5.csv（25177，原SD与LR分开）；tassel_branch_number_RAG_v1/results/TBN_RAG_A0_A1_all44303.csv；tassel_branch_number_RAG_INM_fusion_v1/results/TBN_RAG_INM_fusion_all_common.csv（25177）。
+
+RAG-only、未映射和已知训练标签分别保存，不能伪造另一通道分数。最终非种子候选表不能用于留出验证。该清单未执行任何服务器/Neo4j/网站操作。

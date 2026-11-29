@@ -1,0 +1,5 @@
+# 读取前的字段限制
+
+本目录科学分析已完成，自动语义清理未成功。tables/missed_vs_recovered_network_support.csv中RA_twohop、SD_author、LR_L2行的positive_function_score_appearances显示0，实际含义是该审计未评估/未构建该功能评分，不是确定没有功能证据。不要把这些0用于比较功能覆盖。
+
+N/NF/LR_PU的该字段来源于已有真实功能分数，保留其实际计数。所有网络距离和命中数量不受上述报告字段问题影响。原100轮没有重新执行。

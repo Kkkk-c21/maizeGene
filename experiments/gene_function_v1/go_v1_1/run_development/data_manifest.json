@@ -1,0 +1,111 @@
+{
+  "branch_training": {
+    "BP": {
+      "eligible_terms": 576,
+      "positive_genes": 1376,
+      "positive_pairs": 1948
+    },
+    "CC": {
+      "eligible_terms": 236,
+      "positive_genes": 867,
+      "positive_pairs": 1256
+    },
+    "MF": {
+      "eligible_terms": 533,
+      "positive_genes": 2655,
+      "positive_pairs": 3626
+    }
+  },
+  "config_sha256": "107335f4c48942807cd50bdca019e7ef24fd71418c586a19e56eaafed400aac6",
+  "domain": {
+    "evidence_ids": [
+      "EVIDENCE:55213ee5f5ceb2db"
+    ],
+    "genes_with_raw_domain": 27512,
+    "original_payload_uris": [
+      "download/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.interproscan.tsv.gz"
+    ],
+    "raw_hit_edges": 73786,
+    "train_signature_count": 1399,
+    "unique_gene_signature_pairs": 37230,
+    "verification": "all cached gene signatures equal the transcript-resolved HAS_DOMAIN snapshot"
+  },
+  "genome_genes": 44303,
+  "inputs": {
+    "aliases": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\query_aliases.parquet",
+      "sha256": "96c6ca7a5b49fefdd0ea7cb8f6686a00c7aead8c6ae8423369a96bf765942a54"
+    },
+    "domain_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_domain.csv",
+      "sha256": "d21191fe0b20328dc341b9f220fb086f595c678469ee462699939e7de374e5b9"
+    },
+    "domain_nodes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_protein_domain.csv",
+      "sha256": "8696e8f5ccb3b5a62b4d10e547c346d8ce128b36ce8756168e7089517a2e18bd"
+    },
+    "evidence": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_evidence.csv",
+      "sha256": "1f49518a80519ae65ec8f884c3063d06c78d8d6fd658c6f2aca03a578c37c9ce"
+    },
+    "features": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet",
+      "sha256": "b4b424f2f4ec2d5a13bb0afbbb0b551cecc1d245e4a3bcc00f0fb336eda2cee3"
+    },
+    "genes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv",
+      "sha256": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3"
+    },
+    "historical_test_excluded": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\splits\\test_gene_ids.csv",
+      "sha256": "d46ae036d3ad1f2c564183944daf822efb988731080b576eb5f3ba9a670e70c5"
+    },
+    "roadmap": {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-09\\referenced-chatgpt-conversation-this-is-an-2\\outputs\\玉米全基因组基因功能关联预测与未知功能基因发现_项目执行与交接路线_v1.2.docx",
+      "sha256": "4fdfa2cef6a3fdae5bfa9b9fff2e8f699c503173d6cf92027bb1892a3ba848d2"
+    },
+    "term_catalog": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\term_catalog.csv",
+      "sha256": "88a850ccd4a472007747333c90acaa26d7d1b3bfbfdc8ab9b7d6d72ef53e57c8"
+    },
+    "train": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\splits\\train_gene_ids.csv",
+      "sha256": "cd5825bb231db1a72318c653041240254ab1e3cc51065e79c2e9436c472669cd"
+    },
+    "train_labels": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\splits\\train_labels.parquet",
+      "sha256": "fd5cabe8698373a082d8c0e26d4e4c60c5461b364cd9de7177e5971eb4846aeb"
+    },
+    "transcripts": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_transcript.csv",
+      "sha256": "3f96902cdd5311522f6108413789fe99f04b451c1890c177657f86c697217f32"
+    },
+    "v1_freeze": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\models\\freeze.json",
+      "sha256": "c68c83ec496c523284b00a2d31bda5e895a55febe7d55002239079e87f49da88"
+    },
+    "v1_input_manifest": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\manifest.json",
+      "sha256": "d8e74e285f7a2361ef1fddab889bbe8e5cf7d4490b5c8e3634b8cb4e1225fb3d"
+    },
+    "v1_model_config": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\models\\model_config.json",
+      "sha256": "f37865911e8d617032dc27eb3b41df7098a4dc9cb9b02650642c1e86fa9f8898"
+    },
+    "validation": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\splits\\validation_gene_ids.csv",
+      "sha256": "f55162bf475576e8eb898ffe1eb1bb0e798ec4357070081ace41cd11c4f35f9a"
+    }
+  },
+  "model_sha256": "cc74608aa305ce68fba64b32ff84579bbd420c7677f071cce13ba3026d9ba514",
+  "program_sha256": "e27ba110399b544b078a887f80bbc20195aeb157e0fa9ddc055b4838528a0d16",
+  "software": {
+    "joblib": "1.4.2",
+    "numpy": "1.26.4",
+    "pandas": "3.0.3",
+    "pyarrow": "16.1.0",
+    "python": "3.12.7",
+    "scipy": "1.16.0"
+  },
+  "target_tier": "snapshot_proxy"
+}

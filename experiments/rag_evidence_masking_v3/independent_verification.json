@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "input_hashes": 75,
+  "frozen_folds": 174,
+  "baseline_exact_records": 3480,
+  "raw_score_examples_recomputed": 32,
+  "evidence_rows": 478159,
+  "new_admissible": 0,
+  "E0_V2_exact": true,
+  "temporal_evaluation": "NA_NO_HISTORICAL_SNAPSHOT",
+  "code_sha256": "b61d56d465645a59157aa84e4297743dabe521c113967c604a093ba4d88284ca",
+  "independent_output_verifier": "verify_v3.py",
+  "unique_metric_keys": 12180,
+  "positive_rank_records": 4680,
+  "independently_reconciled_expected_hits": true,
+  "exact_label_reference_overlap_records": 11,
+  "evidence_counts": {
+    "expression": 52972,
+    "domain": 12598,
+    "GO": 155215,
+    "equivalence_orthology": 125838,
+    "literature": 79578,
+    "pathway": 15493,
+    "genetic_association": 10987,
+    "experimental_label": 189,
+    "network": 25289
+  },
+  "audit_scope": "all V2 archived card facts and actual baseline source facts, not a new full literature extraction",
+  "verifier_sha256": "fd40d305d7b92f09fe45658c3a4c3549205b70fdb6bf9a82e24617f121e5708e"
+}

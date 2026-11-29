@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gene Details - MaizeGene</title>
+
   <style>
     * { box-sizing: border-box; }
 
@@ -132,6 +133,204 @@
       .card { padding: 20px; }
       th, td { padding: 10px; }
     }
+
+/* Gene Functional Overview */
+.gene-overview-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  background: #eaf3ec;
+  border: 1px solid #d4e5d8;
+  border-left: 5px solid #247a4b;
+  border-radius: 10px;
+  padding: 14px 22px;
+  text-align: left;
+  margin: 16px 0 20px;
+}
+
+.gene-overview-label {
+  color: #528064;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.gene-overview-header h3 {
+  color: #247a4b;
+  font-size: 23px;
+  margin: 4px 0;
+}
+
+.gene-overview-header p {
+  color: #617568;
+  margin: 0;
+  font-size: 13px;
+}
+
+.gene-annotation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.annotation-panel {
+  position: relative;
+  min-width: 0;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e3e9e4;
+  background: #ffffff;
+}
+
+.annotation-panel h3 {
+  font-size: 17px;
+  margin: 0 0 6px;
+  color: #34483b;
+}
+
+.annotation-description {
+  color: #849188;
+  font-size: 12px;
+  margin: 0 0 16px;
+}
+
+.annotation-count {
+  display: inline-block;
+  color: #617568;
+  background: #f0f4f1;
+  padding: 3px 9px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.domain-panel {
+  border-top: 4px solid #d6a04c;
+}
+
+.go-panel {
+  border-top: 4px solid #78a6d5;
+}
+
+.transcript-panel {
+  border-top: 4px solid #a18acb;
+}
+
+.go-category {
+  padding: 12px 0;
+  border-top: 1px solid #edf0ed;
+}
+
+.go-category h4 {
+  color: #426e96;
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+
+.annotation-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.go-panel .annotation-list {
+  max-height: 180px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.annotation-list li {
+  background: #f7f9f7;
+  border-radius: 7px;
+  padding: 10px;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  color: #405247;
+}
+
+.annotation-term-id {
+  display: block;
+  color: #829087;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.annotation-empty {
+  color: #9aa49d !important;
+  font-style: italic;
+  background: transparent !important;
+}
+
+@media (max-width: 760px) {
+  .gene-annotation-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Fixed-height annotation cards with independent scrolling */
+.gene-annotation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.gene-annotation-grid .annotation-panel {
+  height: 420px;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd9cf transparent;
+}
+
+.gene-annotation-grid .go-panel .annotation-list {
+  max-height: none;
+  overflow: visible;
+}
+
+@media (max-width: 760px) {
+  .gene-annotation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gene-annotation-grid .annotation-panel {
+    height: auto;
+    max-height: 420px;
+  }
+}
+
+    .gene-associations .association-actions:not([hidden]),
+    .gene-associations .association-filters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: 8px 12px;
+      margin: 12px 0;
+    }
+    .gene-associations button,
+    .gene-associations input {
+      border: 1px solid #287a48;
+      border-radius: 6px;
+      background: white;
+      color: #205d38;
+      padding: 8px 12px;
+      font: inherit;
+    }
+    .gene-associations button { cursor: pointer; }
+    .gene-associations button:disabled { opacity: 0.65; cursor: wait; }
+    .gene-associations label {
+      display: grid;
+      gap: 6px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .gene-associations input { max-width: 100%; min-width: 0; }
+    .gene-associations .association-source { overflow-wrap: anywhere; }
+    .gene-associations .association-source a { text-decoration: underline; }
+    .gene-associations .association-table { overflow-x: auto; }
+    .gene-associations .association-table table[hidden] { display: none; }
   </style>
 
 <link rel="stylesheet" href="responsive.css">
@@ -153,7 +352,7 @@
     <span class="tag">Gene Details · Demonstration</span>
     <h1 id="geneTitle">	Gene Details</h1>
     <p>Maize Gene Functional Dictionary / Gene Profile</p>
- 
+
 <div class="warning">
   This page demonstrates the structure and layout of a gene
   profile. A validated gene annotation database has not yet
@@ -219,6 +418,190 @@
     </table>
   </section>
 
+<section class="card" id="networkCard">
+  <h2>🧬 Gene Functional Overview</h2>
+
+  <p class="network-intro">
+    Functional annotations associated with the target maize gene.
+  </p>
+
+  <!-- Target Gene -->
+  <div class="gene-overview-header">
+    <span class="gene-overview-label">TARGET GENE</span>
+    <h3 id="networkGeneName">Loading...</h3>
+    <p id="networkGeneId"></p>
+  </div>
+
+  <!-- Three annotation groups -->
+  <div class="gene-annotation-grid">
+
+    <!-- Protein Domains -->
+    <div class="annotation-panel domain-panel">
+      <h3>Protein Domains</h3>
+      <p class="annotation-description">Protein structure annotations</p>
+      <span class="annotation-count" id="domainCount">0</span>
+      <ul class="annotation-list" id="domainList"></ul>
+    </div>
+
+    <!-- GO Terms -->
+    <div class="annotation-panel go-panel">
+      <h3>Gene Ontology (GO)</h3>
+      <p class="annotation-description">Functional annotations</p>
+      <span class="annotation-count" id="goCount">0</span>
+
+      <div class="go-category">
+        <h4>Molecular Function</h4>
+        <ul class="annotation-list" id="goMolecularFunction"></ul>
+      </div>
+
+      <div class="go-category">
+        <h4>Cellular Component</h4>
+        <ul class="annotation-list" id="goCellularComponent"></ul>
+      </div>
+
+      <div class="go-category">
+        <h4>Biological Process</h4>
+        <ul class="annotation-list" id="goBiologicalProcess"></ul>
+      </div>
+
+      <div class="go-category" id="goUnclassifiedPanel" hidden>
+        <h4>Historical / Unclassified GO Terms</h4>
+        <ul class="annotation-list" id="goUnclassified"></ul>
+      </div>
+    </div>
+
+    <!-- Transcripts -->
+    <div class="annotation-panel transcript-panel">
+      <h3>Transcripts</h3>
+      <p class="annotation-description">Transcript annotations</p>
+      <span class="annotation-count" id="transcriptCount">0</span>
+      <ul class="annotation-list" id="transcriptList"></ul>
+    </div>
+
+  </div>
+
+  <p id="geneNetworkStatus" class="empty" role="status">
+    Loading gene annotations...
+  </p>
+</section>
+
+
+  <section class="card gene-associations" id="panAssociations" aria-labelledby="panHeading" hidden>
+    <h2 id="panHeading">Pan-gene Families and Members</h2>
+    <p class="empty" role="status" data-status></p>
+    <button type="button" data-retry hidden>Retry pan-gene query</button>
+    <div class="association-actions" role="group" aria-label="Family pages" data-family-pager>
+      <button type="button" data-prev hidden>Previous family</button>
+      <button type="button" data-next hidden>Next family</button>
+    </div>
+    <div data-family-details hidden>
+      <h3 class="value" data-family-id></h3>
+      <p>Analysis version <strong data-analysis-version></strong> · Member count <strong data-member-count></strong></p>
+      <p class="association-source">Source <span data-source></span></p>
+      <p class="empty" role="status" data-member-status></p>
+      <div class="association-table">
+        <table aria-label="Pan-gene family members" hidden>
+          <thead>
+            <tr>
+              <th scope="col">Member gene ID</th>
+              <th scope="col">Model ID</th>
+              <th scope="col">Species</th>
+              <th scope="col">Material ID</th>
+              <th scope="col">Annotation release</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="association-actions" role="group" aria-label="Member pages" data-member-pager>
+        <button type="button" data-prev hidden>Previous members</button>
+        <button type="button" data-next hidden>Next members</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="card gene-associations" id="orthologAssociations" aria-labelledby="orthologHeading" hidden>
+    <h2 id="orthologHeading">Cross-species Orthologs</h2>
+    <form class="association-filters">
+      <label>Species
+        <input name="species" type="text" maxlength="100" placeholder="Oryza sativa">
+      </label>
+      <label>Homology type
+        <input name="homology_type" type="text" maxlength="100" placeholder="ortholog_one2many">
+      </label>
+      <button type="submit">Apply filters</button>
+    </form>
+    <p class="empty" role="status" data-status></p>
+    <button type="button" data-retry hidden>Retry ortholog query</button>
+    <div class="association-table">
+      <table aria-label="Cross-species orthologs" hidden>
+        <thead>
+          <tr>
+            <th scope="col">Target gene ID</th>
+            <th scope="col">Species</th>
+            <th scope="col">Homology type</th>
+            <th scope="col">Target identity (%)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="association-actions" role="group" aria-label="Ortholog pages" data-ortholog-pager>
+      <button type="button" data-prev hidden>Previous orthologs</button>
+      <button type="button" data-next hidden>Next orthologs</button>
+    </div>
+  </section>
+
+ <!-- BLAST Sequence Alignment -->
+<section class="card" id="blastCard">
+  <h2>🧬 BLAST Sequence Alignment Demo</h2>
+
+  <p>
+    This example shows simulated alignments for a demonstration query.
+  </p >
+
+  <h3>BLAST Summary</h3>
+
+  <div class="info-grid">
+    <div>
+      <strong>Query ID</strong>
+      <p id="blastQueryId">—</p >
+    </div>
+
+    <div>
+      <strong>Database</strong>
+      <p id="blastDatabase">—</p >
+    </div>
+
+    <div>
+      <strong>Molecule Type</strong>
+      <p id="blastMoleculeType">—</p >
+    </div>
+
+    <div>
+      <strong>Program</strong>
+      <p id="blastProgram">—</p >
+    </div>
+
+    <div>
+      <strong>Query Length</strong>
+      <p id="blastQueryLength">—</p >
+    </div>
+  </div>
+
+  <h3>Graphic Summary</h3>
+
+  <div id="blastGraphic"
+       style="width:100%; min-height:180px;">
+    <p class="empty">
+      No BLAST alignment results are available yet.
+    </p >
+  </div>
+
+  <p id="blastStatus" class="empty" role="status">
+    BLAST results have not yet been integrated.
+  </p >
+</section>
   <section class="card">
     <h2>🌱 Associated Traits</h2>
     <p class="empty">
@@ -260,9 +643,9 @@
   </section>
 
 </main>
-
-
+<script src="gene-blast.js"></script>
 <script src="gene-literature.js"></script>
+<script src="gene-associations.js"></script>
 <script>
 const geneId = new URLSearchParams(window.location.search).get("id");
 const title = document.getElementById("geneTitle");
@@ -280,9 +663,180 @@ function addRow(tbody, type, detail, source) {
   tbody.appendChild(tr);
 }
 
+
+
+async function renderGeneNetwork(gene, data) {
+  const status = document.getElementById("geneNetworkStatus");
+
+  const goTerms = data.go || [];
+  const domains = data.protein_domains || [];
+  const transcripts = data.transcripts || [];
+
+  // Display target gene information
+  document.getElementById("networkGeneName").textContent =
+    gene.symbol || gene.gene_id;
+
+  document.getElementById("networkGeneId").textContent =
+    gene.gene_id || "";
+
+  // Load official GO classification data
+  let namespaceMap = {};
+  let namespaceLoaded = false;
+
+  try {
+    const response = await fetch("go-namespace.json");
+
+    if (!response.ok) {
+      throw new Error("Unable to load GO classification data");
+    }
+
+    namespaceMap = await response.json();
+    namespaceLoaded = true;
+
+  } catch (error) {
+    console.error("GO classification error:", error);
+  }
+
+  // Divide GO terms into three official categories
+  const goGroups = {
+    molecular_function: [],
+    cellular_component: [],
+    biological_process: [],
+    unclassified: []
+  };
+
+  goTerms.forEach(go => {
+    const id = go.go_id || go.id;
+    const namespace = id === "GO:0016021" ? "cellular_component" : namespaceMap[id];
+
+    if (namespace && Object.hasOwn(goGroups, namespace)) {
+      goGroups[namespace].push(go);
+    } else {
+      goGroups.unclassified.push(go);
+    }
+  });
+
+  // Render annotation lists
+  function renderList(elementId, items, getName, getId) {
+    const list = document.getElementById(elementId);
+    list.replaceChildren();
+
+    if (!items.length) {
+      const li = document.createElement("li");
+      li.className = "annotation-empty";
+      li.textContent = "No annotations available.";
+      list.appendChild(li);
+      return;
+    }
+
+    items.forEach(item => {
+      const li = document.createElement("li");
+
+      const name = document.createElement("span");
+      name.textContent = getName(item);
+      li.appendChild(name);
+
+      const id = getId(item);
+
+      if (id) {
+        const isGO = /^GO:\d{7}$/.test(id);
+        const detail = document.createElement(isGO ? "a" : "span");
+        detail.className = "annotation-term-id";
+        detail.textContent = id;
+
+        if (isGO) {
+          const targetId = id === "GO:0016021" ? "GO:0016020" : id;
+          detail.href = "https://amigo.geneontology.org/amigo/term/" + targetId;
+          detail.target = "_blank";
+          detail.rel = "noopener noreferrer";
+          if (targetId !== id) detail.textContent += " (alternate ID of " + targetId + ")";
+        }
+
+        li.appendChild(detail);
+      }
+
+      list.appendChild(li);
+    });
+  }
+
+  // Protein domains
+  renderList(
+    "domainList",
+    domains,
+    item => item.name || item.domain_id || item.id || "Protein domain",
+    item => item.domain_id || ""
+  );
+
+  // GO categories
+  renderList(
+    "goMolecularFunction",
+    goGroups.molecular_function,
+    item => item.name || item.go_id || "GO annotation",
+    item => item.go_id || item.id || ""
+  );
+
+  renderList(
+    "goCellularComponent",
+    goGroups.cellular_component,
+    item => item.name || item.go_id || "GO annotation",
+    item => item.go_id || item.id || ""
+  );
+
+  renderList(
+    "goBiologicalProcess",
+    goGroups.biological_process,
+    item => item.name || item.go_id || "GO annotation",
+    item => item.go_id || item.id || ""
+  );
+
+  // Unclassified GO terms
+  renderList(
+    "goUnclassified",
+    goGroups.unclassified,
+    item => item.name || item.go_id || "GO annotation",
+    item => item.go_id || item.id || ""
+  );
+
+  document.getElementById("goUnclassifiedPanel").hidden =
+    goGroups.unclassified.length === 0;
+
+  // Transcripts
+renderList(
+  "transcriptList",
+  transcripts,
+  item => item.transcript_id || item.name || item.id || "Transcript",
+  item => ""
+);
+
+  // Update annotation counts
+  document.getElementById("domainCount").textContent =
+    domains.length;
+
+  document.getElementById("goCount").textContent =
+    goTerms.length;
+
+  document.getElementById("transcriptCount").textContent =
+    transcripts.length;
+
+  const plural = (count, singular, pluralForm) =>
+    count + " " + (count === 1 ? singular : pluralForm);
+
+  status.textContent =
+    "Annotations loaded: " +
+    plural(domains.length, "protein domain", "protein domains") +
+    ", " + plural(goTerms.length, "GO term", "GO terms") +
+    ", and " + plural(transcripts.length, "transcript", "transcripts") + "." +
+    (!namespaceLoaded
+      ? " GO classification reference could not be loaded."
+      : goGroups.unclassified.length
+        ? " Historical or unclassified GO annotations are listed separately."
+        : "");
+}
+
 async function loadGene() {
   if (!geneId) {
     title.textContent = "Gene ID not provided";
+    document.getElementById("geneNetworkStatus").textContent = "Open a gene to view its annotations.";
     document.getElementById("literatureStatus").textContent = "Open a gene to view its literature.";
     return;
   }
@@ -304,6 +858,7 @@ async function loadGene() {
 
     const data = await response.json();
     const gene = data.gene;
+    await renderGeneNetwork(gene, data);
 
     // 基因基本信息
     title.textContent = gene.symbol
@@ -374,9 +929,11 @@ async function loadGene() {
 
     document.querySelector("main").appendChild(section);
     loadGeneLiterature(gene.gene_id);
+    loadGeneAssociations(gene.gene_id);
 
   } catch (error) {
     title.textContent = "Unable to load gene";
+    document.getElementById("geneNetworkStatus").textContent = "Gene annotations are unavailable.";
     document.querySelector(".warning").textContent = error.message;
     document.getElementById("literatureStatus").textContent =
       "Literature requires a gene profile. Check the gene ID or reload the page.";

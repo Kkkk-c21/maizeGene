@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "verified_fold_method_rows": 3497,
+  "verified_frozen_folds": 237,
+  "formal_cached_baseline_metric_rows_exactly_matched": 128,
+  "strict_S2_folds": 32,
+  "strict_traits": 7,
+  "no_GO_in_strict": true,
+  "all_A100_endpoints_match_baseline": true,
+  "all_minmax_and_fusion_arithmetic_checked": true,
+  "all_actual_hit_counts_independently_checked": true,
+  "MRR_exact_tie_expectation_checked": true,
+  "all_original_M_missing_scores_remain_NA": true
+}

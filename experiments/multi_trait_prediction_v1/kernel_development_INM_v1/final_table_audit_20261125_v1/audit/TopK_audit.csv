@@ -1,0 +1,7 @@
+universe,K,count,known_seed_count,boundary_score,boundary_tie_size,selected_boundary_ties,tie_rule
+all_original_candidates,100,100,0,0.00064325307112718811,1,1,"score descending, original v4/networkID ascending; do not expandK for ties"
+all_original_candidates,500,500,0,0.00027045235776177834,1,1,"score descending, original v4/networkID ascending; do not expandK for ties"
+all_original_candidates,1000,1000,0,0.00018335006017615368,1,1,"score descending, original v4/networkID ascending; do not expandK for ties"
+v5_pair_agreement_subset,100,100,0,0.00036841923567085586,1,1,"score descending, original v4/networkID ascending; do not expandK for ties"
+v5_pair_agreement_subset,500,500,0,0.00016164395674094197,1,1,"score descending, original v4/networkID ascending; do not expandK for ties"
+v5_pair_agreement_subset,1000,1000,0,0.0001072672741981786,1,1,"score descending, original v4/networkID ascending; do not expandK for ties"

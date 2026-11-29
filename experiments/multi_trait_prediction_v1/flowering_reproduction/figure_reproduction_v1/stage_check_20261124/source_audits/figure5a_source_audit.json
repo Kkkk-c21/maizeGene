@@ -1,0 +1,999 @@
+{
+  "created_utc": "2026-11-24T08:04:08.504672+00:00",
+  "scope": "Read-only audit. No model fit, predict, AUC computation, original-code modification or D-drive write. Loaded20 trusted saved LR models to inspect metadata, reconstructed matrices in memory, and wrote audit artifacts only under chat work/.",
+  "status": "READY_FOR_DOCUMENTED_LR_FIGURE_RECONSTRUCTION_WITH_LIMITATIONS",
+  "sources": [
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\github_audit\\4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb\\Section5\\code\\Training_results_for_different_features.py",
+      "sha256": "517a79ab6d53d641cbb0d5f4007b736f9d2ff1cfee769cf18cfe66b2afa020ef",
+      "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb/Section5/code/Training_results_for_different_features.py"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\github_audit\\4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb\\Section5\\code\\Draw_picture.py",
+      "sha256": "708e5e584bc2fafbcf205ee8aaee9c06d47321b0513ac34fc01d059a55ea81f5",
+      "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb/Section5/code/Draw_picture.py"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\github_audit\\4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb\\Section5\\code\\predresult.py",
+      "sha256": "7eba60b414b2e184e81370e2efaea00e4f9d743a1b7b895b6d8c86d28a59d01b",
+      "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb/Section5/code/predresult.py"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\github_audit\\4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb\\Section5\\readme.md",
+      "sha256": "39efe8422a43063527dbd0d91e354f988fdecbdd672dcc3baf7786f92d6224aa",
+      "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb/Section5/readme.md"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt",
+      "sha256": "cebafc43973e6a2e81eac95f6d939be0e4b8aa60237496aff63f0b21c37f8502",
+      "url": "https://doi.org/10.1038/s41588-022-01262-1"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\machine_learning_method_excerpt.txt",
+      "sha256": "75e515c47ed72cd63db9455e2c5e32612743bc6d310b5f70796b41c74e233dfb",
+      "url": "https://www.nature.com/articles/s41588-022-01262-1#Methods"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\si_pdf_text.txt",
+      "sha256": "1943029d884284f19bf9e4973f5e6c892981cf94d0977c91374e3dd3daf0873d",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-022-01262-1/MediaObjects/41588_2022_1262_MOESM1_ESM.pdf"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure_reproduction_v1\\paper_figure5.png",
+      "sha256": "d516f69a0a5482b0b3381078e36bdc783516d8fe7828810cf281ae81be7c5c2a",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41588-022-01262-1/MediaObjects/41588_2022_1262_Fig5_HTML.png"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\inm_flowering_reproduction_20261112\\run_inm_flowering.py",
+      "sha256": "ab71240fbd9eeec05a110ce01ad8cd17fa55dd38a1e2acc9929e6e35020fc7e3",
+      "url": null
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\inm_flowering_reproduction_20261112\\results\\fold_metrics.csv",
+      "sha256": "0ac2864ab356c3dff9e7c879399cc14e788aa9e2e3daa1e053df8466e7741772",
+      "url": null
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\inm_flowering_reproduction_20261112\\results\\summary.json",
+      "sha256": "22053649f64f0e9048a692116bc32711fecb977bee4cd08ecc563a4a3b25e924",
+      "url": null
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure5a_reuse_metadata_checks.json",
+      "sha256": "83c556a32223549ff556c459dd6cd2d994bb6e2e4d9fe83748d8ac24eab5165a",
+      "url": null
+    }
+  ],
+  "paper_figure": {
+    "observed_from_original_figure_image": true,
+    "algorithm_confirmed_by_x_axis": "AUC of logistic regression",
+    "n_repetitions": 20,
+    "summary": "mean and standard deviation, per Fig5 caption",
+    "published_rounded_values": [
+      {
+        "layer": "Integrative omics",
+        "mean": 0.93,
+        "sd": 0.09
+      },
+      {
+        "layer": "Coexpression",
+        "mean": 0.84,
+        "sd": 0.11
+      },
+      {
+        "layer": "Cotranslation",
+        "mean": 0.88,
+        "sd": 0.1
+      },
+      {
+        "layer": "Interactome",
+        "mean": 0.67,
+        "sd": 0.12
+      }
+    ],
+    "caption_text_line": 133,
+    "methods_text_lines": [
+      200,
+      201
+    ],
+    "sd_denominator_for_Fig5a": "UNCONFIRMED. Caption says standard deviation; F saves20 AUCs without aggregation. Draw uses np.std default ddof0 for SupplementaryFig14, which does not prove Fig5a used ddof0.",
+    "exact_original_20_AUC_values_or_random_states_available_in_checked_files": false
+  },
+  "F_training_logic": {
+    "input": {
+      "literal_filename": "input.xlsx",
+      "line": 462,
+      "unresolved": "No independently authenticated input.xlsx original has been found in checked repository snapshots. Public train.xlsx has the exact expected68x126 schema and is used by Draw and P, but substituting it for F input.xlsx must be disclosed."
+    },
+    "labels": "34 class1 FT-related literature genes,34 class0 author-selected nonFT controls; not all class1 direct maize functional proof.",
+    "lr_constructor": {
+      "text": "self.lr = linear_model.LogisticRegressionCV()",
+      "line": 30
+    },
+    "lr_grid": {
+      "lines": [
+        34,
+        40
+      ],
+      "parameters": {
+        "fit_intercept": [
+          true,
+          false
+        ],
+        "solver": [
+          "newton-cg",
+          "lbfgs",
+          "liblinear",
+          "sag",
+          "saga"
+        ],
+        "random_state": [
+          0
+        ],
+        "max_iter": [
+          10000
+        ]
+      },
+      "candidate_count": 10
+    },
+    "outer_GridSearchCV": {
+      "lines": [
+        370,
+        374
+      ],
+      "cv": 5,
+      "scoring": "roc_auc",
+      "refit": true,
+      "n_jobs": -1,
+      "nested_C_selection": "The estimator is LogisticRegressionCV, not ordinary LogisticRegression. Inner C/CV defaults are not explicitly changed by source and depend on recorded sklearn version."
+    },
+    "outer_split": {
+      "train": 54,
+      "validation": 14,
+      "n_total": 68,
+      "rule": "int(0.8*68)=54",
+      "stratified": false,
+      "fixed_seed": null,
+      "allfeature_lines": [
+        118,
+        131
+      ],
+      "trans_lines": [
+        134,
+        137
+      ],
+      "ribo_lines": [
+        139,
+        143
+      ],
+      "ppi_lines": [
+        145,
+        161
+      ],
+      "same_splits_across_feature_groups": "No explicit pairing: F runs all20 of each group in order, with independent RNG consumption; trans/ribo call train_test_split without random_state."
+    },
+    "feature_coordinate_system": "x=data[:,1:] includes Gene ID at x column0. Numeric full matrix B=data[:,2:] has124 columns: distance0:68, topology68:72, transcript72:103, ribosome103:124.",
+    "groups": [
+      {
+        "name": "allfeature",
+        "paper_layer": "Integrative omics",
+        "source_slice": "x[:,1:69][:,train_indices] + x[:,69:]",
+        "features": 110,
+        "breakdown": "54 selected distance anchors+4 topology+31trans+21ribo",
+        "lines": [
+          116,
+          131
+        ]
+      },
+      {
+        "name": "trans",
+        "paper_layer": "Coexpression",
+        "source_slice": "x[:,73:104] = B[:,72:103]",
+        "features": 31,
+        "lines": [
+          134,
+          137
+        ]
+      },
+      {
+        "name": "ribo",
+        "paper_layer": "Cotranslation",
+        "source_slice": "x[:,104:125] = B[:,103:124]",
+        "features": 21,
+        "lines": [
+          139,
+          143
+        ]
+      },
+      {
+        "name": "ppi",
+        "paper_layer": "Interactome",
+        "source_slice": "x[:,1:69][:,train_indices] + x[:,69:73]",
+        "features": 58,
+        "breakdown": "54 selected distance anchors+4 topology",
+        "lines": [
+          145,
+          161
+        ]
+      }
+    ],
+    "distance_column_selection": "The54 shuffled training row indices are also used as distance anchor column indices; actual train.xlsx anchor-column gene order exactly equals row gene order, verified directly from workbook.",
+    "normalization": "None in LR paths. No StandardScaler/MinMaxScaler, log transform or oversampling call. preprocessing and ADASYN are imported but unused in LR.",
+    "imputation": {
+      "lines": [
+        113,
+        114,
+        166,
+        168
+      ],
+      "detail": "First full-matrix fit_transform is stored in unused x1. Actual train and validation matrices are separately fit_transform-ed. Public workbook has zero missing numeric cells; complete-data transforms are identity. Do not claim actual imputation leakage changed this data."
+    },
+    "AUC": {
+      "lines": [
+        400,
+        411
+      ],
+      "definition": "tf.one_hot(test_y,depth=2); roc_auc_score(one_hot_labels, Blr.predict_proba(test_x)); binary classes[0,1] make this equivalent to class1 ROC-AUC under complementary probabilities. No probability averaging over repetitions before AUC."
+    },
+    "saving": {
+      "lines": [
+        462,
+        503
+      ],
+      "groups": [
+        "allfeature",
+        "trans",
+        "ribo",
+        "ppi"
+      ],
+      "repetitions": 20,
+      "per_group_files": [
+        "allfeatureauc_f1.xlsx",
+        "transauc_f1.xlsx",
+        "riboauc_f1.xlsx",
+        "ppiauc_f1.xlsx"
+      ],
+      "LR_field": "LR_AUC",
+      "per_group_LR_values": 20,
+      "file_format": "DataFrame.to_excel,default index retained",
+      "other_models_also_saved": [
+        "SVM_AUC",
+        "Bagging_AUC",
+        "XgBoost_AUC",
+        "NeuralNet_AUC"
+      ]
+    },
+    "model_checkpoint_caveat": {
+      "lines": [
+        419,
+        422
+      ],
+      "detail": "lr.pkl save compares current AUC only to previous repetition, not running maximum. Same path reused across groups. Such a single checkpoint cannot recover all20 metrics."
+    }
+  },
+  "Draw_picture_scope": {
+    "purpose": "SupplementaryFig14 ROC/PR plotting, not four-layer Fig5a AUC comparison. Section5/readme lines29-30 and SI text lines554-557 agree.",
+    "source_functions": {
+      "ROC": [
+        45,
+        137
+      ],
+      "PR": [
+        139,
+        232
+      ]
+    },
+    "LR_definition_and_grid": "Same LogisticRegressionCV constructor and10-combination LR grid as F; Draw lines47-59 and141-153.",
+    "split": {
+      "train": 55,
+      "validation": 13,
+      "hardcoded": true,
+      "ROC_lines": [
+        65,
+        80
+      ],
+      "PR_lines": [
+        159,
+        174
+      ]
+    },
+    "features": "55 distance anchors+56 others=111; all features only. No four-group dispatch.",
+    "iterations": 20,
+    "AUC_store": "In-memory aucs[i] at90-91; function plots then clears and returns None. No AUC workbook/CSV writing.",
+    "ROC_mean_sd_lines": [
+      105,
+      108
+    ],
+    "SD_default_ddof": 0,
+    "plotting_bug_not_needed_for_Fig5a": "tprs[-1][0]=0 at88 writes the last row instead of current row. Does not change aucs itself.",
+    "actual_entrypoint": [
+      233,
+      237
+    ],
+    "history": {
+      "section5_history": [
+        {
+          "sha": "4c7e435b7d6e5b987b5be3adf6d9dc4d1b58e756",
+          "date": "2022-06-17T09:44:22Z",
+          "message": "Update Draw_picture.py",
+          "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/commit/4c7e435b7d6e5b987b5be3adf6d9dc4d1b58e756"
+        },
+        {
+          "sha": "fe6c84f9ad8d706b86a1b50d72207f643bcbb870",
+          "date": "2022-06-09T08:39:05Z",
+          "message": "changed the foldername",
+          "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/commit/fe6c84f9ad8d706b86a1b50d72207f643bcbb870"
+        }
+      ],
+      "chapter5_history": [
+        {
+          "sha": "fe6c84f9ad8d706b86a1b50d72207f643bcbb870",
+          "date": "2022-06-09T08:39:05Z",
+          "message": "changed the foldername",
+          "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/commit/fe6c84f9ad8d706b86a1b50d72207f643bcbb870"
+        },
+        {
+          "sha": "5748df035715df84718282d7e33584d94aa4ff42",
+          "date": "2022-06-02T14:09:25Z",
+          "message": "Add files via upload",
+          "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/commit/5748df035715df84718282d7e33584d94aa4ff42"
+        }
+      ],
+      "latest_diff": "@@ -230,8 +230,8 @@ def tune_PR_curve(x,y):\n     # save picture\r\n     plt.show()\r\n     plt.clf()\r\n-data=np.array(pd.read_excel('68dim\\\\train.xlsx'))\r\n+data=np.array(pd.read_excel('train.xlsx'))\r\n x = data[:, 1:]\r\n y = data[:, 0].astype(np.int)\r\n # tune_PR_curve(x,y)\r\n-tune_ROC_curve(x,y)\n\\ No newline at end of file\n+tune_ROC_curve(x,y)\r",
+      "earliest_file": "figure5a_draw_5748df03.py"
+    },
+    "earliest_vs_HEAD": "Compared earliest5748df03 Draw with HEAD; only literal input path68dim\\train.xlsx changed to train.xlsx.55/13,LR grid and20 repeats are identical."
+  },
+  "F_history_snapshots": [
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_history\\5b1a3bd49c0dc65a0d030f9545e8dd283e52cfb6\\chapter5\\code\\Training_results_for_different_features.py",
+      "sha256": "58aed8172300cd42cb77e55804f9c9fc932fa04b6bb3293bd125fd844c39b2df",
+      "url": null,
+      "commit": "5b1a3bd49c0dc65a0d030f9545e8dd283e52cfb6",
+      "date": "2022-06-04T14:44:40Z",
+      "lr_constructor_AST_same_as_HEAD": true,
+      "lr_grid_AST_same_as_HEAD": true,
+      "split_rule": "80 percent, truncated integer =54/14 for68; no fixed outer seed",
+      "split_lines": [
+        118,
+        133,
+        138,
+        146
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_history\\70b2c5cd1213b9881faa649c905cc0701d6798fb\\Section5\\code\\Training_results_for_different_features.py",
+      "sha256": "58aed8172300cd42cb77e55804f9c9fc932fa04b6bb3293bd125fd844c39b2df",
+      "url": null,
+      "commit": "70b2c5cd1213b9881faa649c905cc0701d6798fb",
+      "date": "2022-06-17T09:31:00Z",
+      "lr_constructor_AST_same_as_HEAD": true,
+      "lr_grid_AST_same_as_HEAD": true,
+      "split_rule": "80 percent, truncated integer =54/14 for68; no fixed outer seed",
+      "split_lines": [
+        118,
+        133,
+        138,
+        146
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_history\\d7c51fbca891678185b4b3ed453769f4c6595910\\Section5\\code\\Training_results_for_different_features.py",
+      "sha256": "ef7159eb6e995422bcf1a71f0da522fcdd217ae3fe1e31e315e7db66053d8310",
+      "url": null,
+      "commit": "d7c51fbca891678185b4b3ed453769f4c6595910",
+      "date": "2022-08-13T08:53:34Z",
+      "lr_constructor_AST_same_as_HEAD": true,
+      "lr_grid_AST_same_as_HEAD": true,
+      "split_rule": "80 percent, truncated integer =54/14 for68; no fixed outer seed",
+      "split_lines": [
+        122,
+        137,
+        142,
+        150
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_history\\e9272ad86f3b3c62047c5619dc7835f536db05d6\\Section5\\code\\Training_results_for_different_features.py",
+      "sha256": "f0888799915cb23081cd62ab99d7f58af557f60c2e2f93a2100bc60906ec1786",
+      "url": null,
+      "commit": "e9272ad86f3b3c62047c5619dc7835f536db05d6",
+      "date": "2022-06-17T09:46:45Z",
+      "lr_constructor_AST_same_as_HEAD": true,
+      "lr_grid_AST_same_as_HEAD": true,
+      "split_rule": "80 percent, truncated integer =54/14 for68; no fixed outer seed",
+      "split_lines": [
+        118,
+        133,
+        138,
+        146
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_history\\fe6c84f9ad8d706b86a1b50d72207f643bcbb870\\Section5\\code\\Training_results_for_different_features.py",
+      "sha256": "58aed8172300cd42cb77e55804f9c9fc932fa04b6bb3293bd125fd844c39b2df",
+      "url": null,
+      "commit": "fe6c84f9ad8d706b86a1b50d72207f643bcbb870",
+      "date": "2022-06-09T08:39:05Z",
+      "lr_constructor_AST_same_as_HEAD": true,
+      "lr_grid_AST_same_as_HEAD": true,
+      "split_rule": "80 percent, truncated integer =54/14 for68; no fixed outer seed",
+      "split_lines": [
+        118,
+        133,
+        138,
+        146
+      ]
+    }
+  ],
+  "legacy_20261112_results": {
+    "total_rows": 60,
+    "variant_counts": {
+      "expression": 20,
+      "integrative": 20,
+      "interactome": 20
+    },
+    "feature_counts": {
+      "integrative": 111,
+      "interactome": 59,
+      "expression": 52
+    },
+    "split": "55/13",
+    "seed": 20261112,
+    "software": {
+      "python": "3.12.7",
+      "scikit_learn": "1.5.1",
+      "numpy": "1.26.4"
+    },
+    "source_lines": {
+      "split": 65,
+      "variants": [
+        69,
+        73
+      ],
+      "LR_grid_fit": [
+        76,
+        81
+      ],
+      "saved_validation_indices": 103,
+      "seed": 149,
+      "summary_sd_ddof1": 131
+    },
+    "reuse_decision": "Do not reuse as Fig5a four source groups. Keep as a separately labeled historical3-group55/13 experiment.",
+    "why": [
+      "Integrative uses111 not110 features. Interactome59 not58.",
+      "Expression52 combines31trans+21ribo; no individual trans31 or ribo21 results.",
+      "55/13 differs from F54/14 and paper80/20 implementation.",
+      "Explicit paired splits/seed20261112 and sklearn1.5.1 differ from original unseeded F and current sklearn1.1.3.",
+      "Only scalar fold metrics were saved, no per-round models or per-gene validation probabilities in this directory."
+    ],
+    "anchor_reorder_effect": "The old runner aligns anchor columns by gene IDs (lines55-57). Actual workbook order already matches rows, so this reordering is an identity on these inputs."
+  },
+  "full_prediction_LR_reuse": {
+    "decision": "Can reuse saved20 LR models to obtain F-compatible allfeature holdout AUCs by inference only, explicitly labeled reconstructed evaluation from current run. Cannot claim original paper numeric replication.",
+    "metadata_checks": {
+      "scope": "Read-only matrix/metadata checks only; no fit, predict or AUC computation executed.",
+      "train_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\inputs\\train.xlsx",
+      "train_sha256": "82db4a703c0c25bd2901d510dd25928771c7216c133bee9aaad65297ae0f34bf",
+      "training_shape": [
+        68,
+        126
+      ],
+      "anchor_column_order_equals_row_gene_order": true,
+      "rounds_checked": 20,
+      "rows": [
+        {
+          "round": 1,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 5,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_01_LR.joblib",
+          "model_sha256": "73f2941204eb3376ff5c70e6646d42163b33f029561a34a6d1b53dc221b993cf",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "saga",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 2,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 7,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_02_LR.joblib",
+          "model_sha256": "ff7d831c9bf3d740bfe027a1981de67d27a209e3ac96fba2c389915f5d8a73e1",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "lbfgs",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 3,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 8,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_03_LR.joblib",
+          "model_sha256": "8bf24f158c04482eb04c5b5647f81efbd9fcc291656226b6a9725372f776da4f",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "newton-cg",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 4,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 4,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_04_LR.joblib",
+          "model_sha256": "b6a0dcc3bba02f57b003a53b41e6b0440bdc7c6d889defe9ee66092590f3e97c",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "liblinear",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 5,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 10,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_05_LR.joblib",
+          "model_sha256": "6da5340ea4b322c77fab5e43047eeb70183cc0a77356fe6e170b739b3d5d549b",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "liblinear",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 6,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 9,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_06_LR.joblib",
+          "model_sha256": "8d4739966c8fbd4d5956eeb20de76abfbca0bd51c8317e44cb8ec79d97ac8230",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "newton-cg",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 7,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 7,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_07_LR.joblib",
+          "model_sha256": "48e561c6ed3607b075a7b1dccbf3fee5b3e7352919f7b93e6aae5a5cc83d40c5",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "newton-cg",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 8,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 6,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_08_LR.joblib",
+          "model_sha256": "7bdfb21f8a372748b55eaba701b601e4e72bdf54963a94b8e961c89000a35e68",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "liblinear",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 9,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 7,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_09_LR.joblib",
+          "model_sha256": "82c8ed1e0befbd30c3c2ea8b3c520ac73b70c3378c5de2cb8f6a7f92ed292ea6",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "sag",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 10,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 9,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_10_LR.joblib",
+          "model_sha256": "2dd20792f575dc8f8bef8b15a58cf7f45de01d5abc37184e54486c37ea038f38",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "sag",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 11,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 3,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_11_LR.joblib",
+          "model_sha256": "5ff5bd5a0808c791972604ee0ccec48baccff0e7d14fde1251bbc6ba6d89947e",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "liblinear",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 12,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 7,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_12_LR.joblib",
+          "model_sha256": "3e1c228939fb701d8a96f3aa92205ba5f05f8b5f90c83e9e89961648c5d70c9f",
+          "model_params": {
+            "fit_intercept": false,
+            "solver": "newton-cg",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 13,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 5,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_13_LR.joblib",
+          "model_sha256": "2943b032eed4c270208e251eb99f0d80963728875d707723ed33becb1a701426",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "liblinear",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 14,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 8,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_14_LR.joblib",
+          "model_sha256": "22e0799114fe9a5f3346627d98df03b116fc7e85f55f4a2cae13bec052a3afac",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "saga",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 15,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 6,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_15_LR.joblib",
+          "model_sha256": "9eeeda521b12acc59c3d4d6d3d865858a9d07e6613023de44d62f52916c85cfe",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "newton-cg",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 16,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 7,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_16_LR.joblib",
+          "model_sha256": "68260424bc8e62313ce36080f93647c48862bc0e5167c382aae79224657037c9",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "newton-cg",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 17,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 5,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_17_LR.joblib",
+          "model_sha256": "5cad064eebb849553d3d0f83df174659c6664d5161af60c1b89b2b6780da094b",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "liblinear",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 18,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 7,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_18_LR.joblib",
+          "model_sha256": "69f3e105e863d1be11015deedd21c84ad4c24fc8fc98d66f43ef9d9602254109",
+          "model_params": {
+            "fit_intercept": false,
+            "solver": "newton-cg",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 19,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 8,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_19_LR.joblib",
+          "model_sha256": "f1419ac1b1dcb56224db62c2ff37e5355dec643257c6f993f9258bddb48f878b",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "sag",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        },
+        {
+          "round": 20,
+          "train_rows": 54,
+          "validation_rows": 14,
+          "validation_positive": 4,
+          "features": 110,
+          "F_allfeature_P_matrix_equal": true,
+          "missing_numeric_cells": 0,
+          "best_params_matches_saved_grid": true,
+          "model_path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\models\\round_20_LR.joblib",
+          "model_sha256": "8f24619b0399121e6d6ab1c0760e57709fb8bfd9d7d79ace7381f19475c614c9",
+          "model_params": {
+            "fit_intercept": true,
+            "solver": "saga",
+            "random_state": 0,
+            "max_iter": 10000,
+            "cv": null,
+            "Cs": 10,
+            "scoring": null,
+            "refit": true
+          }
+        }
+      ]
+    },
+    "F_vs_P_original_source": {
+      "F_feature_selection": [
+        118,
+        131
+      ],
+      "P_feature_selection": [
+        69,
+        94
+      ],
+      "F_LR_constructor_and_grid": [
+        30,
+        40
+      ],
+      "P_LR_constructor_and_grid": [
+        29,
+        39
+      ],
+      "F_grid_fit": [
+        370,
+        374,
+        392,
+        396
+      ],
+      "P_grid_fit": [
+        145,
+        149,
+        175,
+        181
+      ]
+    },
+    "confirmed": [
+      "20 completed round splits exist, each54/14 and each validation contains both classes.",
+      "For each actual recorded split, literal F allfeature and P selected matrices are exactly equal68x110.",
+      "20 saved models all LogisticRegressionCV,n_features_in_=110,classes_=[0,1].",
+      "Model parameters match original10-combination grid and the corresponding saved best CV candidate.",
+      "Input matrix has no missing values, so P full68 imputation vs F post-split separate imputation yields identical matrices.",
+      "Only execution concurrency changed LR GridSearchCV n_jobs; scoring and grid unchanged."
+    ],
+    "inference_recipe_no_fit": [
+      "Read full_prediction_20261123/inputs/train.xlsx, assert original SHA and68x126 shape.",
+      "For round01..20 load rounds/round_XX_split.json; tr=train_indices,va=validation_indices,anchors=distance_anchor_indices; assert len(tr)=54,len(va)=14,anchors==tr.",
+      "B=table.iloc[:,2:].to_numpy(dtype=float); M=concatenate([B[:,anchors],B[:,68:]],axis=1); assert shape68x110 and finite.",
+      "joblib.load(models/round_XX_LR.joblib); assert classes_=[0,1],n_features_in_=110; proba=model.predict_proba(M[va]); auc=roc_auc_score(table.iloc[va,0].astype(int),proba[:,1]).",
+      "Save20 separate AUCs with actual validation IDs/split/model hashes. Do not average probabilities across rounds before AUC, and do not use15,231 candidate scores as labeled validation."
+    ],
+    "cannot_reuse_for": [
+      "trans31",
+      "ribo21",
+      "ppi58"
+    ],
+    "cannot_slice_fitted_LR": "A model fitted with110 features cannot be turned into refitted31/21/58-feature ablation by dropping columns or coefficients.",
+    "statistical_limit": "If new groups reuse these same20 full-prediction splits, that is a documented paired holdout reconstruction. Literal F does not enforce cross-group split pairing. Reuse saves20 allfeature fits without asserting identical original author random sequence."
+  },
+  "executable_extraction_boundaries": {
+    "minimal_new_LR_feature_group_runner_from_F": [
+      "Constructor line30; LR grid34-40.",
+      "Data/split/feature branches111-161; for LR ignore unused x1 at113-114 but disclose no missing-cell effects.",
+      "Post-split imputation166-168 if retaining exact source behavior.",
+      "LR GridSearchCV370-374,fit392,best_estimator396,one-hot400,AUC402,assignment411.",
+      "Use explicit31/21/58/110 feature assertions and separate output paths.",
+      "Repetition20 and type dispatch464-467; save LR_AUC field468 from20 repetitions."
+    ],
+    "do_not_execute_whole_original_module": "Top-level F462-503 immediately runs five models and writes outputs into current working directory. NN branches170-369 are irrelevant to Fig5a LR and include distinct definitions/checkpoint paths; importing whole module would train unwanted models and risk output collisions.",
+    "original_plot_code_for_Fig5a": "Not found in checked Section5 scripts; F produces AUC tables, Draw plots SuppFig14 curves. Reconstructing four means/SDs is a new plotting step and must say so."
+  },
+  "remaining_uncertainties": [
+    "Exact original input.xlsx bytes.",
+    "Original figure5a20 AUC values and random draw states.",
+    "Fig5a SD denominator convention.",
+    "Exact original authors software dependency versions."
+  ],
+  "next_stage_minimum_work": "Reuse20 allfeature LR models by validation inference; train only the three absent31/21/58-feature LR groups under an explicitly declared split protocol; produce20 AUCs per group and a clearly labeled figure reconstruction, never claim the published rounded values were independently regenerated without evidence."
+}

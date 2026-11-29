@@ -1,0 +1,114 @@
+﻿trait,gene_id_v5,gene_id_historical,direct_target_GO,gene_card_target_keyword_present,card_contains_PMID_titles,historical_positive_seed_overlap,weak_seed_overlap,leakage_class,interpretation
+kernel,Zm00001eb005200,Zm00001d027819,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb014030,Zm00001d028818,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb055010,Zm00001d033749,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb055980,Zm00001d033869,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb057030,Zm00001d033992,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb058140,Zm00001d034111,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb058750,Zm00001d034192,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb059190,Zm00001d034253,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb060630,Zm00001d034428,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb064820,Zm00001d034882,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb064910,Zm00001d034892,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb065550,Zm00001d034962,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb066270,Zm00001d001838,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb068720,Zm00001d002098,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb072630,Zm00001d002517,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb073830,Zm00001d002654,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb081680,Zm00001d003543,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb082900,Zm00001d003677,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb083790,Zm00001d003776,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb093560,Zm00001d005016,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb098770,Zm00001d005675,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb101330,Zm00001d005959,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb117060,Zm00001d007838,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb126140,Zm00001d040090,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb140440,Zm00001d042039,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb143690,Zm00001d042396,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb159060,Zm00001d044129,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb169670,Zm00001d049196,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb172830,Zm00001d049576,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb174970,Zm00001d049796,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb193950,Zm00001d052197,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb199670,Zm00001d052865,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb201820,Zm00001d053112,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb207310,Zm00001d053802,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb209860,Zm00001d054077,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb209870,Zm00001d054079,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb213580,Zm00001d013136,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb249040,Zm00001d017432,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb253260,Zm00001d017898,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb257720,Zm00001d018366,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb270470,Zm00001d036148,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb298280,Zm00001d018624,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb301570,Zm00001d018971,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb302080,Zm00001d019030,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb317730,Zm00001d021053,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb323580,Zm00001d021716,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb326640,Zm00001d022043,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb330270,Zm00001d022480,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb333280,Zm00001d008298,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb348450,Zm00001d010159,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb354390,Zm00001d010889,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb359370,Zm00001d011478,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb359970,Zm00001d011559,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb374090,Zm00001d045042,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb374510,Zm00001d045089,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb386680,Zm00001d046555,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb390310,Zm00001d047013,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb406780,Zm00001d023425,True,False,True,True,False,direct_target_annotation_flag,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb409250,Zm00001d023718,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+kernel,Zm00001eb434090,Zm00001d026654,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb001570,Zm00001d027412,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb004320,Zm00001d027722,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb005460,Zm00001d027854,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb025100,Zm00001d030121,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb028680,Zm00001d030656,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb031760,Zm00001d031068,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb035030,Zm00001d031451,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb043650,Zm00001d032461,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb048020,Zm00001d032961,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb050010,Zm00001d033180,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb051220,Zm00001d033303,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb054480,Zm00001d033680,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb055920,Zm00001d033859,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb056300,Zm00001d033905,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb062460,Zm00001d034629,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb067740,Zm00001d002005,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb071070,Zm00001d002349,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb071990,Zm00001d002449,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb084940,Zm00001d003897,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb099370,Zm00001d005737,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb122500,Zm00001d039634,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb123060,Zm00001d039694,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb126430,Zm00001d040130,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb144140,Zm00001d042445,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb147220,Zm00001d042777,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb147970,Zm00001d042864,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb158550,Zm00001d044069,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb184050,Zm00001d051012,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb199880,Zm00001d052890,False,False,True,True,True,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb216610,Zm00001d013465,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb235970,Zm00001d015802,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb237270,Zm00001d015985,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb253970,Zm00001d017977,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb280500,Zm00001d037317,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb283560,Zm00001d037691,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb289480,Zm00001d038355,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb296770,Zm00001d039113,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb298680,Zm00001d018667,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb303810,Zm00001d019230,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb312340,Zm00001d020430,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb315430,Zm00001d020772,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb316740,Zm00001d020941,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb327910,Zm00001d022193,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb331880,Zm00001d022613,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb336530,Zm00001d008700,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb336930,Zm00001d008749,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb351270,Zm00001d010522,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb354190,Zm00001d010862,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb360490,Zm00001d011611,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb382080,Zm00001d045945,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb415530,Zm00001d024523,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb418170,Zm00001d024857,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation
+TBN,Zm00001eb430240,Zm00001d026231,False,False,True,True,False,no_explicit_direct_GO_flag; other leakage not excluded,held-out seed isolation is not target-knowledge isolation

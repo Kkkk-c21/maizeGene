@@ -1,0 +1,8 @@
+path,bytes,sha256
+C:\Users\21186\Documents\Codex\2026-11-29\d-cyq-maizegene-experiments-maizenet-v5\work\maizenet_v5_transfer\sources\MaizeNet_AGPv3_final.nw,43071232,592a94eaae65bfefa81e5c395832edbdbe4fba17168d8028dcc5ab062a5ecfce
+D:\cyq\maizeGene\data\maizegdb\supplementary\xref\B73v3_to_B73v4_official.tsv,1106551,c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca
+D:\cyq\maizeGene\data\maizegdb\supplementary\xref\B73v4_to_B73v5_official.tsv,1197480,7bd5ed2692235b1eec100022c35fdab17075db58515393c6d32ee53824924cee
+D:\cyq\maizeGene\experiments\maize_multitrait_v0_3\gene_registry.csv,13310285,79a9d9d7ccda59fced0da9aff98c652b1f474e26c88ea76185b3ac10d8453e0e
+D:\cyq\maizeGene\experiments\maize_multitrait_v0_3\trait_registry.csv,405600,907f2ae8691a0dd0c60499e771747756cf749050ab82d07ddb69989338b73b5d
+D:\cyq\maizeGene\experiments\maize_multitrait_v0_3\gene_trait_functional_labels.csv,72603,722464d079d1462272f35e79fe2f071f79408c75ef735973dc4245a6fa7e165b
+C:\Users\21186\Documents\Codex\2026-11-29\d-cyq-maizegene-experiments-maizenet-v5\work\maizenet_v5_transfer\src\run_transfer.py,16315,a3569204a8f48bd7641d281c131db9a4ab35579ab8340fe42ed0a5c48a0d4915

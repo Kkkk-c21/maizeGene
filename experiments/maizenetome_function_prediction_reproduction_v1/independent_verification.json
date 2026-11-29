@@ -1,0 +1,74 @@
+{
+  "status": "PASS_FOR_IMPLEMENTED_OPERATIONS_ONLY",
+  "historical_source_hashes_unchanged": 43,
+  "checks": [
+    {
+      "name": "direct_raw_two_pass",
+      "status": "PASS",
+      "nodes": 32,
+      "induced_edges": 130
+    },
+    {
+      "name": "module_original_membership",
+      "status": "PASS",
+      "modules": 1,
+      "candidates": 6
+    },
+    {
+      "name": "trait_adapter_kernel",
+      "status": "PASS",
+      "seeds": 1,
+      "covered_seeds": 1,
+      "candidates": 199,
+      "strict_v5_candidates": 137
+    },
+    {
+      "name": "trait_adapter_flowering_DTA",
+      "status": "PASS",
+      "seeds": 4,
+      "covered_seeds": 4,
+      "candidates": 162,
+      "strict_v5_candidates": 128
+    },
+    {
+      "name": "trait_adapter_TBN",
+      "status": "PASS",
+      "seeds": 1,
+      "covered_seeds": 1,
+      "candidates": 895,
+      "strict_v5_candidates": 749
+    }
+  ],
+  "S1_published_pairs": 54,
+  "QTG_score_status": "BLOCKED",
+  "website_output_equality": "NOT_VERIFIED",
+  "new_trainings": 0,
+  "new_candidate_score_formulas": 0,
+  "runtime_seconds": 14.439014999894425,
+  "required_files_checked": [
+    "summary.md",
+    "source_manifest.csv",
+    "algorithm_inventory.csv",
+    "network_inventory.csv",
+    "reproduction_results.csv",
+    "evaluation_results.csv",
+    "prediction_examples.csv",
+    "integration_api.py",
+    "missing_resources.md",
+    "run.log"
+  ],
+  "delivery_input_hashes_rechecked": true,
+  "natural_language_ambiguity_test": "PASS",
+  "v5_exclusion_test": "PASS",
+  "algorithm_status_counts": {
+    "METHOD_REPRODUCTION": 2,
+    "BLOCKED": 1,
+    "PARTIAL_REPRODUCTION": 1
+  },
+  "code_sha256": {
+    "integration_api.py": "208f9ba0648926b082fd27eb72e2df505f4850272bf1c8b323f694b80f5176a7",
+    "code\\prepare.py": "4c4f478c043155f7ba3c431ed3172950439df14803b12b77742edc972c7a0c04",
+    "code\\reproduce.py": "d3dd38ffac39713b64f9ee3b832cdaaaf03f97d31590886787c1657847972897",
+    "code\\deliver.py": "b9b5f59ec0019beb504064e296962a62db86ede5176b5bff1554232e05c605a4"
+  }
+}

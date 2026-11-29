@@ -1,0 +1,41 @@
+{
+  "coverage": {
+    "BP": {
+      "scored_genes": 14913,
+      "sparse_score_entries": 73201,
+      "unscored_genes": 29390
+    },
+    "CC": {
+      "scored_genes": 13132,
+      "sparse_score_entries": 54283,
+      "unscored_genes": 31171
+    },
+    "MF": {
+      "scored_genes": 17589,
+      "sparse_score_entries": 82107,
+      "unscored_genes": 26714
+    }
+  },
+  "files_sha256": {
+    "BP_neighbor_votes.npz": "e658d5637d0d487e5f32dd662850504f4b21aab3b23331b448570344171f0f51",
+    "BP_scores.npz": "ded2eba7cece3a5c43b270eb4558de52671d2cdf6b860394b69e0cc5981ef12b",
+    "CC_neighbor_votes.npz": "bd19f5dbf37b6d632c49c2ff89a8fdaa7c32ecec091927f2847ea1f52c03c715",
+    "CC_scores.npz": "52afe92aa409d7abe1154b2d8e2d1702f441c8b7f5b06fd7ba002aac299df2e6",
+    "MF_neighbor_votes.npz": "7e7f000eb4ecc0ff0efcc0d9db6b843967298410255f30de30f03e9373a25c88",
+    "MF_scores.npz": "4c5425dc14dcb9a42be3168bcb82a38ee215ea9be53c173e91104fd1e0d1ba29",
+    "gene_to_go_top20.parquet": "318844be763a17eac1f239e7439cdf1f01d2d349d03180290732eac01a51223e",
+    "genome_status.parquet": "bbc06d2aee6ed7b199bb1d67f95b64536da093e239ef810b75e7a8b93b49735d",
+    "go_to_gene_top100.parquet": "d8911a03754dbb330babf187cb87b3f27595cef927a2348baae32f3475f960e1",
+    "unannotated_gene_candidates.parquet": "fcc3d31df99a099c6a1decf13f13c4abe20480480cfcb994e0a3385f824e8039",
+    "vocabulary.csv": "fda5b4c8ed77fa37785f191440d38a7623708423f82aaf87df72d0b20ef4ab3e"
+  },
+  "model_sha256": "cc74608aa305ce68fba64b32ff84579bbd420c7677f071cce13ba3026d9ba514",
+  "neighbor_index": "columns are branch training gene IDs sorted in ascending order, as in model.joblib",
+  "score_index": "rows follow predictions/genome_status.parquet; columns follow predictions/vocabulary.csv",
+  "score_semantics": "positive-label neighbor votes; ranking score, not probability",
+  "status_roster_source": {
+    "genes": 13966,
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\results\\unknown_gene_predictions.csv",
+    "sha256": "1c017adcedb72932f89fa8265af5bacfae6314b65edc8c4e9df269aaf6248887"
+  }
+}

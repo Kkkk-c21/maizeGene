@@ -1,0 +1,40 @@
+{
+  "branch_validation": {
+    "BP": {
+      "validation_pairs_in_train_vocabulary": 343,
+      "validation_positive_genes": 317,
+      "validation_positive_pairs": 420,
+      "validation_terms": 220,
+      "validation_terms_in_train_vocabulary": 147
+    },
+    "CC": {
+      "validation_pairs_in_train_vocabulary": 266,
+      "validation_positive_genes": 205,
+      "validation_positive_pairs": 286,
+      "validation_terms": 96,
+      "validation_terms_in_train_vocabulary": 76
+    },
+    "MF": {
+      "validation_pairs_in_train_vocabulary": 883,
+      "validation_positive_genes": 684,
+      "validation_positive_pairs": 943,
+      "validation_terms": 245,
+      "validation_terms_in_train_vocabulary": 189
+    }
+  },
+  "denominators": {
+    "GO_to_gene": "training vocabulary terms with validation positives; all genes in the selected validation pool",
+    "gene_to_GO": "all known validation pairs, including unseen training terms"
+  },
+  "evaluation": "development_snapshot_retrieval",
+  "external_or_historical_test_labels_used": false,
+  "failure_examples_sha256": "7b0304741f3905966ba33de0b83dc720c56169d3fefebcffad31063449c150a2",
+  "metrics_sha256": "1b60f532b875012d90f500f4b7f9f8065218cb635d6be5ecccca7d62a1128139",
+  "prediction_manifest_sha256": "64fe280e65468a8fdba4e4defa791e9926d9207abacae3a447cc46dae665a8a4",
+  "unknown_status": "unlabeled; never assigned negative labels",
+  "v1_comparator": "historical descriptive context only; v1.0 tuned k using the same validation split",
+  "validation_labels": {
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\splits\\validation_labels.parquet",
+    "sha256": "8607be9bef6ed894884bdea8fbac8d39cd1bc737ec03ff70260215152f2339e2"
+  }
+}

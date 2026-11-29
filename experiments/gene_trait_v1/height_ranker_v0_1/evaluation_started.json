@@ -1,0 +1,8 @@
+{
+  "opened_after_predictions_verified_utc": "2026-11-09T14:08:26.218569+00:00",
+  "prediction_receipt": {
+    "final_test_lock.json": "1c6360d395ad35e345bd1d8a3d2070cbc17832a22d9649b02f7f1940e3307ea9",
+    "height_feature_coverage.csv": "44412ece55a6382b740155d66108282d9f0a34b97f4c0a483ce5ce20d4e2f7c6",
+    "predictions_before_evaluation.csv": "0b66e233d50f8c03af824476c8402c1be39a42ccfac0e9f8501e7bd87229ed73"
+  }
+}

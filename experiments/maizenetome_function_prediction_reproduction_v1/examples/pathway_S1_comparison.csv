@@ -1,0 +1,217 @@
+﻿source,target,network,published_column,published_value,distance_up_to_two,status,matches_when_covered,intermediate_count,example_intermediates,literal_less2_support,table_leq2_support
+Zm00001d020874,Zm00001d033680,interactome_highconf,interactome,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d026060,Zm00001d002592,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d020874,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d033680,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d026060,Zm00001d038165,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d027722,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d027722,interactome_highconf,interactome,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d002592,Zm00001d038165,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d033680,Zm00001d027722,interactome_highconf,interactome,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d026060,Zm00001d044812,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d026060,Zm00001d020874,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d026060,Zm00001d033680,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d026060,Zm00001d027722,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d032961,Zm00001d020874,interactome_highconf,interactome,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d032961,Zm00001d033680,interactome_highconf,interactome,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d044812,Zm00001d002592,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d038165,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d002592,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d038165,interactome_highconf,interactome,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d002592,Zm00001d033680,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d002592,Zm00001d027722,interactome_highconf,interactome,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d033680,Zm00001d038165,interactome_highconf,interactome,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d038165,Zm00001d027722,interactome_highconf,interactome,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d013465,Zm00001d033680,interactome_highconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d013465,Zm00001d031871,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d038087,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d038087,Zm00001d020874,interactome_highconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d044812,Zm00001d013465,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d034383,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013465,Zm00001d020874,interactome_highconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d034383,Zm00001d020874,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d033680,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d031871,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d042843,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d038087,Zm00001d033680,interactome_highconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d038087,Zm00001d042843,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d031871,Zm00001d033680,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d026060,Zm00001d013465,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d010308,Zm00001d038165,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d027722,Zm00001d042843,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d031871,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d042843,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d013262,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d038087,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d031871,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d027722,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d042843,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d020874,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d038087,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d027722,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d042843,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d038087,Zm00001d031871,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d038087,Zm00001d027722,interactome_highconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d033680,Zm00001d042843,interactome_highconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d033680,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d026060,Zm00001d002592,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,2,Zm00001d029860|Zm00001d032694,False,True
+Zm00001d044812,Zm00001d020874,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d044812,Zm00001d033680,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d026060,Zm00001d038165,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d044812,Zm00001d027722,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d020874,Zm00001d027722,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,3,Zm00001d002065|Zm00001d005016|Zm00001d032694,False,True
+Zm00001d002592,Zm00001d038165,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d033680,Zm00001d027722,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d026060,Zm00001d044812,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d026060,Zm00001d020874,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d026060,Zm00001d033680,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d026060,Zm00001d027722,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d032961,Zm00001d020874,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,2,Zm00001d051016|Zm00001d053863,False,True
+Zm00001d032961,Zm00001d033680,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d004036,False,True
+Zm00001d044812,Zm00001d002592,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d044812,Zm00001d038165,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d020874,Zm00001d002592,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d020874,Zm00001d038165,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d002592,Zm00001d033680,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d002592,Zm00001d027722,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d033680,Zm00001d038165,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,2,Zm00001d028596|Zm00001d032694,False,True
+Zm00001d038165,Zm00001d027722,interactome_lowconf,interactome,2,2,ONE_INTERMEDIATE,True,1,Zm00001d032694,False,True
+Zm00001d013465,Zm00001d033680,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d013465,Zm00001d031871,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d038087,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d038087,Zm00001d020874,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d044812,Zm00001d013465,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d044812,Zm00001d034383,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013465,Zm00001d020874,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d034383,Zm00001d020874,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d033680,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d031871,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d042843,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d038087,Zm00001d033680,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d038087,Zm00001d042843,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d031871,Zm00001d033680,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d026060,Zm00001d013465,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d010308,Zm00001d038165,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d027722,Zm00001d042843,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d044812,Zm00001d031871,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d042843,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d034383,Zm00001d013262,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d038087,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d031871,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d027722,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d042843,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d020874,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d013262,Zm00001d038087,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d013262,Zm00001d027722,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d013262,Zm00001d042843,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d038087,Zm00001d031871,interactome_lowconf,interactome,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d038087,Zm00001d027722,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d033680,Zm00001d042843,interactome_lowconf,interactome,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d020874,Zm00001d033680,cotranslation,cotranslation,1,1,DIRECT,True,0,,True,True
+Zm00001d026060,Zm00001d002592,cotranslation,cotranslation,1,1,DIRECT,True,0,,True,True
+Zm00001d044812,Zm00001d020874,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,44,Zm00001d001786|Zm00001d001928|Zm00001d002029|Zm00001d006213|Zm00001d006547,False,True
+Zm00001d044812,Zm00001d033680,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,20,Zm00001d001786|Zm00001d002029|Zm00001d002696|Zm00001d003464|Zm00001d003601,False,True
+Zm00001d026060,Zm00001d038165,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,3,Zm00001d024324|Zm00001d026191|Zm00001d043740,False,True
+Zm00001d044812,Zm00001d027722,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d027722,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d002592,Zm00001d038165,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d033680,Zm00001d027722,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d026060,Zm00001d044812,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d026060,Zm00001d020874,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d026060,Zm00001d033680,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d026060,Zm00001d027722,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d032961,Zm00001d020874,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d032961,Zm00001d033680,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d002592,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d044812,Zm00001d038165,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d020874,Zm00001d002592,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d020874,Zm00001d038165,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d002592,Zm00001d033680,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d002592,Zm00001d027722,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d033680,Zm00001d038165,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d038165,Zm00001d027722,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013465,Zm00001d033680,cotranslation,cotranslation,1,1,DIRECT,True,0,,True,True
+Zm00001d013465,Zm00001d031871,cotranslation,cotranslation,1,1,DIRECT,True,0,,True,True
+Zm00001d044812,Zm00001d038087,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,6,Zm00001d001786|Zm00001d020461|Zm00001d039638|Zm00001d041063|Zm00001d046626,False,True
+Zm00001d038087,Zm00001d020874,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,4,Zm00001d001786|Zm00001d010343|Zm00001d021298|Zm00001d038620,False,True
+Zm00001d044812,Zm00001d013465,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,2,Zm00001d034620|Zm00001d047614,False,True
+Zm00001d044812,Zm00001d034383,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,67,Zm00001d000168|Zm00001d002252|Zm00001d003779|Zm00001d004810|Zm00001d006212,False,True
+Zm00001d013465,Zm00001d020874,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,1,Zm00001d033680,False,True
+Zm00001d034383,Zm00001d020874,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,10,Zm00001d000143|Zm00001d007975|Zm00001d010579|Zm00001d011956|Zm00001d021362,False,True
+Zm00001d034383,Zm00001d033680,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,3,Zm00001d010579|Zm00001d011956|Zm00001d026291,False,True
+Zm00001d020874,Zm00001d031871,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,1,Zm00001d009029,False,True
+Zm00001d020874,Zm00001d042843,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,4,Zm00001d012537|Zm00001d013505|Zm00001d032744|Zm00001d038620,False,True
+Zm00001d038087,Zm00001d033680,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,1,Zm00001d001786,False,True
+Zm00001d038087,Zm00001d042843,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,2,Zm00001d031572|Zm00001d038620,False,True
+Zm00001d031871,Zm00001d033680,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,9,Zm00001d009029|Zm00001d013465|Zm00001d020591|Zm00001d028550|Zm00001d032114,False,True
+Zm00001d026060,Zm00001d013465,cotranslation,cotranslation,2,2,ONE_INTERMEDIATE,True,1,Zm00001d030028,False,True
+Zm00001d010308,Zm00001d038165,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d027722,Zm00001d042843,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d031871,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d044812,Zm00001d042843,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d034383,Zm00001d013262,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d038087,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d034383,Zm00001d031871,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d034383,Zm00001d027722,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d042843,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d013262,Zm00001d020874,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d038087,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d027722,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d042843,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d038087,Zm00001d031871,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d038087,Zm00001d027722,cotranslation,cotranslation,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d033680,Zm00001d042843,cotranslation,cotranslation,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d020874,Zm00001d033680,slimcoexpression,coexpression,1,2,ONE_INTERMEDIATE,False,9,Zm00001d001800|Zm00001d005135|Zm00001d008357|Zm00001d008413|Zm00001d009919,False,True
+Zm00001d026060,Zm00001d002592,slimcoexpression,coexpression,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d044812,Zm00001d020874,slimcoexpression,coexpression,1,2,ONE_INTERMEDIATE,False,28,Zm00001d002252|Zm00001d005179|Zm00001d009719|Zm00001d010018|Zm00001d011721,False,True
+Zm00001d044812,Zm00001d033680,slimcoexpression,coexpression,1,2,ONE_INTERMEDIATE,False,1,Zm00001d040188,False,True
+Zm00001d026060,Zm00001d038165,slimcoexpression,coexpression,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d044812,Zm00001d027722,slimcoexpression,coexpression,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d020874,Zm00001d027722,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,2,Zm00001d030907|Zm00001d038302,False,True
+Zm00001d002592,Zm00001d038165,slimcoexpression,coexpression,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d033680,Zm00001d027722,slimcoexpression,coexpression,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d026060,Zm00001d044812,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d026060,Zm00001d020874,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d026060,Zm00001d033680,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d026060,Zm00001d027722,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d032961,Zm00001d020874,slimcoexpression,coexpression,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d032961,Zm00001d033680,slimcoexpression,coexpression,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d002592,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d044812,Zm00001d038165,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d020874,Zm00001d002592,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d020874,Zm00001d038165,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d002592,Zm00001d033680,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d002592,Zm00001d027722,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d033680,Zm00001d038165,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d038165,Zm00001d027722,slimcoexpression,coexpression,No Evidence,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,True,0,,False,False
+Zm00001d013465,Zm00001d033680,slimcoexpression,coexpression,1,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013465,Zm00001d031871,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d038087,slimcoexpression,coexpression,1,2,ONE_INTERMEDIATE,False,29,Zm00001d000122|Zm00001d003644|Zm00001d004929|Zm00001d005740|Zm00001d005824,False,True
+Zm00001d038087,Zm00001d020874,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,33,Zm00001d005846|Zm00001d007975|Zm00001d008515|Zm00001d011721|Zm00001d016081,False,True
+Zm00001d044812,Zm00001d013465,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d034383,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,5,Zm00001d021642|Zm00001d023479|Zm00001d041994|Zm00001d047539|Zm00001d050705,False,True
+Zm00001d013465,Zm00001d020874,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d020874,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,4,Zm00001d021642|Zm00001d041994|Zm00001d047539|Zm00001d049617,False,True
+Zm00001d034383,Zm00001d033680,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,1,Zm00001d046438,False,True
+Zm00001d020874,Zm00001d031871,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d020874,Zm00001d042843,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,54,Zm00001d000135|Zm00001d002004|Zm00001d002352|Zm00001d002726|Zm00001d005399,False,True
+Zm00001d038087,Zm00001d033680,slimcoexpression,coexpression,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d038087,Zm00001d042843,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,36,Zm00001d001263|Zm00001d002119|Zm00001d002534|Zm00001d003644|Zm00001d003673,False,True
+Zm00001d031871,Zm00001d033680,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d026060,Zm00001d013465,slimcoexpression,coexpression,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d010308,Zm00001d038165,slimcoexpression,coexpression,No Evidence,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d027722,Zm00001d042843,slimcoexpression,coexpression,1,2,ONE_INTERMEDIATE,False,25,Zm00001d004775|Zm00001d006757|Zm00001d010178|Zm00001d012702|Zm00001d012933,False,True
+Zm00001d044812,Zm00001d031871,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d044812,Zm00001d042843,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,4,Zm00001d003644|Zm00001d041334|Zm00001d042802|Zm00001d050304,False,True
+Zm00001d034383,Zm00001d013262,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d038087,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,3,Zm00001d000143|Zm00001d010579|Zm00001d047539,False,True
+Zm00001d034383,Zm00001d031871,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d034383,Zm00001d027722,slimcoexpression,coexpression,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d034383,Zm00001d042843,slimcoexpression,coexpression,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False
+Zm00001d013262,Zm00001d020874,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d038087,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d027722,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d013262,Zm00001d042843,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d038087,Zm00001d031871,slimcoexpression,coexpression,2,NA,NO_NETWORK_COVERAGE,NA,0,,False,False
+Zm00001d038087,Zm00001d027722,slimcoexpression,coexpression,2,2,ONE_INTERMEDIATE,True,1,Zm00001d022038,False,True
+Zm00001d033680,Zm00001d042843,slimcoexpression,coexpression,2,NA,NO_PATH_WITHIN_TWO; longer/unreachable not distinguished,False,0,,False,False

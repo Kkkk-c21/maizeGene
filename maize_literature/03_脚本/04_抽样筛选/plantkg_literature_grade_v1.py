@@ -28,8 +28,19 @@ from datetime import datetime
 from pathlib import Path
 
 VERSION = "plantkg_literature_grade_v1.0"
-DEFAULT_INPUT = Path(r"D:\cyq\maizeGene\maize_literature\01_数据\02_清洗数据\玉米文献_全库初筛_v1_完整结果\玉米相关文献_全库初筛_v1.csv")
-DEFAULT_OUTPUT = Path(r"D:\cyq\maizeGene\maize_literature\04_运行状态\玉米已保留文献分级_v1")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_INPUT = (
+    PROJECT_ROOT
+    / "01_数据"
+    / "02_清洗数据"
+    / "玉米文献_全库初筛_v1_完整结果"
+    / "玉米相关文献_全库初筛_v1.csv"
+)
+DEFAULT_OUTPUT = (
+    PROJECT_ROOT
+    / "04_运行状态"
+    / "玉米已保留文献分级_v1"
+)
 
 # 少量审核线索，不是完整词典；基于题名/摘要的规则不会证明因果关系。
 MAIZE = re.compile(r"\b(?:maize|zea\s+mays|z\.?\s*mays|corn)\b", re.I)

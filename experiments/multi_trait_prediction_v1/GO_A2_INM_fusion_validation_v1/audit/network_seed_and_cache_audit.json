@@ -1,0 +1,11 @@
+{
+  "kernel_existing_cache": "whole-network binary no-selfloopCSR; prior score folder contains PPR, not requestedN; v2 script reconstructedN rather than persisting fullfoldN",
+  "TBN_existing_cache": "author30966x57 label-independentdistance table; final57seedSD not usedforholdout",
+  "kernel_N_formula": "1/45 sum_train A[v,s]/sqrt(deg(v)deg(s)); original all45v4 seeds including unmappedv5 trainseeds",
+  "TBN_SD_formula": "sum_46train [I(d=1)+.01I(d=2)]; original46v4 seeds; no label-specific reweighting",
+  "network_rebuilds": 0,
+  "prior_SD_test_scores_verified": 1100,
+  "prior_SD_test_score_max_abs_error": 0.0,
+  "all62_N_existing_nonseed_max_abs_error": 0.0,
+  "all57_SD_existing_final_max_abs_error": 0.0
+}

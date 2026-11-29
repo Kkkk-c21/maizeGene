@@ -1,0 +1,126 @@
+{
+  "state": "DATA_PREPARATION_COMPLETE_NO_NEW_HEIGHT_PREDICTION",
+  "legacy_algorithm": "Top5 Domain/Ortholog/Pan seed similarity pluscoverage-stratifiedpercentiles, noINM/MLclassifier/Expression",
+  "legacy_training_weak_GWAS_seeds": 29,
+  "legacy44303_scored": 38071,
+  "legacy_abstained": 6232,
+  "legacy_novel_scored_candidates": 37613,
+  "legacy_outputs_and_code_hashes_match": true,
+  "inventory_records": 4469,
+  "direct_function_unique_genes": 3,
+  "coverage": [
+    {
+      "group": "direct_function_cases",
+      "unique_genes": 3,
+      "native_v5_identified": 3,
+      "strict_v5_to_v4_mapped": 2,
+      "strict_network_covered": 2,
+      "strict_mapped_outside_network": 0,
+      "unresolved_strict_mapping": 1,
+      "onehop_to_other_group_seed": 0,
+      "only_twohop": 0,
+      "farther_connected": 2,
+      "unreachable": 0,
+      "raw_full_network_nodes": 30966,
+      "network_nodes_with_strict_v5": 25289,
+      "prospective_network_candidates_excluding_covered_group_seeds": 30964
+    },
+    {
+      "group": "legacy29_weak_GWAS_training_seeds",
+      "unique_genes": 29,
+      "native_v5_identified": 29,
+      "strict_v5_to_v4_mapped": 29,
+      "strict_network_covered": 29,
+      "strict_mapped_outside_network": 0,
+      "unresolved_strict_mapping": 0,
+      "onehop_to_other_group_seed": 7,
+      "only_twohop": 21,
+      "farther_connected": 1,
+      "unreachable": 0,
+      "raw_full_network_nodes": 30966,
+      "network_nodes_with_strict_v5": 25289,
+      "prospective_network_candidates_excluding_covered_group_seeds": 30937
+    },
+    {
+      "group": "GWAS_tierB_candidates",
+      "unique_genes": 39,
+      "native_v5_identified": 39,
+      "strict_v5_to_v4_mapped": 38,
+      "strict_network_covered": 38,
+      "strict_mapped_outside_network": 0,
+      "unresolved_strict_mapping": 1,
+      "onehop_to_other_group_seed": 9,
+      "only_twohop": 28,
+      "farther_connected": 1,
+      "unreachable": 0,
+      "raw_full_network_nodes": 30966,
+      "network_nodes_with_strict_v5": 25289,
+      "prospective_network_candidates_excluding_covered_group_seeds": 30928
+    }
+  ],
+  "evidence_tier_counts": [
+    {
+      "source": "GWAS_Atlas",
+      "evidence_tier": "B",
+      "records": 42
+    },
+    {
+      "source": "GWAS_Atlas",
+      "evidence_tier": "C",
+      "records": 428
+    },
+    {
+      "source": "GWAS_Atlas",
+      "evidence_tier": "U",
+      "records": 3726
+    },
+    {
+      "source": "literature",
+      "evidence_tier": "A",
+      "records": 3
+    },
+    {
+      "source": "literature",
+      "evidence_tier": "U",
+      "records": 265
+    }
+  ],
+  "unextracted_QTL_study_or_dataset_records": 5,
+  "source_QTL_interval_nonblank_rows": 112,
+  "stem_expression_record_coverage": [
+    {
+      "condition_label": "EXPR:6-7 internode",
+      "genes_with_positive_record": 22548,
+      "genes_without_record": 21755,
+      "observed_min_FPKM": 1.0,
+      "unit": "FPKM",
+      "sample_stage_interpretation": "retainliteralname, internodepositionsnotverifiedasages",
+      "safe_for_quantitative_model_now": false,
+      "reason": "metadata/threshold/mapping/duplicatehandling unresolved; useexistingv02expressionaudit"
+    },
+    {
+      "condition_label": "EXPR:7-8 internode",
+      "genes_with_positive_record": 22453,
+      "genes_without_record": 21850,
+      "observed_min_FPKM": 1.0,
+      "unit": "FPKM",
+      "sample_stage_interpretation": "retainliteralname, internodepositionsnotverifiedasages",
+      "safe_for_quantitative_model_now": false,
+      "reason": "metadata/threshold/mapping/duplicatehandling unresolved; useexistingv02expressionaudit"
+    },
+    {
+      "condition_label": "EXPR:Vegetative Meristem 16-19 Day",
+      "genes_with_positive_record": 22479,
+      "genes_without_record": 21824,
+      "observed_min_FPKM": 1.0,
+      "unit": "FPKM",
+      "sample_stage_interpretation": "retainliteralname, internodepositionsnotverifiedasages",
+      "safe_for_quantitative_model_now": false,
+      "reason": "metadata/threshold/mapping/duplicatehandling unresolved; useexistingv02expressionaudit"
+    }
+  ],
+  "supervised_training_minimum_condition_met": false,
+  "exploratory_weak_GWAS_network_preparation_possible": true,
+  "new_models_or_rankings_generated": false,
+  "sealed_labels_opened": false
+}

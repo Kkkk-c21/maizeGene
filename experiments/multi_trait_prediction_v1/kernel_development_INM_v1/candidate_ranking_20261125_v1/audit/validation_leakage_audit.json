@@ -1,0 +1,11 @@
+{
+  "prior_validation_used_62_seed_extracted_subnetwork": false,
+  "prior_complete_network_input_verified_from_executed_command": "D:/cyq/maizeGene/experiments/multi_trait_prediction_v1/kernel_development_INM_v1/inputs/edge-slimio-lowconf.txt",
+  "prior_precomputed_all62_seed_neighbors": true,
+  "prior_metric_used_test_neighbors_for_candidate_screening": false,
+  "reason": "Prior code cached edges for62 known genes, but tested only whether a heldout gene is adjacent to one of45 training IDs. No all62-derived subnetwork was used. Its cache is not used by new propagation.",
+  "prior_result_was_rank_free_direct_neighbor_recovery_not_candidate_ranking": true,
+  "new_graph_label_independent": true,
+  "new_test_gene_ids_used_only_for_evaluation": true,
+  "original_graph_is_transductive": "Heldout nodes and unlabeled edges remain present, as normal full-network prediction; their trait labels/seed mass are withheld."
+}

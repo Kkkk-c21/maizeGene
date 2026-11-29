@@ -1,0 +1,7 @@
+﻿group,method,folds,positive_occurrences,Recall@50,Recall@100,Recall@500,Recall@1000
+E0_strict,S7,92,180.0,0.1385,0.297,1.0486,1.5487
+E0_strict,S7_INM,92,180.0,0.5556,2.2222,4.4444,7.7778
+E1_source_screened,S7,92,180.0,0.0467,0.1011,1.0915,1.6667
+E1_source_screened,S7_INM,92,180.0,1.1111,2.2222,4.4444,8.3333
+E2_uncertain_retained,S7,92,180.0,0.0,0.0,2.7778,3.8889
+E2_uncertain_retained,S7_INM,92,180.0,0.0,1.6667,5.5556,10.0

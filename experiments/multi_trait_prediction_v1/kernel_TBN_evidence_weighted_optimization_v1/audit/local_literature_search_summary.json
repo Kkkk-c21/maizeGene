@@ -1,0 +1,25 @@
+{
+  "rows_by_source": {
+    "clean_master": 72467,
+    "raw_europePMC": 225007
+  },
+  "deduplicated_library_records": 234830,
+  "hits": {
+    "kernel": {
+      "candidate_publications": 6281,
+      "maize_context": 4710,
+      "gene_mentions_unique": 675,
+      "keyword_hits": 3342,
+      "semantic_hits": 3000
+    },
+    "TBN": {
+      "candidate_publications": 3177,
+      "maize_context": 3109,
+      "gene_mentions_unique": 496,
+      "keyword_hits": 256,
+      "semantic_hits": 3000
+    }
+  },
+  "local_search_complete": true,
+  "automatic_mentions_not_admitted": true
+}

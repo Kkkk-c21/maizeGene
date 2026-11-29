@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "frozen_folds": 32,
+  "traits": 7,
+  "candidate_tables": 32,
+  "per_split_metric_schema_rows": 2048,
+  "performed_evaluations": 1536,
+  "grouped_historical_INM_metrics_match_folds": 32,
+  "source_files_verified": 21,
+  "network_graph_weights_changed": false,
+  "GO_method_changed": false,
+  "encoder_parameters_optimized_on_holdout": false,
+  "wall_seconds": 59.56512219994329
+}

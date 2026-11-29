@@ -1,0 +1,278 @@
+[
+  {
+    "role": "corrected",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\historical_issue_resolution_v1\\tables\\01_plant_height_evidence_corrected.csv",
+    "bytes": 3176522,
+    "sha256": "e636a12026b9dfe60602af2d87d24df3abcf4e033288fbc6a7fcb8917a141d72"
+  },
+  {
+    "role": "quality",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\historical_issue_resolution_v1\\01_quality_validation.json",
+    "bytes": 656,
+    "sha256": "67a173cb2087ea4a5b724986c1fd60cf4b514aba4212b0c2f71cf961ab4ea008"
+  },
+  {
+    "role": "previous_validation",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\historical_issue_resolution_v1\\audit\\final_independent_validation.json",
+    "bytes": 836,
+    "sha256": "582fb16907cd8dd95d5cfe24011d2fd3e3df4836d27e9602725c9201463df4a5"
+  },
+  {
+    "role": "seed_metadata",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_seed_genes.csv",
+    "bytes": 37323,
+    "sha256": "2e8c83a2f6869a6eb56a0895a7b32280d95a529c53f25cee9f1729e8b0243166"
+  },
+  {
+    "role": "public_evidence",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_trait_evidence.csv",
+    "bytes": 1771445,
+    "sha256": "32fc5c309a7a0e882c1d2dd5cea4fb498996f92961fb52acaae929b0b0531fe3"
+  },
+  {
+    "role": "review",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\source_review.json",
+    "bytes": 6225,
+    "sha256": "947ee28fe8020cdeefd8fb3daccf8df83bfb92e211682e093a489d835199812d"
+  },
+  {
+    "role": "legacy_inventory",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\plant_height_data_preparation_v1\\plant_height_label_inventory.csv",
+    "bytes": 3109517,
+    "sha256": "7d5ba3e8eede254da31a642ef2dde609ee301fea7d70a1e25a6e046c1a621f51"
+  },
+  {
+    "role": "prior_direct",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\plant_height_data_preparation_v1\\tables\\direct_function_cases.csv",
+    "bytes": 2894,
+    "sha256": "d3b5bdcbee4ab06a733ea401f60cc1fe7cc833666d20880f23eb69c4648bd176"
+  },
+  {
+    "role": "mapping",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_development_INM_v1\\final_MaizeMine_mapping_20261125_v1\\inputs\\genes_to_alias_ids.csv",
+    "bytes": 2403671,
+    "sha256": "175978fe94917a29318f12fdff850dfa2ceeec2b9c9fa1c65a013ee8f119e7a4"
+  },
+  {
+    "role": "legacy_lookup",
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_gene_ranking_v1\\corrected_identity_v1\\audit\\legacy_identity_lookup_used.csv",
+    "bytes": 13883530,
+    "sha256": "f9a7dc230b4f09e3fee11d4f086d3c5cab7ef59e09269b28ef82ba345f9495c1"
+  },
+  {
+    "role": "aliases",
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_gene_ranking_v1\\corrected_identity_v1\\audit\\alias_lookup_used.csv",
+    "bytes": 2108325,
+    "sha256": "f046ad0deca12bf32e4c0405696028adb580fe7ad8d1a69c45b7421c415bd27e"
+  },
+  {
+    "role": "v3xref",
+    "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\B73v3_to_B73v4_official.tsv",
+    "bytes": 1106551,
+    "sha256": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca"
+  },
+  {
+    "role": "nodes",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_development_INM_v1\\candidate_ranking_20261125_v1\\cache\\node_order.txt",
+    "bytes": 464372,
+    "sha256": "c30f750ed00401c0ca205c9338c25d9c5a8a38dffdbec24c4c71f1aaa84bcd95"
+  },
+  {
+    "role": "genome",
+    "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv",
+    "bytes": 15532737,
+    "sha256": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3"
+  },
+  {
+    "role": "domains",
+    "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_domain.csv",
+    "bytes": 11445733,
+    "sha256": "d21191fe0b20328dc341b9f220fb086f595c678469ee462699939e7de374e5b9"
+  },
+  {
+    "role": "domain_names",
+    "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_protein_domain.csv",
+    "bytes": 614604,
+    "sha256": "8696e8f5ccb3b5a62b4d10e547c346d8ce128b36ce8756168e7089517a2e18bd"
+  },
+  {
+    "role": "go_edges",
+    "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_go.csv",
+    "bytes": 25734420,
+    "sha256": "6dbfd4373561b447019d07f0277822b38e3bb35a0451a0fe37f6b1650db0cc05"
+  },
+  {
+    "role": "base",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\GO_functional_ranking_full_v1\\cache\\base.pkl",
+    "bytes": 1192611,
+    "sha256": "4037290dd47fd6e5753528e38d9bf41526aa3e3c5613b7874d2b680fd132eb69"
+  },
+  {
+    "role": "bp",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\GO_functional_ranking_full_v1\\cache\\BP_metadata.pkl",
+    "bytes": 988669,
+    "sha256": "0b36a195f34d66685ab7e0147e852d721c8ae216053fecf224bfc2f26b6cbdde"
+  },
+  {
+    "role": "papers",
+    "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\papers_master.csv",
+    "bytes": 265377642,
+    "sha256": "50b21f2ea29a2625f9c496ee395664e84dce1260d200e47dfb92f65ae6283820"
+  },
+  {
+    "role": "cards",
+    "path": "D:\\cyq\\1\\plant-kg-audit-baseline-20260812\\PlantKG-data\\maizegdb\\embeddings\\graphrag_index.json",
+    "bytes": 279946372,
+    "sha256": "21fbc0607e1215f82f54597202f5fb8144f0bebaab018bcf837c1db13bd7e0b9"
+  },
+  {
+    "role": "ledger",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\trait_evidence\\evidence_records.csv",
+    "bytes": 43868,
+    "sha256": "f62f67fa5d071b7b73c3326408f77cc3af69cde066dd1aed9b798b257f8174fe"
+  },
+  {
+    "role": "flowering_registry",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_A2_INM_fusion_v1\\flowering_curated_positive_registry.csv",
+    "bytes": 90005,
+    "sha256": "ee946dee9082ba52315aa84c1249454cfba1e09eb8b75e66b13674b7cb41cf7e"
+  },
+  {
+    "role": "DTA_registry",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_DTA_LOO_and_label_expansion_v1\\task_B\\DTA_expansion_evidence_registry.csv",
+    "bytes": 12594,
+    "sha256": "dcd41036d90cd099933b5ffe2fb09b071bb8b095d1e7a7287fe2079dbfdf2b6e"
+  },
+  {
+    "role": "feature_matrix",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet",
+    "bytes": 2254981,
+    "sha256": "b4b424f2f4ec2d5a13bb0afbbb0b551cecc1d245e4a3bcc00f0fb336eda2cee3"
+  },
+  {
+    "role": "prior_report",
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\plant_height_data_preparation_v1\\plant_height_legacy_audit.md",
+    "bytes": 1631,
+    "sha256": "f9fc460afbf7dbf2f7e054fdbed262bae60b9f7092490b24274f0b95a03a3cf9"
+  },
+  {
+    "role": "v02_coverage_group_summary.csv",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\coverage_group_summary.csv",
+    "bytes": 2102,
+    "sha256": "b7766d1b14b5eef4fffe8267d6b6d1956004572b91dd0420775ac2d4e6293206"
+  },
+  {
+    "role": "v02_height_novel_candidates_v0_2.csv",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\height_novel_candidates_v0_2.csv",
+    "bytes": 36164858,
+    "sha256": "66d77cd5d0debe298b7c1257a611675fd7416df5dafd5a9d4265274a0c7cf8f6"
+  },
+  {
+    "role": "v02_height_predictions_v0_2.csv",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\height_predictions_v0_2.csv",
+    "bytes": 38880155,
+    "sha256": "84675d0289cb0be320d6e848c36e14d0cdc41f95891363fc1e438449d960fc31"
+  },
+  {
+    "role": "v02_modality_score_comparison.csv",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\modality_score_comparison.csv",
+    "bytes": 7034,
+    "sha256": "f339eebffa897df70e5f31a885d1a7f0647fe72cd0abcb2a4f999ab5a48a541f"
+  },
+  {
+    "role": "v02_ranker.py",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker.py",
+    "bytes": 10117,
+    "sha256": "e92802bdb6c79464a84e133dadbb501c9a93a5d29862af57819ed1d8e29a1833"
+  },
+  {
+    "role": "v02_ranker_config.json",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker_config.json",
+    "bytes": 724,
+    "sha256": "a665ccc2c3371be938cd577bd9141da956015da0bb84dade898985d11a5a1df3"
+  },
+  {
+    "role": "v02_README.md",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\README.md",
+    "bytes": 2397,
+    "sha256": "d07312f495a5a44a6008f221295bbe5271d5755823fcffc1f14403381aa0256a"
+  },
+  {
+    "role": "v02_run_height.py",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\run_height.py",
+    "bytes": 18039,
+    "sha256": "ff02f44c75e175217c13e71500ab6242887e3c83da5ddecd2ccb96732d52b157"
+  },
+  {
+    "role": "v02_v0_2_model_report.md",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\v0_2_model_report.md",
+    "bytes": 2758,
+    "sha256": "00f1cc34140f1b1a69cac596e96c5a9f72cc4bfc3d2d6c1a89e069850cbce6c4"
+  },
+  {
+    "role": "v02_v0_2_run_manifest.json",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\v0_2_run_manifest.json",
+    "bytes": 7309,
+    "sha256": "2364168a59d6724bf5031d0301107b20050a5e6b1517c9d3cc777ae8966af3c5"
+  },
+  {
+    "role": "v01_height_input_manifest.json",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_input_manifest.json",
+    "bytes": 10566,
+    "sha256": "5207924dc529ebc0a0d66c924c2f1462fcba4cbfa5023c8a5d606c72f9bcc3f2"
+  },
+  {
+    "role": "v01_frozen_rank_request.json",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\frozen_rank_request.json",
+    "bytes": 1980,
+    "sha256": "bbae2aa73afb038ff0f392ccbc06480f39f3a1f0afc9e9c2f709f6860608fdf0"
+  },
+  {
+    "role": "v01_height_model_report.md",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_model_report.md",
+    "bytes": 10494,
+    "sha256": "74ae21d3cce936e9f6170a861bf1fa4afd1a7f9d1253de81466658aaef3ba50f"
+  },
+  {
+    "role": "v01_height_feature_coverage.csv",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_feature_coverage.csv",
+    "bytes": 7411614,
+    "sha256": "44412ece55a6382b740155d66108282d9f0a34b97f4c0a483ce5ce20d4e2f7c6"
+  },
+  {
+    "role": "v01_height_predictions_all_genes.csv",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_predictions_all_genes.csv",
+    "bytes": 28602620,
+    "sha256": "2842c80d38977c15a14a78ac599e86abd577b2a3a4e05040fa873d2c336d3f89"
+  },
+  {
+    "role": "v01_height_novel_candidates.csv",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_novel_candidates.csv",
+    "bytes": 26745144,
+    "sha256": "e76fbdb7c9446c96c3a8ee3fe7d90168c64bff6f52a7149367e871efcc6dfa78"
+  },
+  {
+    "role": "v01_prepare.py",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\prepare.py",
+    "bytes": 23028,
+    "sha256": "0e39b3e02e0611594177caffc355bc8d9786d8af36f4dd5d05e5d34cc6a8b292"
+  },
+  {
+    "role": "v01_rank.py",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\rank.py",
+    "bytes": 10433,
+    "sha256": "ca3a62e23e21550fcd7111761283c211a3f2cb8da82aec3580a50308d10681ce"
+  },
+  {
+    "role": "v01_common.py",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\common.py",
+    "bytes": 2118,
+    "sha256": "9bd7803afff81a8eb0626d6976d99fe3752b3034844f96a7e1ecab26b63f92d3"
+  },
+  {
+    "role": "v01_evaluate.py",
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\evaluate.py",
+    "bytes": 17916,
+    "sha256": "fd61372456e8a835d9c2b1171c92f054bc07c43bd11b8d5d291023d12f752465"
+  }
+]

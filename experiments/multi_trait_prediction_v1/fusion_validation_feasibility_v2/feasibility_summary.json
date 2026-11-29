@@ -1,0 +1,258 @@
+{
+  "state": "FEASIBILITY_COMPLETE_STRICT_FUSION_BLOCKED",
+  "known_label_mapping": [
+    {
+      "trait": "TBN",
+      "label": 0,
+      "count": 63,
+      "sum": 59
+    },
+    {
+      "trait": "TBN",
+      "label": 1,
+      "count": 57,
+      "sum": 53
+    },
+    {
+      "trait": "kernel",
+      "label": 1,
+      "count": 62,
+      "sum": 60
+    }
+  ],
+  "unresolved": [
+    {
+      "trait": "kernel",
+      "label": 1,
+      "gene_id_v4": "Zm00001d015912",
+      "mapping_reason": "no_AGPv4_alias_in_user_original_MaizeMine_export"
+    },
+    {
+      "trait": "kernel",
+      "label": 1,
+      "gene_id_v4": "Zm00001d052450",
+      "mapping_reason": "one_to_many"
+    },
+    {
+      "trait": "TBN",
+      "label": 0,
+      "gene_id_v4": "Zm00001d000002",
+      "mapping_reason": "no_AGPv4_alias_in_user_original_MaizeMine_export"
+    },
+    {
+      "trait": "TBN",
+      "label": 0,
+      "gene_id_v4": "Zm00001d029295",
+      "mapping_reason": "no_AGPv4_alias_in_user_original_MaizeMine_export"
+    },
+    {
+      "trait": "TBN",
+      "label": 0,
+      "gene_id_v4": "Zm00001d042097",
+      "mapping_reason": "no_AGPv4_alias_in_user_original_MaizeMine_export"
+    },
+    {
+      "trait": "TBN",
+      "label": 0,
+      "gene_id_v4": "Zm00001d053331",
+      "mapping_reason": "many_to_one"
+    },
+    {
+      "trait": "TBN",
+      "label": 1,
+      "gene_id_v4": "Zm00001d010987",
+      "mapping_reason": "many_to_one"
+    },
+    {
+      "trait": "TBN",
+      "label": 1,
+      "gene_id_v4": "Zm00001d042989",
+      "mapping_reason": "no_AGPv4_alias_in_user_original_MaizeMine_export"
+    },
+    {
+      "trait": "TBN",
+      "label": 1,
+      "gene_id_v4": "Zm00001d043841",
+      "mapping_reason": "one_to_many"
+    },
+    {
+      "trait": "TBN",
+      "label": 1,
+      "gene_id_v4": "Zm00001d045427",
+      "mapping_reason": "no_AGPv4_alias_in_user_original_MaizeMine_export"
+    }
+  ],
+  "leakage_screen": [
+    {
+      "trait": "kernel",
+      "channel": "card_text",
+      "known_label_genes_screened": 60,
+      "genes_target_text_match": 46,
+      "leakage_status": "risk_present",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "kernel",
+      "channel": "card_function_text",
+      "known_label_genes_screened": 60,
+      "genes_target_text_match": 0,
+      "leakage_status": "not_found_by_lexical_screen_not_proven_absent",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "kernel",
+      "channel": "card_GO_text",
+      "known_label_genes_screened": 60,
+      "genes_target_text_match": 11,
+      "leakage_status": "risk_present",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "kernel",
+      "channel": "card_PMID_titles",
+      "known_label_genes_screened": 60,
+      "genes_target_text_match": 22,
+      "leakage_status": "risk_present",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "kernel",
+      "channel": "structured_GO",
+      "known_label_genes_screened": 60,
+      "genes_target_text_match": 12,
+      "leakage_status": "risk_present",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "kernel",
+      "channel": "InterPro_Pfam",
+      "known_label_genes_screened": 60,
+      "genes_target_text_match": 0,
+      "leakage_status": "not_found_by_lexical_screen_not_proven_absent",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "kernel",
+      "channel": "old_EmbeddingGemma_vectors",
+      "known_label_genes_screened": 60,
+      "genes_target_text_match": 46,
+      "leakage_status": "unchangedvectorsalreadyencodedcards; removingBM25keywordsdoesnotremoveencodedknowledge",
+      "source": "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full\\manifest.json",
+      "required_action": "excludeoldneuralcomponentfromLevel2 or reencodeauditedsource-maskedtext; no automaticfull44303rebuild"
+    },
+    {
+      "trait": "kernel",
+      "channel": "paper_index",
+      "known_label_genes_screened": 60,
+      "genes_target_text_match": null,
+      "leakage_status": "compilation_notinretrieved1000; fullindexandoriginalstudiesnotcertified",
+      "source": "D:\\cyq\\maizeGene\\experiments\\rag_gene_ranking_v1\\corrected_identity_v1\\retrieval\\paper_retrieval_Top1000.csv",
+      "required_action": "linkeachlabel to primarypublication; quarantineDOI/PMID andrelatedstudies; snippetsunreviewed"
+    },
+    {
+      "trait": "kernel",
+      "channel": "per_fold_INM",
+      "known_label_genes_screened": 62,
+      "genes_target_text_match": null,
+      "leakage_status": "trainseedonlyverifiedinprevioussourceaudit andstoredsplit checks",
+      "source": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_development_INM_v1\\candidate_ranking_20261125_v1\\validation\\splits_100.json",
+      "required_action": "reuseexistingfoldscores; do not evaluatefinalnonseedfusionCSV"
+    },
+    {
+      "trait": "TBN",
+      "channel": "card_text",
+      "known_label_genes_screened": 112,
+      "genes_target_text_match": 38,
+      "leakage_status": "risk_present",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "TBN",
+      "channel": "card_function_text",
+      "known_label_genes_screened": 112,
+      "genes_target_text_match": 0,
+      "leakage_status": "not_found_by_lexical_screen_not_proven_absent",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "TBN",
+      "channel": "card_GO_text",
+      "known_label_genes_screened": 112,
+      "genes_target_text_match": 1,
+      "leakage_status": "risk_present",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "TBN",
+      "channel": "card_PMID_titles",
+      "known_label_genes_screened": 112,
+      "genes_target_text_match": 11,
+      "leakage_status": "risk_present",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "TBN",
+      "channel": "structured_GO",
+      "known_label_genes_screened": 112,
+      "genes_target_text_match": 1,
+      "leakage_status": "risk_present",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "TBN",
+      "channel": "InterPro_Pfam",
+      "known_label_genes_screened": 112,
+      "genes_target_text_match": 0,
+      "leakage_status": "not_found_by_lexical_screen_not_proven_absent",
+      "source": "existingcardtext or source-richGO/domainJSONL",
+      "required_action": "target/source/ontology-aware quarantine or dropchannel; cannot certify by keyworddeletion"
+    },
+    {
+      "trait": "TBN",
+      "channel": "old_EmbeddingGemma_vectors",
+      "known_label_genes_screened": 112,
+      "genes_target_text_match": 38,
+      "leakage_status": "unchangedvectorsalreadyencodedcards; removingBM25keywordsdoesnotremoveencodedknowledge",
+      "source": "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full\\manifest.json",
+      "required_action": "excludeoldneuralcomponentfromLevel2 or reencodeauditedsource-maskedtext; no automaticfull44303rebuild"
+    },
+    {
+      "trait": "TBN",
+      "channel": "paper_index",
+      "known_label_genes_screened": 112,
+      "genes_target_text_match": null,
+      "leakage_status": "compilation_source_paper_present",
+      "source": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\tassel_branch_number_RAG_v1\\retrieval\\papers_Top1000.csv",
+      "required_action": "linkeachlabel to primarypublication; quarantineDOI/PMID andrelatedstudies; snippetsunreviewed"
+    },
+    {
+      "trait": "TBN",
+      "channel": "per_fold_INM",
+      "known_label_genes_screened": 57,
+      "genes_target_text_match": null,
+      "leakage_status": "trainseedonlyverifiedinprevioussourceaudit andstoredsplit checks",
+      "source": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\tassel_branch_number_INM_v1\\validation\\splits_100.json",
+      "required_action": "reuseexistingfoldscores; do not evaluatefinalnonseedfusionCSV"
+    }
+  ],
+  "partial_embedding_rebuild_ran": false,
+  "fusion_Recall_or_AP_computed": false,
+  "GO_descendant_DAG_available": false,
+  "Levels_now_allowed": [
+    "Level1 knownknowledgecoverage",
+    "reuseexistingnetwork-only label-isolatedholdoutmetrics"
+  ],
+  "Level2_and_Level3": "blocked_pending_source/target/temporalindependence",
+  "recommended_low_cost_preflight_trait": "TBN, not yet authorizedasscientificallyvalid strictfusionresults"
+}

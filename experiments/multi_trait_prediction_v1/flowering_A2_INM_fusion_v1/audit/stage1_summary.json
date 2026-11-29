@@ -1,0 +1,91 @@
+{
+  "coverage": [
+    {
+      "cohort": "AUTHOR_POS34",
+      "source_records": 34,
+      "prior_primary_MaizeMine_accepted_or_native": 33,
+      "new_verified_official_only_fallback": 1,
+      "current_strict_v5_accepted": 34,
+      "current_strict_v5_unique": 34,
+      "in44303": 34,
+      "original_or_reverse_node_in_network": 34,
+      "strict_v5_and_INM": 34,
+      "strict_v5_BP_annotated": 32,
+      "uniform_endpoint_evaluation_admitted": 0,
+      "graph_definition": "existing30966 lowconfbinary fullINM as prior2trait experiments; not a replacementclaim for historicalSection5highconf"
+    },
+    {
+      "cohort": "AUTHOR_CONTROL34",
+      "source_records": 34,
+      "prior_primary_MaizeMine_accepted_or_native": 33,
+      "new_verified_official_only_fallback": 0,
+      "current_strict_v5_accepted": 33,
+      "current_strict_v5_unique": 33,
+      "in44303": 33,
+      "original_or_reverse_node_in_network": 34,
+      "strict_v5_and_INM": 33,
+      "strict_v5_BP_annotated": 29,
+      "uniform_endpoint_evaluation_admitted": 0,
+      "graph_definition": "existing30966 lowconfbinary fullINM as prior2trait experiments; not a replacementclaim for historicalSection5highconf"
+    },
+    {
+      "cohort": "HISTORICAL_USED_POS31",
+      "source_records": 31,
+      "prior_primary_MaizeMine_accepted_or_native": 30,
+      "new_verified_official_only_fallback": 1,
+      "current_strict_v5_accepted": 31,
+      "current_strict_v5_unique": 31,
+      "in44303": 31,
+      "original_or_reverse_node_in_network": 31,
+      "strict_v5_and_INM": 31,
+      "strict_v5_BP_annotated": 30,
+      "uniform_endpoint_evaluation_admitted": 0,
+      "graph_definition": "existing30966 lowconfbinary fullINM as prior2trait experiments; not a replacementclaim for historicalSection5highconf"
+    },
+    {
+      "cohort": "BROAD_FUNCTION10",
+      "source_records": 10,
+      "prior_primary_MaizeMine_accepted_or_native": 9,
+      "new_verified_official_only_fallback": 1,
+      "current_strict_v5_accepted": 10,
+      "current_strict_v5_unique": 10,
+      "in44303": 10,
+      "original_or_reverse_node_in_network": 9,
+      "strict_v5_and_INM": 9,
+      "strict_v5_BP_annotated": 10,
+      "uniform_endpoint_evaluation_admitted": 0,
+      "graph_definition": "existing30966 lowconfbinary fullINM as prior2trait experiments; not a replacementclaim for historicalSection5highconf"
+    }
+  ],
+  "overlap": [
+    {
+      "cohort_A": "AUTHOR_POS34",
+      "cohort_B": "HISTORICAL_USED_POS31",
+      "original_ID_intersection_count": 31,
+      "current_strict_v5_intersection_count": 31,
+      "original_ID_intersection": "Zm00001d000176;Zm00001d003477;Zm00001d006212;Zm00001d007949;Zm00001d007951;Zm00001d008826;Zm00001d010752;Zm00001d011876;Zm00001d013259;Zm00001d013402;Zm00001d013465;Zm00001d016915;Zm00001d017241;Zm00001d020364;Zm00001d026231;Zm00001d028216;Zm00001d028905;Zm00001d031662;Zm00001d033680;Zm00001d033799;Zm00001d033859;Zm00001d034038;Zm00001d037565;Zm00001d039589;Zm00001d042212;Zm00001d045735;Zm00001d047632;Zm00001d048083;Zm00001d048474;Zm00001d050649;Zm00001d052781",
+      "independent_sets": "NO; repeated/overlapping knownlabels"
+    },
+    {
+      "cohort_A": "AUTHOR_POS34",
+      "cohort_B": "BROAD_FUNCTION10",
+      "original_ID_intersection_count": 9,
+      "current_strict_v5_intersection_count": 9,
+      "original_ID_intersection": "Zm00001d000176;Zm00001d008826;Zm00001d010752;Zm00001d011876;Zm00001d013465;Zm00001d045735;Zm00001d047632;Zm00001d048474;Zm00001d050649",
+      "independent_sets": "NO; repeated/overlapping knownlabels"
+    },
+    {
+      "cohort_A": "HISTORICAL_USED_POS31",
+      "cohort_B": "BROAD_FUNCTION10",
+      "original_ID_intersection_count": 9,
+      "current_strict_v5_intersection_count": 9,
+      "original_ID_intersection": "Zm00001d000176;Zm00001d008826;Zm00001d010752;Zm00001d011876;Zm00001d013465;Zm00001d045735;Zm00001d047632;Zm00001d048474;Zm00001d050649",
+      "independent_sets": "NO; repeated/overlapping knownlabels"
+    }
+  ],
+  "legacy_mapping_changes": 6,
+  "new_official_fallback_unique_genes": 1,
+  "label_cohort_records": 109,
+  "Table11_roster_and_training_workbook_match": true,
+  "historical31_all_seen_in_old_heldouts": true
+}

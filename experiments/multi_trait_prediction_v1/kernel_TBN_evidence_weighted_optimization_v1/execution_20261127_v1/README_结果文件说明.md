@@ -1,0 +1,1 @@
+主报告 comprehensive_report_zh.md。模型表results/model_comparison.csv，逐轮指标per_round_metrics.csv，逐轮阳性positive_ranks_all_rounds.csv。rankings/每轮NPZ为完整共同候选分数，提供ID顺序及code/export_saved_candidate_ranking.py导出真实并列排名。full_seed_exploratory.csv为全种子探索，严禁回算阳性Recall。figures/SVG为数值轴Recall-K曲线。M2-M4阻断不冒充已执行。

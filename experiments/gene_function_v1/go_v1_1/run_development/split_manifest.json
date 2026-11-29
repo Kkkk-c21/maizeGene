@@ -1,0 +1,17 @@
+{
+  "alias_policy": "Ambiguous aliases are never used as labels or features. Canonical genes are not merged.",
+  "ambiguous_alias_strings": 21218,
+  "ambiguous_alias_strings_crossing_rosters": 705,
+  "counts": {
+    "historical_test_excluded": 1116,
+    "train": 3569,
+    "validation": 893
+  },
+  "old_test_labels_used": false,
+  "original_split_seed": 20261109,
+  "pairwise_gene_overlap": 0,
+  "reused_development_split": true,
+  "split_ids_sha256": "b097bb27a697687a484100d96baa2634196e0a6cbe0700b16928e615f861122e",
+  "unit": "canonical B73 v5 gene_id",
+  "validation_label_expected_sha256": "8607be9bef6ed894884bdea8fbac8d39cd1bc737ec03ff70260215152f2339e2"
+}

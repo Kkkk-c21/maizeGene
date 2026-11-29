@@ -1,0 +1,4 @@
+category,paper_prediction_percent,paper_background_percent,recomputed_prediction_count,recomputed_prediction_denominator,recomputed_prediction_percent,prediction_difference_pp,recomputed_background_count,recomputed_background_denominator,recomputed_background_percent,background_difference_pp,status
+Homolog,2.39,1.11,,,,,,,,,NOT_INDEPENDENTLY_REPRODUCED_reference_redraw_only
+SNPs-GWAS,3.84,2.58,,,,,,,,,NOT_INDEPENDENTLY_REPRODUCED_reference_redraw_only
+Others,93.96,96.35,,,,,,,,,NOT_INDEPENDENTLY_REPRODUCED_reference_redraw_only

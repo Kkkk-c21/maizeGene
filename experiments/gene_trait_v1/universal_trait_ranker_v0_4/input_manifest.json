@@ -1,0 +1,165 @@
+{
+  "model_version": "MaizeGene Universal Trait Ranker v0.4",
+  "configuration": {
+    "model_version": "MaizeGene Universal Trait Ranker v0.4",
+    "genome_gene_count": 44303,
+    "flowering_trait": {
+      "trait_id": "MAIZEGENE:FLOWERING_BROAD",
+      "name": "广义开花相关性",
+      "definition": "玉米单基因扰动影响生殖转换、开花或其原始文献中定义的代理终点。保留终点、测量单位、效应方向和环境，涵盖散粉、吐丝、抽雄、热时和花转变，不等同于播种至50%植株开始散粉。"
+    },
+    "height_trait": {
+      "trait_id": "PPTO:0000126",
+      "name": "株高",
+      "definition": "沿用株高 v0.2 审计的玉米株高关联任务和冻结的 29 个 GWAS 弱种子。"
+    },
+    "top_k": [
+      10,
+      20,
+      50,
+      100
+    ],
+    "random_seed": 20261111,
+    "candidate_pool": "Fixed unlabeled background plus the held-out gene; nine training positives excluded",
+    "evaluation_strata": "Exact predeclared Domain/Ortholog/Pan input availability; assigned for all 44303 genes before fitting; same stratum pool for every method",
+    "fusion_stratum_mismatch": "Abstain if realized comparable modalities differ from predeclared availability",
+    "tie_policy": "Score descending, canonical gene ID ascending; record full tied rank interval",
+    "reference_policy": "Keep frozen v0.2 reference exclusions for height; exclude all ten positives from every flowering reference, including full ranking"
+  },
+  "frozen_kernel_config": {
+    "model_version": "MaizeGene-Trait Similarity Ranker v0.2",
+    "k_neighbors": 5,
+    "score_decimal_places": 12,
+    "modalities": [
+      "domain",
+      "ortholog",
+      "pan"
+    ],
+    "reference_policy": "all_frozen_feature_genes_except_training_and_previous_validation_or_revealed_holdout_ids",
+    "percentile_transform": "empirical_mid_cdf_(count_lower_plus_half_count_equal)_div_n",
+    "minimum_reference_size": 2,
+    "minimum_distinct_reference_values": 2,
+    "fusion_policy": "equal_mean_of_modal_percentiles_within_exact_coverage_group",
+    "rank_scope": "within_exact_coverage_group",
+    "tie_policy": "score_descending_gene_id_ascending_with_tie_interval",
+    "release_policy": "exploratory_stratified_ranking_no_pooled_rank"
+  },
+  "feature_matrix": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet",
+  "feature_provenance": {
+    "coverage": {
+      "has_domain": 27512,
+      "has_ortholog": 29973,
+      "has_pan": 36057
+    },
+    "domain_evidence_ids": [
+      "EVIDENCE:55213ee5f5ceb2db"
+    ],
+    "domain_gene_pairs": 37230,
+    "domain_nodes": 4024,
+    "domain_provenance": "MaizeGDB B73 v5 InterProScan-derived hit edges",
+    "domain_raw_hits": 73786,
+    "domain_signature_combinations": 4842,
+    "material_coverage": "Excluded: no verified model-to-material mapping",
+    "model_numeric_columns": {
+      "ortholog": [
+        "ortholog_4530_count",
+        "ortholog_4530_one2one",
+        "ortholog_4530_one2many",
+        "ortholog_4530_many2many",
+        "ortholog_4530_identity_mean",
+        "ortholog_4530_identity_max",
+        "ortholog_4530_identity_sd",
+        "ortholog_4565_count",
+        "ortholog_4565_one2one",
+        "ortholog_4565_one2many",
+        "ortholog_4565_many2many",
+        "ortholog_4565_identity_mean",
+        "ortholog_4565_identity_max",
+        "ortholog_4565_identity_sd"
+      ],
+      "pan": [
+        "pan_group_count",
+        "pan_member_models"
+      ]
+    },
+    "no_features": 6232,
+    "ortholog_by_taxon": {
+      "4530": {
+        "edges": 61705,
+        "genes": 27447,
+        "identity_missing": 0,
+        "species": [
+          "Oryza sativa"
+        ]
+      },
+      "4565": {
+        "edges": 455825,
+        "genes": 27734,
+        "identity_missing": 0,
+        "species": [
+          "Triticum aestivum"
+        ]
+      }
+    },
+    "ortholog_edges": 517530,
+    "ortholog_evidence_ids": [
+      "EVIDENCE:compara_rice_0",
+      "EVIDENCE:compara_rice_1",
+      "EVIDENCE:compara_wheat_0",
+      "EVIDENCE:compara_wheat_1"
+    ],
+    "ortholog_nodes": 322682,
+    "ortholog_provenance": "Ensembl Plants release-63, Compara.116",
+    "pan_all_groups": 97202,
+    "pan_all_member_entries": 2280569,
+    "pan_b73_groups": 35009,
+    "pan_b73_pairs": 36057,
+    "pan_provenance": "MaizeGDB pan-zea.v4 Pandagma 20260719",
+    "sequence_expression": "Not activated in this first-pass protocol"
+  },
+  "runtime": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "scipy": "1.16.0",
+    "pyarrow": "16.1.0"
+  },
+  "code_and_config_sha256": {
+    "ranker_config.json": "37a927121321bcaf9c8bca064f56f3f1577d44a8e440903ac4da2e46c8a3186e",
+    "trait_ranker.py": "6b7939d41b752073bfbfee2ec04c1c96d5e9fc66f9bd75dabde70fa97f19976c",
+    "run.py": "9ad5bb9a5aaaed36b998daf6516ab8162712c6d90774917f8c300b6ba80a8d18"
+  },
+  "input_sha256": {
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker.py": "e92802bdb6c79464a84e133dadbb501c9a93a5d29862af57819ed1d8e29a1833",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker_config.json": "a665ccc2c3371be938cd577bd9141da956015da0bb84dade898985d11a5a1df3",
+    "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet": "b4b424f2f4ec2d5a13bb0afbbb0b551cecc1d245e4a3bcc00f0fb336eda2cee3",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\v0_2_run_manifest.json": "2364168a59d6724bf5031d0301107b20050a5e6b1517c9d3cc777ae8966af3c5",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\flowering_seed_review.csv": "3a29f52b694d51544039051ecca454cd907b8cba9981fbf59b0a250149304635",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\input_manifest.json": "2ed28838ccdb0ca01aad97575d110181e51bb446326a04079aae409256058cca",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\SHA256SUMS.txt": "f273b480ce4dacc2708f1d8397ab202fafec0c674da80c31cc6b8e694857b3a7",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_gene_mapping_audit.csv": "711edba07f745ad292151d1d14c379e401b62a61482ef0a57b9079374638fc72",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_xref.csv": "4df21cb655f6f370cfce9acc5bc992fa0cc1d4faccdbd817671ae0e3fe5c27e0",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\height_predictions_v0_2.csv": "84675d0289cb0be320d6e848c36e14d0cdc41f95891363fc1e438449d960fc31"
+  },
+  "run_type": "height_parity_and_flowering_LOPO",
+  "flowering_seed_ids": [
+    "Zm00001eb181410",
+    "Zm00001eb216610",
+    "Zm00001eb337600",
+    "Zm00001eb353250",
+    "Zm00001eb363080",
+    "Zm00001eb380460",
+    "Zm00001eb391230",
+    "Zm00001eb396030",
+    "Zm00001eb403750",
+    "Zm00001eb418700"
+  ],
+  "reference_count": 44293,
+  "flowering_reference_sha256": "09d957c66a92ef3f924a1ad7c633df42f6df6b1db635d7e5437bbb7d4e060706",
+  "flowering_counts": {
+    "scored": 38071,
+    "abstained": 6232,
+    "scored_training_seeds": 10,
+    "scored_without_audited_evidence": 37935
+  },
+  "independent_validation": false
+}

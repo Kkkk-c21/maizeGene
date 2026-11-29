@@ -1,0 +1,18 @@
+{
+  "folds": 174,
+  "evaluated_traits": 76,
+  "comparison_rows": 17024,
+  "unavailable_arms": 4552,
+  "go_new_seed_columns": 65,
+  "model_fits": 0,
+  "network_rebuilds": 0,
+  "maizenet": false,
+  "prior_fusion_audit_rows": 96,
+  "prior_fusion_exact_equal_recall": 96,
+  "rank_cutoffs": [
+    50,
+    100,
+    500,
+    1000
+  ]
+}

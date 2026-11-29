@@ -1,0 +1,5 @@
+method,unique_subgroup_genes,heldout_appearances,median_rank,actual_hits_Top20,actual_hits_Top50,actual_hits_Top100,actual_hits_Top500,unique_known_Top20,unique_known_Top50,unique_known_Top100,unique_known_Top500,pooled_Recall@20,pooled_Recall@50,pooled_Recall@100,pooled_Recall@500,macro_Recall@20_mean,macro_Recall@20_SD,macro_Recall@50_mean,macro_Recall@50_SD,macro_Recall@100_mean,macro_Recall@100_SD,macro_Recall@500_mean,macro_Recall@500_SD
+LR_PU,25,684,7629.5,0,0,0,144,0,0,0,7,0,0,0,0.21052631578947367,0,0,0,0,0,0,0.22266666666666665,0.15220377564725629
+N,25,684,18727,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NF,25,684,9454,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+RA_twohop,25,684,15225,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

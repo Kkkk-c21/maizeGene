@@ -1,0 +1,8 @@
+﻿path,bytes,sha256
+D:\cyq\maizeGene\data\maizegdb\supplementary\xref\B73v3_to_B73v4_official.tsv,1106551,c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca
+C:\Users\21186\Documents\Codex\2026-11-29\d-cyq-maizegene-experiments-maizenet-v5\work\maizenet_v5_transfer\results\native_graph.npz,16216672,9790fe7d499a78e48ddb67a2d05cfcd8c0dbda68e0264ac22282900386284661
+C:\Users\21186\Documents\Codex\2026-11-29\d-cyq-maizegene-experiments-maizenet-v5\work\maizenet_v5_transfer\results\native_nodes.txt,402747,d03b6bfe55b56c54990788cde6f5d03cbbbd491c3c4387d264160d4fa1487626
+C:\Users\21186\Documents\Codex\2026-11-29\d-cyq-maizegene-experiments-maizenet-v5\work\maizenet_v5_transfer\results\native_to_v5.csv,2890027,d86fdf5a3c46d34782e80d7d581b285eba0a9365a09b0832cf6ad7919d36c9e0
+C:\Users\21186\Documents\Codex\2026-11-29\d-cyq-maizegene-experiments-maizenet-v5\work\maizenet_v5_transfer\results\global_seeds.csv,1510,9ef0551db1fef6dd8073f4f38970f6eb0335806175f3c1986071c7c4b72cc63d
+C:\Users\21186\Documents\Codex\2026-11-29\d-cyq-maizegene-experiments-maizenet-v5\work\maizenet_v5_transfer\src\run_history.py,3557,70d2dc5f53dc4ef6c2c302dfe9d62b6d28e57d8127a9aea9a79131a80e775797
+C:\Users\21186\Documents\Codex\2026-11-29\d-cyq-maizegene-experiments-maizenet-v5\work\maizenet_v5_transfer\src\evaluate_history.py,13056,8db89910648e1595ef497efedd36561e81747c3980c2843aa1a6714f07e1b468

@@ -1,0 +1,14 @@
+{
+  "author_genes": 34,
+  "author_gene_citation_matches": 30,
+  "distinct_author_genes_with_match": 28,
+  "unmatched_author_geneIDs": [
+    "Zm00001d003477",
+    "Zm00001d016915",
+    "Zm00001d017241",
+    "Zm00001d031662",
+    "Zm00001d013465",
+    "Zm00001d047761"
+  ],
+  "prior_review_primary_records": 9
+}

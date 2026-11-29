@@ -1,0 +1,4371 @@
+[
+  {
+    "fold_index": 1,
+    "trait": "days_to_anthesis",
+    "split": "paper_component_01",
+    "benchmark_id": "S:days_to_anthesis:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\01_days_to_anthesis_paper_component_01.npz",
+    "score_sha256": "288061dbd88428981ecceb41621b1943bd2ce876cf6bc51ff56e26c20d9f7cc2",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb380460",
+      "Zm00001eb396030",
+      "Zm00001eb403750"
+    ],
+    "train_rawv4": [
+      "Zm00001d045735",
+      "Zm00001d047632",
+      "Zm00001d048474"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G405368",
+      "GRMZM2G092174",
+      "GRMZM2G171365"
+    ],
+    "test_v5": [
+      "Zm00001eb397240"
+    ],
+    "test_rawv4": [
+      "Zm00001d047761"
+    ],
+    "test_original_raw": [
+      "Zm00001d047761"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25286,
+    "candidate_sha256": "67e911bc2afe5a3c69b3d6b5c7f81844404c840a259b1028a7f5d79daf1ac58c",
+    "heldout_publications": [
+      "10.1038/s41588-022-01184-y"
+    ],
+    "heldout_PMIDs": [
+      "36266506"
+    ],
+    "heldout_source_components": [
+      "SOURCE-31fd32b3fc31"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb380460",
+        "gene_id_rawv4": "Zm00001d045735",
+        "gene_id_maizenet_v3": "GRMZM2G405368",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb396030",
+        "gene_id_rawv4": "Zm00001d047632",
+        "gene_id_maizenet_v3": "GRMZM2G092174",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb403750",
+        "gene_id_rawv4": "Zm00001d048474",
+        "gene_id_maizenet_v3": "GRMZM2G171365",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb397240",
+        "gene_id_rawv4": "Zm00001d047761",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 2,
+    "trait": "days_to_anthesis",
+    "split": "paper_component_02",
+    "benchmark_id": "S:days_to_anthesis:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\02_days_to_anthesis_paper_component_02.npz",
+    "score_sha256": "a573036e2861a0cf7cffa114273452d68c7b9e46fbf0c3469ce4ab2fc89fe5a0",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb396030",
+      "Zm00001eb397240",
+      "Zm00001eb403750"
+    ],
+    "train_rawv4": [
+      "Zm00001d047632",
+      "Zm00001d047761",
+      "Zm00001d048474"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G092174",
+      "GRMZM2G171365"
+    ],
+    "test_v5": [
+      "Zm00001eb380460"
+    ],
+    "test_rawv4": [
+      "Zm00001d045735"
+    ],
+    "test_original_raw": [
+      "Zm00001d045735"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25286,
+    "candidate_sha256": "fd16e80cea704f3212eda3e668903af41b3d76903bb707601b1f5ecca1f3bbc6",
+    "heldout_publications": [
+      "10.1111/pbi.14148"
+    ],
+    "heldout_PMIDs": [
+      "37558498"
+    ],
+    "heldout_source_components": [
+      "SOURCE-6e330691d864"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb396030",
+        "gene_id_rawv4": "Zm00001d047632",
+        "gene_id_maizenet_v3": "GRMZM2G092174",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb397240",
+        "gene_id_rawv4": "Zm00001d047761",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb403750",
+        "gene_id_rawv4": "Zm00001d048474",
+        "gene_id_maizenet_v3": "GRMZM2G171365",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb380460",
+        "gene_id_rawv4": "Zm00001d045735",
+        "gene_id_maizenet_v3": "GRMZM2G405368",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 3,
+    "trait": "days_to_anthesis",
+    "split": "paper_component_04",
+    "benchmark_id": "S:days_to_anthesis:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\03_days_to_anthesis_paper_component_04.npz",
+    "score_sha256": "539a0220274d0f5997c23408fb8a3e2cf436d5d85387103e0534d9125a7ff964",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb380460",
+      "Zm00001eb397240",
+      "Zm00001eb403750"
+    ],
+    "train_rawv4": [
+      "Zm00001d045735",
+      "Zm00001d047761",
+      "Zm00001d048474"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G405368",
+      "GRMZM2G171365"
+    ],
+    "test_v5": [
+      "Zm00001eb396030"
+    ],
+    "test_rawv4": [
+      "Zm00001d047632"
+    ],
+    "test_original_raw": [
+      "Zm00001d047632"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25286,
+    "candidate_sha256": "68002e1a57469774c89ef43f192f914584b77fbd94a133e84e1b5c1bee63ff4a",
+    "heldout_publications": [
+      "10.1093/aob/mcz015",
+      "10.1111/j.1365-313x.2006.02962.x"
+    ],
+    "heldout_PMIDs": [
+      "17181778",
+      "30778530"
+    ],
+    "heldout_source_components": [
+      "SOURCE-e770a9fb2e70"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb380460",
+        "gene_id_rawv4": "Zm00001d045735",
+        "gene_id_maizenet_v3": "GRMZM2G405368",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb397240",
+        "gene_id_rawv4": "Zm00001d047761",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb403750",
+        "gene_id_rawv4": "Zm00001d048474",
+        "gene_id_maizenet_v3": "GRMZM2G171365",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb396030",
+        "gene_id_rawv4": "Zm00001d047632",
+        "gene_id_maizenet_v3": "GRMZM2G092174",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 4,
+    "trait": "days_to_anthesis",
+    "split": "paper_component_05",
+    "benchmark_id": "S:days_to_anthesis:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\04_days_to_anthesis_paper_component_05.npz",
+    "score_sha256": "7928788e2ff80469af05433b3bb1baa910d1ac6634591f25dd10f40d1147781b",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb380460",
+      "Zm00001eb396030",
+      "Zm00001eb397240"
+    ],
+    "train_rawv4": [
+      "Zm00001d045735",
+      "Zm00001d047632",
+      "Zm00001d047761"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G405368",
+      "GRMZM2G092174"
+    ],
+    "test_v5": [
+      "Zm00001eb403750"
+    ],
+    "test_rawv4": [
+      "Zm00001d048474"
+    ],
+    "test_original_raw": [
+      "Zm00001d048474"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25286,
+    "candidate_sha256": "71d734c58cb0fef1805e4219842f0757945475a17f50c5b4cfcfd2d3edc2b265",
+    "heldout_publications": [
+      "10.1104/pp.16.00285"
+    ],
+    "heldout_PMIDs": [
+      "27457125"
+    ],
+    "heldout_source_components": [
+      "SOURCE-e91037317dfa"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb380460",
+        "gene_id_rawv4": "Zm00001d045735",
+        "gene_id_maizenet_v3": "GRMZM2G405368",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb396030",
+        "gene_id_rawv4": "Zm00001d047632",
+        "gene_id_maizenet_v3": "GRMZM2G092174",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb397240",
+        "gene_id_rawv4": "Zm00001d047761",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb403750",
+        "gene_id_rawv4": "Zm00001d048474",
+        "gene_id_maizenet_v3": "GRMZM2G171365",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 5,
+    "trait": "hundred_kernel_weight",
+    "split": "paper_component_01",
+    "benchmark_id": "S:hundred_kernel_weight:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\05_hundred_kernel_weight_paper_component_01.npz",
+    "score_sha256": "69f1739bad10bbe3e97ba54f30e704e85ea4312ada6533b9396a8114ad5e3824",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb017210",
+      "Zm00001eb038200",
+      "Zm00001eb061800",
+      "Zm00001eb238000"
+    ],
+    "train_rawv4": [
+      "Zm00001d029203",
+      "Zm00001d031806",
+      "Zm00001d034553",
+      "Zm00001d016075"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G061624",
+      "GRMZM2G111642",
+      "GRMZM2G092154"
+    ],
+    "test_v5": [
+      "Zm00001eb101050"
+    ],
+    "test_rawv4": [
+      "Zm00001d005920"
+    ],
+    "test_original_raw": [
+      "grmzm2g414528"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25285,
+    "candidate_sha256": "b8228c3c35cb2dd8c402a2981a046b671cd6cf445e70977d720a159e15abb02c",
+    "heldout_publications": [
+      "10.1093/pcp/pcad145"
+    ],
+    "heldout_PMIDs": [
+      "37955399"
+    ],
+    "heldout_source_components": [
+      "SOURCE-1b23b7d9aca7"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb017210",
+        "gene_id_rawv4": "Zm00001d029203",
+        "gene_id_maizenet_v3": "GRMZM2G061624",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb038200",
+        "gene_id_rawv4": "Zm00001d031806",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb061800",
+        "gene_id_rawv4": "Zm00001d034553",
+        "gene_id_maizenet_v3": "GRMZM2G111642",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb238000",
+        "gene_id_rawv4": "Zm00001d016075",
+        "gene_id_maizenet_v3": "GRMZM2G092154",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb101050",
+        "gene_id_rawv4": "Zm00001d005920",
+        "gene_id_maizenet_v3": "GRMZM2G414528",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 6,
+    "trait": "hundred_kernel_weight",
+    "split": "paper_component_03",
+    "benchmark_id": "S:hundred_kernel_weight:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\06_hundred_kernel_weight_paper_component_03.npz",
+    "score_sha256": "00ec33794d0b63dc2e0f8a196892ffeea3c35c02a5d5efb47bf8fcc52d72e3f4",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb017210",
+      "Zm00001eb038200",
+      "Zm00001eb061800",
+      "Zm00001eb101050"
+    ],
+    "train_rawv4": [
+      "Zm00001d029203",
+      "Zm00001d031806",
+      "Zm00001d034553",
+      "Zm00001d005920"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G061624",
+      "GRMZM2G111642",
+      "GRMZM2G414528"
+    ],
+    "test_v5": [
+      "Zm00001eb238000"
+    ],
+    "test_rawv4": [
+      "Zm00001d016075"
+    ],
+    "test_original_raw": [
+      "zm00001d016075"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25285,
+    "candidate_sha256": "25c6059e4e7c4cce78b22270e37927d8eaa376fe7ce846aac149c526c16aded3",
+    "heldout_publications": [
+      "10.1007/s00122-022-04089-w"
+    ],
+    "heldout_PMIDs": [
+      "35385977"
+    ],
+    "heldout_source_components": [
+      "SOURCE-52168b5600c6"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb017210",
+        "gene_id_rawv4": "Zm00001d029203",
+        "gene_id_maizenet_v3": "GRMZM2G061624",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb038200",
+        "gene_id_rawv4": "Zm00001d031806",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb061800",
+        "gene_id_rawv4": "Zm00001d034553",
+        "gene_id_maizenet_v3": "GRMZM2G111642",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101050",
+        "gene_id_rawv4": "Zm00001d005920",
+        "gene_id_maizenet_v3": "GRMZM2G414528",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb238000",
+        "gene_id_rawv4": "Zm00001d016075",
+        "gene_id_maizenet_v3": "GRMZM2G092154",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 7,
+    "trait": "hundred_kernel_weight",
+    "split": "paper_component_04",
+    "benchmark_id": "S:hundred_kernel_weight:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\07_hundred_kernel_weight_paper_component_04.npz",
+    "score_sha256": "d38543a0192ed53d2e78e60ace792e5b6874bb19094b8afd7047a80b73f1e1f1",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb017210",
+      "Zm00001eb038200",
+      "Zm00001eb101050",
+      "Zm00001eb238000"
+    ],
+    "train_rawv4": [
+      "Zm00001d029203",
+      "Zm00001d031806",
+      "Zm00001d005920",
+      "Zm00001d016075"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G061624",
+      "GRMZM2G414528",
+      "GRMZM2G092154"
+    ],
+    "test_v5": [
+      "Zm00001eb061800"
+    ],
+    "test_rawv4": [
+      "Zm00001d034553"
+    ],
+    "test_original_raw": [
+      "zm00001d034553"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25285,
+    "candidate_sha256": "1ad6eb46bbdc90e3acf420a8af683a7496a32dc2fc98863984e807ebda6d5b37",
+    "heldout_publications": [
+      "10.1093/plcell/koab312"
+    ],
+    "heldout_PMIDs": [
+      "34935984"
+    ],
+    "heldout_source_components": [
+      "SOURCE-79c2c00c94c5"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb017210",
+        "gene_id_rawv4": "Zm00001d029203",
+        "gene_id_maizenet_v3": "GRMZM2G061624",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb038200",
+        "gene_id_rawv4": "Zm00001d031806",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101050",
+        "gene_id_rawv4": "Zm00001d005920",
+        "gene_id_maizenet_v3": "GRMZM2G414528",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb238000",
+        "gene_id_rawv4": "Zm00001d016075",
+        "gene_id_maizenet_v3": "GRMZM2G092154",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb061800",
+        "gene_id_rawv4": "Zm00001d034553",
+        "gene_id_maizenet_v3": "GRMZM2G111642",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 8,
+    "trait": "hundred_kernel_weight",
+    "split": "paper_component_05",
+    "benchmark_id": "S:hundred_kernel_weight:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\08_hundred_kernel_weight_paper_component_05.npz",
+    "score_sha256": "957111b2aaa6b068c3cb12cdf5d04412efe152befc6782ec9e5fce8954b53e25",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb038200",
+      "Zm00001eb061800",
+      "Zm00001eb101050",
+      "Zm00001eb238000"
+    ],
+    "train_rawv4": [
+      "Zm00001d031806",
+      "Zm00001d034553",
+      "Zm00001d005920",
+      "Zm00001d016075"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G111642",
+      "GRMZM2G414528",
+      "GRMZM2G092154"
+    ],
+    "test_v5": [
+      "Zm00001eb017210"
+    ],
+    "test_rawv4": [
+      "Zm00001d029203"
+    ],
+    "test_original_raw": [
+      "zm00001d029203"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25285,
+    "candidate_sha256": "7911722bee33ff62bbe23ddf6624b69732c667d5fde5466e520e0a3678cc3584",
+    "heldout_publications": [
+      "10.1111/pbi.14279"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-8c27919d074f"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb038200",
+        "gene_id_rawv4": "Zm00001d031806",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb061800",
+        "gene_id_rawv4": "Zm00001d034553",
+        "gene_id_maizenet_v3": "GRMZM2G111642",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101050",
+        "gene_id_rawv4": "Zm00001d005920",
+        "gene_id_maizenet_v3": "GRMZM2G414528",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb238000",
+        "gene_id_rawv4": "Zm00001d016075",
+        "gene_id_maizenet_v3": "GRMZM2G092154",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb017210",
+        "gene_id_rawv4": "Zm00001d029203",
+        "gene_id_maizenet_v3": "GRMZM2G061624",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 9,
+    "trait": "hundred_kernel_weight",
+    "split": "paper_component_06",
+    "benchmark_id": "S:hundred_kernel_weight:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\09_hundred_kernel_weight_paper_component_06.npz",
+    "score_sha256": "75e9c7602d7e8ae06274125d884833bdd1af0e46b8f90f1574bda37abedb9e4e",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb017210",
+      "Zm00001eb061800",
+      "Zm00001eb101050",
+      "Zm00001eb238000"
+    ],
+    "train_rawv4": [
+      "Zm00001d029203",
+      "Zm00001d034553",
+      "Zm00001d005920",
+      "Zm00001d016075"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G061624",
+      "GRMZM2G111642",
+      "GRMZM2G414528",
+      "GRMZM2G092154"
+    ],
+    "test_v5": [
+      "Zm00001eb038200"
+    ],
+    "test_rawv4": [
+      "Zm00001d031806"
+    ],
+    "test_original_raw": [
+      "zm00001d031806"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25285,
+    "candidate_sha256": "e2e325d44e601f6b6f04ce90c4e57f4558a6fccfa7b5b6851087cd098b8e70e1",
+    "heldout_publications": [
+      "10.1093/jxb/erab224"
+    ],
+    "heldout_PMIDs": [
+      "34104938"
+    ],
+    "heldout_source_components": [
+      "SOURCE-9eab530ad98f"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb017210",
+        "gene_id_rawv4": "Zm00001d029203",
+        "gene_id_maizenet_v3": "GRMZM2G061624",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb061800",
+        "gene_id_rawv4": "Zm00001d034553",
+        "gene_id_maizenet_v3": "GRMZM2G111642",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101050",
+        "gene_id_rawv4": "Zm00001d005920",
+        "gene_id_maizenet_v3": "GRMZM2G414528",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb238000",
+        "gene_id_rawv4": "Zm00001d016075",
+        "gene_id_maizenet_v3": "GRMZM2G092154",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb038200",
+        "gene_id_rawv4": "Zm00001d031806",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 10,
+    "trait": "kernel_development",
+    "split": "paper_component_01",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\10_kernel_development_paper_component_01.npz",
+    "score_sha256": "ff07eec7c0a4dca16b94e9d37b8a04ac6fb96e8c3efaf1be456a36e53f8190d9",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb250310"
+    ],
+    "test_rawv4": [
+      "Zm00001d017566"
+    ],
+    "test_original_raw": [
+      "zm00001d017566"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "8ab798583f561f4a9609a65ba14ff8324c2f9c2d0168e2c27177b0e2a5a76f29",
+    "heldout_publications": [
+      "10.1093/plphys/kiad625"
+    ],
+    "heldout_PMIDs": [
+      "37995374"
+    ],
+    "heldout_source_components": [
+      "SOURCE-02e8b49d1d45"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 11,
+    "trait": "kernel_development",
+    "split": "paper_component_02",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\11_kernel_development_paper_component_02.npz",
+    "score_sha256": "76ef34e3bf9c25d005d11ec15449ab5b60dce1144eb084f64150f70b2b1e34ec",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb359370"
+    ],
+    "test_rawv4": [
+      "Zm00001d011478"
+    ],
+    "test_original_raw": [
+      "Zm00001d011478"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "15271e8715a5b2f9d138cb8b24316558bef36ccccc8e243b2b2655dfaf4eaac5",
+    "heldout_publications": [
+      "10.1104/pp.18.01419"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-0e327d50b6fc"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 12,
+    "trait": "kernel_development",
+    "split": "paper_component_03",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\12_kernel_development_paper_component_03.npz",
+    "score_sha256": "cc1bfe8162920100ee8055d280e54414307ae988d4c4745336a3f86d619e884e",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb274760"
+    ],
+    "test_rawv4": [
+      "Zm00001d036689"
+    ],
+    "test_original_raw": [
+      "zm00001d036689"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "f4969f1dad074531690a6591d51ba15fe983f1c9f89f23d8904fe71ddc836296",
+    "heldout_publications": [
+      "10.1093/pcp/pcaa161"
+    ],
+    "heldout_PMIDs": [
+      "33377894"
+    ],
+    "heldout_source_components": [
+      "SOURCE-3b066976cf76"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 13,
+    "trait": "kernel_development",
+    "split": "paper_component_04",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\13_kernel_development_paper_component_04.npz",
+    "score_sha256": "1fc3fc2b8b4f0cb3e57f25be1a7da43c8f34c1307021c57eacd3cfbda32a3660",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb068720"
+    ],
+    "test_rawv4": [
+      "Zm00001d002098"
+    ],
+    "test_original_raw": [
+      "Zm00001d002098"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "b21d8910dfca69e647e04e584f798fad635b79e1ba5c9f7a43fcb5cf428d06f4",
+    "heldout_publications": [
+      "10.1093/jxb/ery432"
+    ],
+    "heldout_PMIDs": [
+      "30535370"
+    ],
+    "heldout_source_components": [
+      "SOURCE-3b3e30877768"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 14,
+    "trait": "kernel_development",
+    "split": "paper_component_05",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\14_kernel_development_paper_component_05.npz",
+    "score_sha256": "33bb3c387f565c643edd5eed7a986d8cac8cafb1120b85ddd9a4f9f83286dc74",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb014030"
+    ],
+    "test_rawv4": [
+      "Zm00001d028818"
+    ],
+    "test_original_raw": [
+      "Zm00001d028818"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "ec0e0506ba7cc8013043d6ca78add41b66911ba5760ab1b9c0ea97fc7adf3d34",
+    "heldout_publications": [
+      "10.1242/dev.129.22.5217"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-577d75a1681e"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 15,
+    "trait": "kernel_development",
+    "split": "paper_component_06",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\15_kernel_development_paper_component_06.npz",
+    "score_sha256": "c80535e97b569c2dfd45379976be81213dbadd5b5322cbb9c3663da2df8a2ec0",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb098770"
+    ],
+    "test_rawv4": [
+      "Zm00001d005675"
+    ],
+    "test_original_raw": [
+      "Zm00001d005675"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "e4ea0da4986c861f9edc51013a22242943c37e802675f6d63c273b22bd71e12b",
+    "heldout_publications": [
+      "10.1105/tpc.006726"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-6d4f6e2a5928"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 16,
+    "trait": "kernel_development",
+    "split": "paper_component_07",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\16_kernel_development_paper_component_07.npz",
+    "score_sha256": "5fc15d870e6be0df6732b03e1b1214d1d2dfc19305ec0cf4aff1e3f6a1f1a16a",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538"
+    ],
+    "test_v5": [
+      "Zm00001eb406780"
+    ],
+    "test_rawv4": [
+      "Zm00001d023425"
+    ],
+    "test_original_raw": [
+      "Zm00001d023425"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "b5b6f0c113cac86182cb06c6000cab66ac1170044979e0a71518ebe34316957f",
+    "heldout_publications": [
+      "10.1126/science.273.5280.1406"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-985341e7024d"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 17,
+    "trait": "kernel_development",
+    "split": "paper_component_08",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\17_kernel_development_paper_component_08.npz",
+    "score_sha256": "4edb187946ad2d34eb4036822aae90b59bbbea2d3c2c77d0cfc307cc48b87059",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb055010"
+    ],
+    "test_rawv4": [
+      "Zm00001d033749"
+    ],
+    "test_original_raw": [
+      "Zm00001d033749"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "9c909611cbcc31066f29f7c0125276e127766e65ca68d84692e3f3c60c9fd2f9",
+    "heldout_publications": [
+      "10.1016/j.molp.2016.08.008"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-a664cea8c563"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 18,
+    "trait": "kernel_development",
+    "split": "paper_component_09",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\18_kernel_development_paper_component_09.npz",
+    "score_sha256": "e3de04ba0b93f28433ab823fae7043babb47b072e07407a9a6ba900c028f87d3",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb293160",
+      "Zm00001eb153890"
+    ],
+    "test_rawv4": [
+      "Zm00001d038733",
+      "Zm00001d043556"
+    ],
+    "test_original_raw": [
+      "ac218148.2_fg008",
+      "grmzm2g158645"
+    ],
+    "original_test_n": 2,
+    "candidate_count": 25276,
+    "candidate_sha256": "ee057c9b650651b2b8a0abbf2cc00b0752d36ea5477ee9637c166ff61d6c44ef",
+    "heldout_publications": [
+      "10.1093/plcell/koac298"
+    ],
+    "heldout_PMIDs": [
+      "36200865"
+    ],
+    "heldout_source_components": [
+      "SOURCE-b37ed349513c"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 19,
+    "trait": "kernel_development",
+    "split": "paper_component_10",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\19_kernel_development_paper_component_10.npz",
+    "score_sha256": "fd6a4e29b2ee13b1b8a14eed8f08de22da2f7fc3ac90c3f450d3f94dcbe61a3c",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb101330"
+    ],
+    "test_rawv4": [
+      "Zm00001d005959"
+    ],
+    "test_original_raw": [
+      "Zm00001d005959"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "dc84e374b9cf6b39e8fd78576ebe075c286ab6f816b6d6dbafa97c47f28a9b53",
+    "heldout_publications": [
+      "10.1111/jipb.12234"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-b75bac05d991"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 20,
+    "trait": "kernel_development",
+    "split": "paper_component_11",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\20_kernel_development_paper_component_11.npz",
+    "score_sha256": "6da6dd64cbdbf1bff47783604a76de2c311eec49f4c5e37a308a488ae39c23eb",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb081680"
+    ],
+    "test_rawv4": [
+      "Zm00001d003543"
+    ],
+    "test_original_raw": [
+      "Zm00001d003543"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "44e34f22905f5113332a3317973eb07d855dad836c2251f43c8603c81cf1976c",
+    "heldout_publications": [
+      "10.1534/genetics.117.300602"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-c9fa352f370f"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 21,
+    "trait": "kernel_development",
+    "split": "paper_component_12",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\21_kernel_development_paper_component_12.npz",
+    "score_sha256": "632f26bc0925b1d80265075c9692cdbe09d81b985d669abc38d4a798bf20ccd1",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb390310"
+    ],
+    "test_rawv4": [
+      "Zm00001d047013"
+    ],
+    "test_original_raw": [
+      "Zm00001d047013"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "49f6175aeec45cbe711c5796886c9a71971ad72495049b6f09bf7025851cc202",
+    "heldout_publications": [
+      "10.1111/jipb.12602"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-da3ab27db29f"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 22,
+    "trait": "kernel_development",
+    "split": "paper_component_13",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\22_kernel_development_paper_component_13.npz",
+    "score_sha256": "beb7b54acf1308dba91651da53e0b8be49152f642d78fa2366a4c48ca3618eb2",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb140440",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d042039",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G060536",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb074990"
+    ],
+    "test_rawv4": [
+      "Zm00001d002771"
+    ],
+    "test_original_raw": [
+      "zm00001d002771"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "1587251fec5a891c9f9eedce140aa0df770f6a78740c6519244eb103c987de45",
+    "heldout_publications": [
+      "10.1093/plphys/kiac086"
+    ],
+    "heldout_PMIDs": [
+      "35218364"
+    ],
+    "heldout_source_components": [
+      "SOURCE-db8e5935107d"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 23,
+    "trait": "kernel_development",
+    "split": "paper_component_14",
+    "benchmark_id": "S:kernel_development:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\23_kernel_development_paper_component_14.npz",
+    "score_sha256": "0bc0fa2a71f58105d18d8a2ba03032a63e1487006ec8d07c0b09152c3316265f",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb014030",
+      "Zm00001eb055010",
+      "Zm00001eb068720",
+      "Zm00001eb074990",
+      "Zm00001eb081680",
+      "Zm00001eb098770",
+      "Zm00001eb101330",
+      "Zm00001eb153890",
+      "Zm00001eb250310",
+      "Zm00001eb274760",
+      "Zm00001eb293160",
+      "Zm00001eb359370",
+      "Zm00001eb390310",
+      "Zm00001eb406780"
+    ],
+    "train_rawv4": [
+      "Zm00001d028818",
+      "Zm00001d033749",
+      "Zm00001d002098",
+      "Zm00001d002771",
+      "Zm00001d003543",
+      "Zm00001d005675",
+      "Zm00001d005959",
+      "Zm00001d043556",
+      "Zm00001d017566",
+      "Zm00001d036689",
+      "Zm00001d038733",
+      "Zm00001d011478",
+      "Zm00001d047013",
+      "Zm00001d023425"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G321753",
+      "GRMZM2G066749",
+      "AC212835.3_FG001",
+      "GRMZM2G021319",
+      "GRMZM2G039155",
+      "GRMZM2G048392",
+      "GRMZM2G158645",
+      "GRMZM2G116563",
+      "AC213050.3_FG001",
+      "AC218148.2_FG008",
+      "GRMZM2G019538",
+      "GRMZM2G051637"
+    ],
+    "test_v5": [
+      "Zm00001eb140440"
+    ],
+    "test_rawv4": [
+      "Zm00001d042039"
+    ],
+    "test_original_raw": [
+      "Zm00001d042039"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25275,
+    "candidate_sha256": "7af1a7f6b6247d2041a2f3a966ec293fea8180e785890b4173f10bd577470b5c",
+    "heldout_publications": [
+      "10.1105/tpc.112.106781"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-ea802dec1001"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb014030",
+        "gene_id_rawv4": "Zm00001d028818",
+        "gene_id_maizenet_v3": "GRMZM2G321753",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb055010",
+        "gene_id_rawv4": "Zm00001d033749",
+        "gene_id_maizenet_v3": "GRMZM2G066749",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb068720",
+        "gene_id_rawv4": "Zm00001d002098",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_rawv4": "Zm00001d002771",
+        "gene_id_maizenet_v3": "AC212835.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb081680",
+        "gene_id_rawv4": "Zm00001d003543",
+        "gene_id_maizenet_v3": "GRMZM2G021319",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb098770",
+        "gene_id_rawv4": "Zm00001d005675",
+        "gene_id_maizenet_v3": "GRMZM2G039155",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb101330",
+        "gene_id_rawv4": "Zm00001d005959",
+        "gene_id_maizenet_v3": "GRMZM2G048392",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb153890",
+        "gene_id_rawv4": "Zm00001d043556",
+        "gene_id_maizenet_v3": "GRMZM2G158645",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb250310",
+        "gene_id_rawv4": "Zm00001d017566",
+        "gene_id_maizenet_v3": "GRMZM2G116563",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb274760",
+        "gene_id_rawv4": "Zm00001d036689",
+        "gene_id_maizenet_v3": "AC213050.3_FG001",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb293160",
+        "gene_id_rawv4": "Zm00001d038733",
+        "gene_id_maizenet_v3": "AC218148.2_FG008",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb359370",
+        "gene_id_rawv4": "Zm00001d011478",
+        "gene_id_maizenet_v3": "GRMZM2G019538",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb390310",
+        "gene_id_rawv4": "Zm00001d047013",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb406780",
+        "gene_id_rawv4": "Zm00001d023425",
+        "gene_id_maizenet_v3": "GRMZM2G051637",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb140440",
+        "gene_id_rawv4": "Zm00001d042039",
+        "gene_id_maizenet_v3": "GRMZM2G060536",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 24,
+    "trait": "leaf_angle",
+    "split": "paper_component_02",
+    "benchmark_id": "S:leaf_angle:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\24_leaf_angle_paper_component_02.npz",
+    "score_sha256": "c8513639ef6c78aeb03d5e37347f4bf3a999640504842ef2759bd1ee2a3445f9",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb287100",
+      "Zm00001eb378590"
+    ],
+    "train_rawv4": [
+      "Zm00001d038087",
+      "Zm00001d045507"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G013657",
+      "AC234164.1_FG004"
+    ],
+    "test_v5": [
+      "Zm00001eb151270"
+    ],
+    "test_rawv4": [
+      "Zm00001d043248"
+    ],
+    "test_original_raw": [
+      "zm00001d043248"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25287,
+    "candidate_sha256": "5883a9787363b0bf3fd1cc6b88c54e943031f735c0262d20af246855c329bc4d",
+    "heldout_publications": [
+      "10.3389/fpls.2022.995815"
+    ],
+    "heldout_PMIDs": [
+      "36275532"
+    ],
+    "heldout_source_components": [
+      "SOURCE-9f3f9791bc36"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb287100",
+        "gene_id_rawv4": "Zm00001d038087",
+        "gene_id_maizenet_v3": "GRMZM2G013657",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb378590",
+        "gene_id_rawv4": "Zm00001d045507",
+        "gene_id_maizenet_v3": "AC234164.1_FG004",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb151270",
+        "gene_id_rawv4": "Zm00001d043248",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 25,
+    "trait": "plant_height_mature",
+    "split": "paper_component_02",
+    "benchmark_id": "S:plant_height_mature:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\25_plant_height_mature_paper_component_02.npz",
+    "score_sha256": "aa1bda931b63ed4ccde88e64235ff0b35a98c48bb6f1f5f29f9b35495803c9ab",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb287100",
+      "Zm00001eb378590"
+    ],
+    "train_rawv4": [
+      "Zm00001d038087",
+      "Zm00001d045507"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G013657",
+      "AC234164.1_FG004"
+    ],
+    "test_v5": [
+      "Zm00001eb151270"
+    ],
+    "test_rawv4": [
+      "Zm00001d043248"
+    ],
+    "test_original_raw": [
+      "zm00001d043248"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25287,
+    "candidate_sha256": "5883a9787363b0bf3fd1cc6b88c54e943031f735c0262d20af246855c329bc4d",
+    "heldout_publications": [
+      "10.3389/fpls.2022.995815"
+    ],
+    "heldout_PMIDs": [
+      "36275532"
+    ],
+    "heldout_source_components": [
+      "SOURCE-9f3f9791bc36"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb287100",
+        "gene_id_rawv4": "Zm00001d038087",
+        "gene_id_maizenet_v3": "GRMZM2G013657",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb378590",
+        "gene_id_rawv4": "Zm00001d045507",
+        "gene_id_maizenet_v3": "AC234164.1_FG004",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb151270",
+        "gene_id_rawv4": "Zm00001d043248",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 26,
+    "trait": "seedling_survival_after_drought",
+    "split": "paper_component_01",
+    "benchmark_id": "S:seedling_survival_after_drought:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\26_seedling_survival_after_drought_paper_component_01.npz",
+    "score_sha256": "d82f4b333dfe3187b355cd1f51d297a5931288cd496155309c71f7f5c1c8b2ff",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb031210",
+      "Zm00001eb031300",
+      "Zm00001eb170530",
+      "Zm00001eb338190"
+    ],
+    "train_rawv4": [
+      "Zm00001d030995",
+      "Zm00001d031008",
+      "Zm00001d049294",
+      "Zm00001d008893"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G073427",
+      "GRMZM2G015097",
+      "GRMZM2G033356",
+      "GRMZM2G472625"
+    ],
+    "test_v5": [
+      "Zm00001eb386990"
+    ],
+    "test_rawv4": [
+      "Zm00001d046590"
+    ],
+    "test_original_raw": [
+      "grmzm2g087806"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25285,
+    "candidate_sha256": "e5fb2ba4419821dbace887f0f7bee2118736fdff285a358e5ecc0b48fbd42707",
+    "heldout_publications": [
+      "10.1111/pbi.13290"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-40e56dc6b85b"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb031210",
+        "gene_id_rawv4": "Zm00001d030995",
+        "gene_id_maizenet_v3": "GRMZM2G073427",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb031300",
+        "gene_id_rawv4": "Zm00001d031008",
+        "gene_id_maizenet_v3": "GRMZM2G015097",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb170530",
+        "gene_id_rawv4": "Zm00001d049294",
+        "gene_id_maizenet_v3": "GRMZM2G033356",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb338190",
+        "gene_id_rawv4": "Zm00001d008893",
+        "gene_id_maizenet_v3": "GRMZM2G472625",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb386990",
+        "gene_id_rawv4": "Zm00001d046590",
+        "gene_id_maizenet_v3": "GRMZM2G087806",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 27,
+    "trait": "seedling_survival_after_drought",
+    "split": "paper_component_02",
+    "benchmark_id": "S:seedling_survival_after_drought:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\27_seedling_survival_after_drought_paper_component_02.npz",
+    "score_sha256": "17aad7faa85bd07fdaa3c2fd58c18b6dc18997a01513a23612accf4f6fb2ab1b",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb031300",
+      "Zm00001eb170530",
+      "Zm00001eb338190",
+      "Zm00001eb386990"
+    ],
+    "train_rawv4": [
+      "Zm00001d031008",
+      "Zm00001d049294",
+      "Zm00001d008893",
+      "Zm00001d046590"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G015097",
+      "GRMZM2G033356",
+      "GRMZM2G472625",
+      "GRMZM2G087806"
+    ],
+    "test_v5": [
+      "Zm00001eb031210"
+    ],
+    "test_rawv4": [
+      "Zm00001d030995"
+    ],
+    "test_original_raw": [
+      "zm00001d030995"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25285,
+    "candidate_sha256": "97c48a398a086e4ecdb939c69e619d7129bc9a37485a216e46fe6f2dcfe991df",
+    "heldout_publications": [
+      "10.1016/j.plantsci.2026.113532"
+    ],
+    "heldout_PMIDs": [
+      "42892338"
+    ],
+    "heldout_source_components": [
+      "SOURCE-441bb9b70579"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb031300",
+        "gene_id_rawv4": "Zm00001d031008",
+        "gene_id_maizenet_v3": "GRMZM2G015097",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb170530",
+        "gene_id_rawv4": "Zm00001d049294",
+        "gene_id_maizenet_v3": "GRMZM2G033356",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb338190",
+        "gene_id_rawv4": "Zm00001d008893",
+        "gene_id_maizenet_v3": "GRMZM2G472625",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb386990",
+        "gene_id_rawv4": "Zm00001d046590",
+        "gene_id_maizenet_v3": "GRMZM2G087806",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb031210",
+        "gene_id_rawv4": "Zm00001d030995",
+        "gene_id_maizenet_v3": "GRMZM2G073427",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 28,
+    "trait": "seedling_survival_after_drought",
+    "split": "paper_component_03",
+    "benchmark_id": "S:seedling_survival_after_drought:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\28_seedling_survival_after_drought_paper_component_03.npz",
+    "score_sha256": "020f3e559f7504ee17cc299731571e86c4de0473b72b0066c517c52d70b32f61",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb031210",
+      "Zm00001eb031300",
+      "Zm00001eb338190",
+      "Zm00001eb386990"
+    ],
+    "train_rawv4": [
+      "Zm00001d030995",
+      "Zm00001d031008",
+      "Zm00001d008893",
+      "Zm00001d046590"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G073427",
+      "GRMZM2G015097",
+      "GRMZM2G472625",
+      "GRMZM2G087806"
+    ],
+    "test_v5": [
+      "Zm00001eb170530"
+    ],
+    "test_rawv4": [
+      "Zm00001d049294"
+    ],
+    "test_original_raw": [
+      "grmzm2g033356 | zm00001d049294"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25285,
+    "candidate_sha256": "1db9ff53291a55f2a9c9244a920de176ee371aacbe19c6b9b849aa92a9a4bf7d",
+    "heldout_publications": [
+      "10.1111/jipb.13890"
+    ],
+    "heldout_PMIDs": [
+      "40105588"
+    ],
+    "heldout_source_components": [
+      "SOURCE-48924caa31fb"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb031210",
+        "gene_id_rawv4": "Zm00001d030995",
+        "gene_id_maizenet_v3": "GRMZM2G073427",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb031300",
+        "gene_id_rawv4": "Zm00001d031008",
+        "gene_id_maizenet_v3": "GRMZM2G015097",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb338190",
+        "gene_id_rawv4": "Zm00001d008893",
+        "gene_id_maizenet_v3": "GRMZM2G472625",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb386990",
+        "gene_id_rawv4": "Zm00001d046590",
+        "gene_id_maizenet_v3": "GRMZM2G087806",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb170530",
+        "gene_id_rawv4": "Zm00001d049294",
+        "gene_id_maizenet_v3": "GRMZM2G033356",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 29,
+    "trait": "seedling_survival_after_drought",
+    "split": "paper_component_04",
+    "benchmark_id": "S:seedling_survival_after_drought:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\29_seedling_survival_after_drought_paper_component_04.npz",
+    "score_sha256": "a86edec7a02ddaa29b1a905cdf96f8b2d321a7fa9aa5e757e8ad9a92fc63b37d",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb031210",
+      "Zm00001eb170530",
+      "Zm00001eb386990"
+    ],
+    "train_rawv4": [
+      "Zm00001d030995",
+      "Zm00001d049294",
+      "Zm00001d046590"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G073427",
+      "GRMZM2G033356",
+      "GRMZM2G087806"
+    ],
+    "test_v5": [
+      "Zm00001eb031300",
+      "Zm00001eb338190"
+    ],
+    "test_rawv4": [
+      "Zm00001d031008",
+      "Zm00001d008893"
+    ],
+    "test_original_raw": [
+      "grmzm2g015097",
+      "grmzm2g472625"
+    ],
+    "original_test_n": 2,
+    "candidate_count": 25286,
+    "candidate_sha256": "4cddf6bfe8677c5ecc42238375bc0bdf3e2611b97ceb8bbec7f02eb8b684a423",
+    "heldout_publications": [
+      "10.1093/plcell/koaf032"
+    ],
+    "heldout_PMIDs": [
+      "39928574"
+    ],
+    "heldout_source_components": [
+      "SOURCE-6ece5f3e6aea"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb031210",
+        "gene_id_rawv4": "Zm00001d030995",
+        "gene_id_maizenet_v3": "GRMZM2G073427",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb170530",
+        "gene_id_rawv4": "Zm00001d049294",
+        "gene_id_maizenet_v3": "GRMZM2G033356",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb386990",
+        "gene_id_rawv4": "Zm00001d046590",
+        "gene_id_maizenet_v3": "GRMZM2G087806",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb031300",
+        "gene_id_rawv4": "Zm00001d031008",
+        "gene_id_maizenet_v3": "GRMZM2G015097",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb338190",
+        "gene_id_rawv4": "Zm00001d008893",
+        "gene_id_maizenet_v3": "GRMZM2G472625",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 30,
+    "trait": "tassel_branch_number",
+    "split": "paper_component_01",
+    "benchmark_id": "S:tassel_branch_number:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\30_tassel_branch_number_paper_component_01.npz",
+    "score_sha256": "e8aa5c85ce7acd83cc157b9bfcb3a5196065c23907e115faed3ad026376a326f",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb199880",
+      "Zm00001eb336530"
+    ],
+    "train_rawv4": [
+      "Zm00001d052890",
+      "Zm00001d008700"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G460544",
+      "GRMZM2G127308"
+    ],
+    "test_v5": [
+      "Zm00001eb158550"
+    ],
+    "test_rawv4": [
+      "Zm00001d044069"
+    ],
+    "test_original_raw": [
+      "Zm00001d044069"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25287,
+    "candidate_sha256": "736b1b4d3b9648f41b24366b5d598aee04f36239f1c8620b5c338b1d6a80e3af",
+    "heldout_publications": [
+      "10.1073/pnas.0805596105"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-54d6b2f009d9"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb199880",
+        "gene_id_rawv4": "Zm00001d052890",
+        "gene_id_maizenet_v3": "GRMZM2G460544",
+        "mapping_status": "strict_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb336530",
+        "gene_id_rawv4": "Zm00001d008700",
+        "gene_id_maizenet_v3": "GRMZM2G127308",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb158550",
+        "gene_id_rawv4": "Zm00001d044069",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 31,
+    "trait": "tassel_branch_number",
+    "split": "paper_component_02",
+    "benchmark_id": "S:tassel_branch_number:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\31_tassel_branch_number_paper_component_02.npz",
+    "score_sha256": "5f08115fa0ad1048ebfeb873dc39c343dbf4d12f5fb9181167a4125dd9b25dc7",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb158550",
+      "Zm00001eb336530"
+    ],
+    "train_rawv4": [
+      "Zm00001d044069",
+      "Zm00001d008700"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G127308"
+    ],
+    "test_v5": [
+      "Zm00001eb199880"
+    ],
+    "test_rawv4": [
+      "Zm00001d052890"
+    ],
+    "test_original_raw": [
+      "Zm00001d052890|ub3"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25287,
+    "candidate_sha256": "ae4bd49655739d06a604528faeb015ad6f94b822b81624c2483ec1b76f1497ce",
+    "heldout_publications": [
+      "10.1371/journal.pgen.1008764"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-c3615ab72052"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb158550",
+        "gene_id_rawv4": "Zm00001d044069",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb336530",
+        "gene_id_rawv4": "Zm00001d008700",
+        "gene_id_maizenet_v3": "GRMZM2G127308",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb199880",
+        "gene_id_rawv4": "Zm00001d052890",
+        "gene_id_maizenet_v3": "GRMZM2G460544",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  },
+  {
+    "fold_index": 32,
+    "trait": "tassel_branch_number",
+    "split": "paper_component_03",
+    "benchmark_id": "S:tassel_branch_number:gene_paper_components",
+    "score_path": "D:\\cyq\\maizeGene\\experiments\\rag_chunking_ablation_v1\\formal_evaluation_v1\\candidate_scores\\32_tassel_branch_number_paper_component_03.npz",
+    "score_sha256": "d657be1497cf34140ba54c9ed384506f610b1588ac328f14e6e949e9b65fbe62",
+    "candidate_array_key": "gene_id_v5",
+    "candidate_mask_common_key": "mask_common_scorable",
+    "fullA2key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO",
+    "maskedS2key": "masked_prediction__frozen_full_candidates__S2__semantic",
+    "raw_INM_key": "raw_INM",
+    "masked_S2_INM_RRF_key": "masked_prediction__frozen_full_candidates__S2__semantic_INM",
+    "full_A2_INM_RRF_key": "full_evidence_retrieval__frozen_full_candidates__S2__semantic_GO_INM",
+    "train_v5": [
+      "Zm00001eb158550",
+      "Zm00001eb199880"
+    ],
+    "train_rawv4": [
+      "Zm00001d044069",
+      "Zm00001d052890"
+    ],
+    "train_maizenet_strict_v3": [
+      "GRMZM2G460544"
+    ],
+    "test_v5": [
+      "Zm00001eb336530"
+    ],
+    "test_rawv4": [
+      "Zm00001d008700"
+    ],
+    "test_original_raw": [
+      "Zm00001d008700"
+    ],
+    "original_test_n": 1,
+    "candidate_count": 25287,
+    "candidate_sha256": "4b708ed2f6a2a9bca39c0cc7d2fc3168a384050c03ba311b9ee7f1088cd9c7d8",
+    "heldout_publications": [
+      "10.1105/tpc.110.075267"
+    ],
+    "heldout_PMIDs": [],
+    "heldout_source_components": [
+      "SOURCE-e11ad92197e4"
+    ],
+    "strict_boundary": {
+      "label_seed_isolation": true,
+      "all_candidate_direct_answer_mask": true,
+      "GO_included": false,
+      "legacy_vector_included": false,
+      "expression_source_masked": false,
+      "current_data_not_temporal_prediction": true,
+      "network_edge_source_independence_not_established": true,
+      "strict_A2_status": "NA",
+      "strict_S2_status": "DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED_CONDITIONAL"
+    },
+    "arrays_verified": true,
+    "train_seed_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb158550",
+        "gene_id_rawv4": "Zm00001d044069",
+        "gene_id_maizenet_v3": null,
+        "mapping_status": "no_strict_maizenet_network_mapping"
+      },
+      {
+        "gene_id_v5": "Zm00001eb199880",
+        "gene_id_rawv4": "Zm00001d052890",
+        "gene_id_maizenet_v3": "GRMZM2G460544",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "test_gene_mapping": [
+      {
+        "gene_id_v5": "Zm00001eb336530",
+        "gene_id_rawv4": "Zm00001d008700",
+        "gene_id_maizenet_v3": "GRMZM2G127308",
+        "mapping_status": "strict_network_mapping"
+      }
+    ],
+    "fullA2status": "FULL_EVIDENCE_KNOWN_KNOWLEDGE_RETRIEVAL_ONLY",
+    "maskedS2status": "AVAILABLE_DIRECT_ANSWER_MASKED_CURRENT_SOURCE_GROUPED",
+    "within_track_comparison": "All methods must use this exact formal-fold train/test and full candidate array. Do not replace V5 training labels by a historical V4-only seed set; unmappable MaizeNet seeds remain unavailable and coverage is reported."
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "trait_examples": 3,
+  "single_gene": true,
+  "multiple_genes": true,
+  "no_seed_abstention": true,
+  "ambiguous_flowering_abstention": true,
+  "excluded_test_seed": true,
+  "B73v5_interval_smoke_test": true,
+  "AGPv4_interval_missing_annotation_explicit": true,
+  "rows": 37725
+}

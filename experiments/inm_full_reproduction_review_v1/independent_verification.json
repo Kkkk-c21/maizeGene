@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "input_hashes": 214,
+  "features": {
+    "distance": 68,
+    "topology": 4,
+    "transcriptome": 31,
+    "translatome": 21
+  },
+  "train_candidates_overlap": 0,
+  "R0_observed": 25,
+  "R1_splits": 20,
+  "R1_evaluations": 80,
+  "test_labels": "public train workbook only; no sealed test labels",
+  "code_sha256": "7dfd53a82107557342395800719b9ec24f53d0fd7aa0da01028fc4674d625795",
+  "runtime_seconds": 18.382961700088345,
+  "independent_pairwise_auc_checks": 105,
+  "confusion_count_checks": 420,
+  "R1_shared_split_checks": 20,
+  "historical_LR_replays": 20,
+  "historical_validator_AUC_disagreements": 19,
+  "candidate_mean_checks": [
+    {
+      "model": "LR",
+      "rows": 15231,
+      "rounds": 20,
+      "max_abs_error": 1.1102230246251565e-16,
+      "passes": true,
+      "accumulator": "float64 sequential as original source"
+    },
+    {
+      "model": "NN",
+      "rows": 15231,
+      "rounds": 20,
+      "max_abs_error": 1.1102230246251565e-16,
+      "passes": true,
+      "accumulator": "float64 sequential as original source"
+    },
+    {
+      "model": "SVM",
+      "rows": 15231,
+      "rounds": 20,
+      "max_abs_error": 1.1102230246251565e-16,
+      "passes": true,
+      "accumulator": "float64 sequential as original source"
+    },
+    {
+      "model": "Bagging",
+      "rows": 15231,
+      "rounds": 20,
+      "max_abs_error": 1.1102230246251565e-16,
+      "passes": true,
+      "accumulator": "float64 sequential as original source"
+    },
+    {
+      "model": "XGBoost",
+      "rows": 15231,
+      "rounds": 20,
+      "max_abs_error": 1.1102230246251565e-16,
+      "passes": true,
+      "accumulator": "float64 sequential as original source"
+    }
+  ],
+  "final_check_code_sha256": "c93468e8c585df0bae232617a27d1acb45c97fc322abb4bb686bb253449bc71a",
+  "figures": "4 PNG files; historical Python3.10 environment, no dependency installation",
+  "verification_scope": "new exported probabilities and metrics, split isolation, input hashes and candidate averages; not certification of conflicting historical validator",
+  "historical_validation_status": "19 conflicting LR AUC rows unresolved; do not use this historical validator as Figure5a results"
+}

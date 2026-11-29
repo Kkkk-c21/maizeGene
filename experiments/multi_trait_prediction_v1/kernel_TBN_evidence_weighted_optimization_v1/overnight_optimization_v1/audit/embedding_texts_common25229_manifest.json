@@ -1,0 +1,71 @@
+{
+  "script": "build_embedding_corpus.py",
+  "n_rows": 25229,
+  "n_unique_ids": 25229,
+  "scope": "strict common v5 candidate set",
+  "text_fields": [
+    "gene symbol",
+    "aliases",
+    "function_description",
+    "GO node names",
+    "InterPro/Pfam domain IDs and descriptions",
+    "expression organ labels with source-stored values"
+  ],
+  "expression_unit": "not inferred; source expression edge has value but no unit field",
+  "literature_titles_included": false,
+  "target_labels_included": false,
+  "E0_definition": "unlabelled concatenation of same locally sourced fields; new reproducible baseline, not historical A0 input",
+  "E2_definition": "field-labelled text from the exact same facts and sources as E0",
+  "source_files": {
+    "gene_nodes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv",
+      "bytes": 15532737,
+      "sha256": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3"
+    },
+    "go_nodes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_go.csv",
+      "bytes": 948771,
+      "sha256": "f8f0f6020b32b64c3e893d985d48caa23264b7ca18011dbf12562863873c5b0b"
+    },
+    "gene_go_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_go.csv",
+      "bytes": 25734420,
+      "sha256": "6dbfd4373561b447019d07f0277822b38e3bb35a0451a0fe37f6b1650db0cc05"
+    },
+    "domain_entries": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\rag_gene_ranking_v1\\evidence_enrichment_v2\\evidence\\gene_domain_entries_deduplicated.csv",
+      "bytes": 18119715,
+      "sha256": "b87fcf318eb7ca4fe8755bcbdcfc9f3578f3fe7d8cc32a16bbc85061e98d3d18"
+    },
+    "expression_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\expression\\edges_gene_expression.csv",
+      "bytes": 84067187,
+      "sha256": "71e59960820a5acdcfbf8d656a1afe2fe998b9d7f68e633d60a7efcb3bef01e3"
+    },
+    "expression_nodes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\expression\\nodes_expression.csv",
+      "bytes": 3168,
+      "sha256": "85cd598e7415fa980d2916ad2d60b9657577c6671c2162197dfb5ab6c3a41ae7"
+    },
+    "common_candidate_table": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\rag_gene_ranking_v1\\rag_gene_ranking_v2\\results\\RAG_A0_A1_INM_common25229_identity_only.csv",
+      "bytes": 4239343,
+      "sha256": "f6d1e9468b0613f97136eda95abdc034df4cf5658139e5b59e9667330c9f32d0"
+    }
+  },
+  "model_file": {
+    "path": "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full\\embeddinggemma-300m-qat-Q8_0.gguf",
+    "bytes": 328577056,
+    "sha256": "6fa0c02a9c302be6f977521d399b4de3a46310a4f2621ee0063747881b673f67"
+  },
+  "coverage_totals": {
+    "symbol": 16685,
+    "aliases": 11828,
+    "function_description": 22860,
+    "GO": 22624,
+    "domain": 20662,
+    "expression": 23977
+  },
+  "output": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\overnight_optimization_v1\\inputs\\embedding_texts_common25229.jsonl",
+  "output_sha256": "f5123d00541b8853d6ac23d6c400994180ed3a966c7c0c1b1597563951927a44"
+}

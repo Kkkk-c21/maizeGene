@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "frozen_folds": 32,
+  "verified_metric_rows": 1536,
+  "unavailable_GO_rows": 512,
+  "verified_test_appearances_by_space": {
+    "full": 34,
+    "common": 33
+  },
+  "independent_rank_check": "count scores strictly greater or greater/equal",
+  "fixed_boundaries": "exact score ties; missing score does not enter any TopK"
+}

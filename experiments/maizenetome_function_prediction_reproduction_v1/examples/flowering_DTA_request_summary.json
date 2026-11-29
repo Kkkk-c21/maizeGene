@@ -1,0 +1,76 @@
+{
+  "status": "METHOD_REPRODUCTION",
+  "module": "direct",
+  "score_status": "NA_NO_PUBLISHED_GENE_SCORE_FOR_THIS_MODULE",
+  "retrieval": {
+    "status": "OK",
+    "trait_id": "days_to_anthesis",
+    "seeds": [
+      {
+        "trait_id": "days_to_anthesis",
+        "gene_id_v5": "Zm00001eb070820",
+        "gene_id_v4": "Zm00001d002323",
+        "approved": true,
+        "dois": [
+          "10.1002/advs.202514635"
+        ],
+        "source_evidence_ids": "literature_413:16b77dfe242cebc662fa",
+        "admission": "reuse frozen v0.3, no new functional assertion"
+      },
+      {
+        "trait_id": "days_to_anthesis",
+        "gene_id_v5": "Zm00001eb112080",
+        "gene_id_v4": "Zm00001d007240",
+        "approved": true,
+        "dois": [
+          "10.1111/pbi.14236"
+        ],
+        "source_evidence_ids": "DTA_expansion:f172a73e83b8f33fe3fb|literature_413:04fda0cd5b8b0fcb3109|literature_413:71cb9b8050ef146fde8a|literature_413:ac8d5c5c1a38e20595ad|literature_413:d424d2f419d1ecf07765",
+        "admission": "reuse frozen v0.3, no new functional assertion"
+      },
+      {
+        "trait_id": "days_to_anthesis",
+        "gene_id_v5": "Zm00001eb150840",
+        "gene_id_v4": "Zm00001d043205",
+        "approved": true,
+        "dois": [
+          "10.1002/advs.202514635"
+        ],
+        "source_evidence_ids": "literature_413:371a898caa5d630a199e|literature_413:74274c287f39b5b63772",
+        "admission": "reuse frozen v0.3, no new functional assertion"
+      },
+      {
+        "trait_id": "days_to_anthesis",
+        "gene_id_v5": "Zm00001eb240660",
+        "gene_id_v4": "Zm00001d016442",
+        "approved": true,
+        "dois": [
+          "10.1111/pbi.70404"
+        ],
+        "source_evidence_ids": "literature_413:cb0ee4b9ce9904b4b41d|literature_413:ff4d0eb4b5a23072bca7",
+        "admission": "reuse frozen v0.3, no new functional assertion"
+      }
+    ],
+    "retrieval_mode": "frozen_KG_exact_phenotype_and_alias_lookup",
+    "rag_hit_count": null,
+    "rag_admission_rule": "semantic hits alone do not admit functional seeds"
+  },
+  "seed_genes": [
+    "Zm00001d002323",
+    "Zm00001d007240",
+    "Zm00001d016442",
+    "Zm00001d043205"
+  ],
+  "covered_seeds": [
+    "Zm00001d002323",
+    "Zm00001d007240",
+    "Zm00001d016442",
+    "Zm00001d043205"
+  ],
+  "missing_seeds": [],
+  "candidate_count": 162,
+  "strict_v5_candidates": 128,
+  "selected_nodes": 166,
+  "induced_edge_records": 1672,
+  "warning": "Associations are hypotheses. ID display order is not a score ranking. No QTG score generated."
+}

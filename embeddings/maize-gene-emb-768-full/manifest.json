@@ -1,0 +1,14 @@
+{
+  "corpus": "maizegdb_gene_cards",
+  "model": "embeddinggemma-300m",
+  "provider": "local",
+  "dimensions": 768,
+  "documentCount": 44303,
+  "chunking": {
+    "method": "length_weighted_mean_l2",
+    "maxChars": 1100
+  },
+  "createdAt": "2026-08-16T16:45:52",
+  "encoding_export": "float32 little-endian, .npy (C order), row-aligned with maize_gene_ids.txt",
+  "note": "每行 = 一个基因 card 的整卡向量(长度加权平均+maxChars=1100分块)"
+}

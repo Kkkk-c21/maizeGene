@@ -1,0 +1,12 @@
+{
+  "model": "embeddinggemma-300m",
+  "model_sha256": "6FA0C02A9C302BE6F977521D399B4DE3A46310A4F2621EE0063747881B673F67",
+  "dimensions": 768,
+  "pooling": "mean",
+  "max_chars": 1100,
+  "aggregation": "length_weighted_mean_l2_pilot",
+  "normalization": "l2",
+  "sample_seed": 20261104,
+  "document_count": 100,
+  "legacy_algorithm_exact_match_verified": false
+}

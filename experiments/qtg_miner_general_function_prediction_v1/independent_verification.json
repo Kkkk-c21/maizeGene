@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "public_score_verification": {
+    "status": "EXACT_PUBLISHED_SCORE_MATCH",
+    "rows": 30966,
+    "distance_columns": 57,
+    "positive": 57,
+    "weak_control": 63,
+    "source_commit": "a1ba9a2a0668c56d477d295c660b4a66ef64da57",
+    "max_author_error": 1.0658141036401503e-14,
+    "max_historical_error": 4.440892098500626e-16,
+    "tie_rule": "exact integer hundredths100*N1+N2; no ordering within score tie",
+    "prior_graph_BFS_check": "three complete columns matched in prior author_method_reproduction.json; same graph/node order reused"
+  },
+  "recomputed_Recall_entries": 3267,
+  "per_fold_unique_keys": 416,
+  "positive_unique_keys": 627,
+  "historical_hashes_checked": 20,
+  "macro_micro": [
+    {
+      "cohort": "v03_source_grouped_exploratory",
+      "traits": 28,
+      "folds": 89,
+      "test_appearances": 175,
+      "macro@50": 0.034699160460278246,
+      "micro@50": 0.01983255127081213,
+      "macro@100": 0.05991594511856879,
+      "micro@100": 0.03439117468501156,
+      "macro@500": 0.0927510194868706,
+      "micro@500": 0.0727907546425811,
+      "macro@1000": 0.1286157931497345,
+      "micro@1000": 0.12271417827212094
+    },
+    {
+      "cohort": "historical_frozen_7",
+      "traits": 7,
+      "folds": 32,
+      "test_appearances": 34,
+      "macro@50": 0.013147676755178212,
+      "micro@50": 0.0327241766386054,
+      "macro@100": 0.01697697890378048,
+      "micro@100": 0.037111434547008215,
+      "macro@500": 0.0519222570673322,
+      "micro@500": 0.07664714881763293,
+      "macro@1000": 0.08006098499751954,
+      "micro@1000": 0.10499975346383314
+    }
+  ],
+  "comparable_folds": 106,
+  "API": {
+    "status": "PASS",
+    "trait_examples": 3,
+    "single_gene": true,
+    "multiple_genes": true,
+    "no_seed_abstention": true,
+    "ambiguous_flowering_abstention": true,
+    "excluded_test_seed": true,
+    "B73v5_interval_smoke_test": true,
+    "AGPv4_interval_missing_annotation_explicit": true,
+    "rows": 37725
+  },
+  "code_sha256": {
+    "integration_api.py": "b0d88974ac6986be273dfa6add8d5785befabad6ecd5adecf1b2ebadb550d034",
+    "code\\deliver.py": "f47ad870cd546b7171326043242323405651a931b7d12bcfe29b8da1768654f2",
+    "code\\evaluate.py": "8d9657e031c6c1df62dfe33d75a1ed7f01132075df560248682b8e155a0f14c6",
+    "code\\examples.py": "68455331826ee390367bf494bed0c4603e5d8ffd99f289e6697f475fe9a6b69c",
+    "code\\prepare.py": "7ecbeb8e2ca7714890f1ae221ab891eeba2b32f6e06d564c2614372f659cfb61"
+  },
+  "new_model_fits": 0,
+  "new_fusions": 0
+}

@@ -1,0 +1,351 @@
+{
+  "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-022-01262-1/MediaObjects/41588_2022_1262_MOESM1_ESM.pdf",
+  "pdf_path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\41588_2022_1262_MOESM1_ESM.pdf",
+  "bytes": 8115575,
+  "sha256": "b0525bbee0a0c1376867bcff0a86134e45afbc11336b8b6d7b19b1222852fe5d",
+  "structural_preflight": {
+    "schema": "pdf_read_preflight/1",
+    "verdict": "PASS",
+    "file": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\41588_2022_1262_MOESM1_ESM.pdf",
+    "sha256": "b0525bbee0a0c1376867bcff0a86134e45afbc11336b8b6d7b19b1222852fe5d",
+    "declared_page_count": 49,
+    "enumerated_page_count": 49,
+    "reader_page_count": 49,
+    "warnings": [],
+    "generated_at": "2026-11-23T09:26:09.857559+00:00",
+    "tool": "pdf_read_preflight/1.0.0"
+  },
+  "extracted_text_path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\si_pdf_text.txt",
+  "page_count": 49,
+  "keyword_hits": [
+    {
+      "pdf_page": 2,
+      "pattern": "threshold",
+      "context": "tributed at chromosome ends and depleted in pericentromeric regions \n(Extended Data Fig. 1). The complete maize genome contained 39,497 protein-coding genes \n(7.8% of the genome), 12,464 long noncoding RNAs (lncRNAs; 0.7%), 12,104 circRNAs \n(0.8%), 340,263 sRNA clusters (67–87% depending on the gap threshold selected) and 27 \nfusion expressed elements (0.001%) across 31 different stages and tissues (Extended Data \nFigs. 1 -2). The numbers of loci detected varied between tissues and stages to varying \ndegrees for the different RNA categories: for example, mRNA loci detected ranged from \n28,327 in the leaf at the 14DAS to 32,179 in the kernel (6DAP), circRNAs detected ranged \nfrom 332 in the Topmost Leaf at the V3 stage to 2,667 in the 1cm tassel and lncRNAs \ndetected ranged from 4,693 in the V1 SAM to 7,107 in the endosperm at 20DAP stage . \nFusion RNAs detected ranged from 9 in the Topmost Leaf at the V3 stage to 16 in the leaf \ntip at V5 stage, and small RNA blocks detected ranged from 203,441"
+    },
+    {
+      "pdf_page": 3,
+      "pattern": "predic",
+      "context": "ive PPIs from the \nZmPPIs as an observation dataset and randomly selected another 86 gene pairs (negative \nPPIs) as negative controls for a random reference set of PPIs (RRS). In parallel, we collected \n22 PPIs suppor ted by prior publications (positive reference set -PRS) and 20 randomly \nselected predicted high -confidence PPIs of maize (PPIM 18) as positive controls. We then  \ntested the interactions from the ZmPPI, PRS, PPIM, and RRS datasets using a bimolecular \nfluorescence complementation (BiFC) assay (Extended Data Fig. 3; Supplementary Figs. 1, \n4-6). We validated over 67% of the high-confidence ZmPPIs in our study by BiFC, which \nwas significantly higher than that seen for the RRS (31%; P = 5.3e-05, χ2 test) and similar "
+    },
+    {
+      "pdf_page": 4,
+      "pattern": "predic",
+      "context": " and 219,64 \nactivation domain (AD)-fused prey genes, filtered from 367,868 detectable PPIs (Extended \nData Fig. 3; Supplementary Table 3), which we refer to hereafter as the ZmPPIs. \nTo examine the sensitivity of these ZmPPIs, we collected 25,787 high -confidence \nPPIs of maize (PPIMs) p reviously predicted by Zhu et al. and from the literature \n(http://comp-sysbio.org/ppim/)4. The chance of overlap of PPIs between PPIMs and ZmPPIs \nwas significantly higher than in a random simulation performed 1,000 times (Extended Data \nFig. 3). To determine the accuracy of the ZmPPI, we randomly selected 130 gene pairs and \nvalidated the interactions by bimolecular fluorescence complementation (BiFC) assay. Over \n67% of  high-confident PPIs and over 50% of low- and median -confident PPIs were \nvalidated by BiFC (Extended Data Fig. 3; Supplementary Fig. 1; Supplementary Table 4). "
+    },
+    {
+      "pdf_page": 13,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 3 | Domain–domain interactions. (a) The interaction network among \ndomains predicted by the Pfam database. ( b) Numbers of domains and int eracting edges \nappearing in the BD library. (c) Numbers of domains and interacting edges appearing in the \nAD library. \n  \n"
+    },
+    {
+      "pdf_page": 18,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 6 | Validation of 20 randomly selected predicted high-confidence PPIs \nof maize (PPIM) by BiFC. Bars indicate 100um (2 biological replicates). \n  \nYC-2G130544 \nYN-2G053652 \nYC-2G000510  \nYN-2G162637 \nYC-2G000510  \nYN-2G081915 \nYC-2G046587  \nYN-2G000278 \nYC-2G105750  \nYN-2G000278 \nYC-2G152775  \nYN-2G111566 \nYC-2G074549  \nYN-2G111566 \nYC-2G382077  \nYN-2G102580 \nYC-2G033626  \nYN-5G800112 \nYC-2G042604  \nYN-2G012280 \nYC-2G023080  \nYN-2G102858 \nYC-2G175510  \nYN-2G009871 \nYC-2G113613  \nYN-2G110185 \nYC-2G000171  \nYN-2G126239 \nYC-2G162292  \nYN-2G064336 \nYC-2G409407  \nYN-2G177720 \nYC-2G137528  \nYN-2G038126 \nYC-5G815894  \nYN-2G160237 \nYC-TIF  \nYN-2G070047 \nYC-2G106960  \nYN-2G177276 "
+    },
+    {
+      "pdf_page": 25,
+      "pattern": "predic",
+      "context": " \n \nSupplementary Fig. 12 | Prediction rates of the regulating network extracted from the \nmulti-omic functional map using a randomly selected subset of well -known kernel \nfunctional genes (Kernel) and a randomly selected genome -wide genes (Random) as \nqueries. a, The subnetworks constructed with 45 randomly selected kernel genes (1,000 \nsimulations) could predict up to 52% of the validation kernel genes, which is significantly \nhigher (P < 1e-16) than that of subnetworks constructed with randomly selected functionally \nunrelated genes. P value was calculated from the frequency in 1000 simulations. Box middle \nline represented the median, box edges were the 25th and 75th percentiles, and further \noutliers were marked indiv"
+    },
+    {
+      "pdf_page": 25,
+      "pattern": "predic",
+      "context": "g network extracted from the \nmulti-omic functional map using a randomly selected subset of well -known kernel \nfunctional genes (Kernel) and a randomly selected genome -wide genes (Random) as \nqueries. a, The subnetworks constructed with 45 randomly selected kernel genes (1,000 \nsimulations) could predict up to 52% of the validation kernel genes, which is significantly \nhigher (P < 1e-16) than that of subnetworks constructed with randomly selected functionally \nunrelated genes. P value was calculated from the frequency in 1000 simulations. Box middle \nline represented the median, box edges were the 25th and 75th percentiles, and further \noutliers were marked individually. b, Mutagenesis in Zm00001d003047. \n  \n"
+    },
+    {
+      "pdf_page": 27,
+      "pattern": "machine learning",
+      "context": "using network attributes same as interactome and expression attributes. Co-expression_Exp \nand Co -translation_Exp indicate utilization of the raw abundance of genes at the  \ntranscriptome and translatome levels for machine learning modelling, while Co -\nexpression_Net and Co-translation_Net indicate utilization of network features from the co-\nexpression and co-translation networks (n = 20). Box middle line represented the media n, \nbox edges were the 25th and 75th percentiles, and further outliers were marked individually. \n  "
+    },
+    {
+      "pdf_page": 28,
+      "pattern": "logistic",
+      "context": " \nSupplementary Fig.  14 | Graphical presentation and important features of Logistic \nRegression algorithm. ( a and b) ROC-AUC and PR curves of Logistic Regression model \nby 20 random repetitions. (c) Top 30 features of Logistic Regression model using integrative \ndata. \n  \n"
+    },
+    {
+      "pdf_page": 28,
+      "pattern": "logistic",
+      "context": " \nSupplementary Fig.  14 | Graphical presentation and important features of Logistic \nRegression algorithm. ( a and b) ROC-AUC and PR curves of Logistic Regression model \nby 20 random repetitions. (c) Top 30 features of Logistic Regression model using integrative \ndata. \n  \n"
+    },
+    {
+      "pdf_page": 28,
+      "pattern": "logistic",
+      "context": " \nSupplementary Fig.  14 | Graphical presentation and important features of Logistic \nRegression algorithm. ( a and b) ROC-AUC and PR curves of Logistic Regression model \nby 20 random repetitions. (c) Top 30 features of Logistic Regression model using integrative \ndata. \n  \n"
+    },
+    {
+      "pdf_page": 29,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 15 | Expression of the predicted FT genes Zm00001d021291 (a) and \nZm00001d006918 (b) at the transcriptomic and translatomic levels. \n  \n"
+    },
+    {
+      "pdf_page": 29,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 15 | Expression of the predicted FT genes Zm00001d021291 (a) and \nZm00001d006918 (b) at the transcriptomic and translatomic levels. \n  \n"
+    },
+    {
+      "pdf_page": 30,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 16 | Functional validation of the predicted FT gene Zm00001d006198 \nby evaluation of EMS mutant. ( a) An early stop codon was introduced in the exon region.  \n(b) Expression-level variation of the FT gene at both transcriptome and translatome levels. \n(c) Significant FT variation between wild type and mutant at growing locations and years. \nThe x-axis displays dates listed as year.location.season. HN: Hainan. YZ: Yazhou, Hainan, \nChina. X: summer; SD: Shandong, China; LF: Langfang, China; DTT: days to tasseling; \n"
+    },
+    {
+      "pdf_page": 30,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 16 | Functional validation of the predicted FT gene Zm00001d006198 \nby evaluation of EMS mutant. ( a) An early stop codon was introduced in the exon region.  \n(b) Expression-level variation of the FT gene at both transcriptome and translatome levels. \n(c) Significant FT variation between wild type and mutant at growing locations and years. \nThe x-axis displays dates listed as year.location.season. HN: Hainan. YZ: Yazhou, Hainan, \nChina. X: summer; SD: Shandong, China; LF: Langfang, China; DTT: days to tasseling; \n"
+    },
+    {
+      "pdf_page": 30,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 16 | Functional validation of the predicted FT gene Zm00001d006198 \nby evaluation of EMS mutant. ( a) An early stop codon was introduced in the exon region.  \n(b) Expression-level variation of the FT gene at both transcriptome and translatome levels. \n(c) Significant FT variation between wild type and mutant at growing locations and years. \nThe x-axis displays dates listed as year.location.season. HN: Hainan. YZ: Yazhou, Hainan, \nChina. X: summer; SD: Shandong, China; LF: Langfang, China; DTT: days to tasseling; \n"
+    },
+    {
+      "pdf_page": 30,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 16 | Functional validation of the predicted FT gene Zm00001d006198 \nby evaluation of EMS mutant. ( a) An early stop codon was introduced in the exon region.  \n(b) Expression-level variation of the FT gene at both transcriptome and translatome levels. \n(c) Significant FT variation between wild type and mutant at growing locations and years. \nThe x-axis displays dates listed as year.location.season. HN: Hainan. YZ: Yazhou, Hainan, \nChina. X: summer; SD: Shandong, China; LF: Langfang, China; DTT: days to tasseling; \n"
+    },
+    {
+      "pdf_page": 32,
+      "pattern": "predic",
+      "context": " \n \nSupplementary Fig. 17 | Functional validation of the predicted FT gene Zm00001d028173 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 32,
+      "pattern": "\\bFT\\b",
+      "context": " \n \nSupplementary Fig. 17 | Functional validation of the predicted FT gene Zm00001d028173 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 33,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 18 | Functional validation of the predicted FT gene Zm00001d010646 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 33,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 18 | Functional validation of the predicted FT gene Zm00001d010646 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 34,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig.  19 | Functional validation of the predicted FT gene \nZm00001d035447 by evaluation of EMS mutant. See legend of Supplementary Fig. 16 \nfor details.  The details of individuals number, mean value and SD were deposited in \nSupplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 34,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig.  19 | Functional validation of the predicted FT gene \nZm00001d035447 by evaluation of EMS mutant. See legend of Supplementary Fig. 16 \nfor details.  The details of individuals number, mean value and SD were deposited in \nSupplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 35,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 20 | Functional validation of the predicted FT gene Zm00001d043682 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 35,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 20 | Functional validation of the predicted FT gene Zm00001d043682 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 36,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 21 | Functional validation of the predicted FT gene Zm00001d034313 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 36,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 21 | Functional validation of the predicted FT gene Zm00001d034313 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 37,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 22 | Functional validation of the predicted FT gene Zm00001d018515 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 37,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 22 | Functional validation of the predicted FT gene Zm00001d018515 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 38,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 23 | Functional validation of the predicted FT gene Zm00001d024430 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 38,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 23 | Functional validation of the predicted FT gene Zm00001d024430 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 39,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 24 | Functional validation of the predicted FT gene Zm00001d039165 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 39,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 24 | Functional validation of the predicted FT gene Zm00001d039165 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 40,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 25 | Functional validation of the predicted FT gene Zm00001d018403 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13.  \n"
+    },
+    {
+      "pdf_page": 40,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 25 | Functional validation of the predicted FT gene Zm00001d018403 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13.  \n"
+    },
+    {
+      "pdf_page": 41,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 26 | Functional validation of the predicted FT gene Zm00001d006212 \n(ZmPRR95B) by evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. \nThe details of individuals number, mean value and SD were deposited in Supplementary \nTable 13.  \n"
+    },
+    {
+      "pdf_page": 41,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 26 | Functional validation of the predicted FT gene Zm00001d006212 \n(ZmPRR95B) by evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. \nThe details of individuals number, mean value and SD were deposited in Supplementary \nTable 13.  \n"
+    },
+    {
+      "pdf_page": 42,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 27 | Functional validation of the predicted FT gene Zm00001d017241 \n(ZmTOC1B) by CRISPR gene editing. See legend of Supplementary Fig. 16 for details. JL: \nJilin, China. Bar indicates 5cm. The details of individuals number, mean value and SD were \ndeposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 42,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 27 | Functional validation of the predicted FT gene Zm00001d017241 \n(ZmTOC1B) by CRISPR gene editing. See legend of Supplementary Fig. 16 for details. JL: \nJilin, China. Bar indicates 5cm. The details of individuals number, mean value and SD were \ndeposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 43,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 28 | Functional validation of the predicted FT gene Zm00001d049543 \n(ZmCCA1) by evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. \nThe details of individuals number, mean value and SD were deposited in Supplementary \nTable 13. \n  \n"
+    },
+    {
+      "pdf_page": 43,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 28 | Functional validation of the predicted FT gene Zm00001d049543 \n(ZmCCA1) by evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. \nThe details of individuals number, mean value and SD were deposited in Supplementary \nTable 13. \n  \n"
+    },
+    {
+      "pdf_page": 44,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 29 | Functional validation of the predicted FT gene Zm00001d026585 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 44,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 29 | Functional validation of the predicted FT gene Zm00001d026585 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 45,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig.  30 | Functional validation of the predicted FT gene ZmPHYB1 \n(Zm00001d028905) by evaluation of EMS mutant. See legend of Supplementary Fig. 16 for \ndetails. The details of individuals number, mean value and SD were deposited in \nSupplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 45,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig.  30 | Functional validation of the predicted FT gene ZmPHYB1 \n(Zm00001d028905) by evaluation of EMS mutant. See legend of Supplementary Fig. 16 for \ndetails. The details of individuals number, mean value and SD were deposited in \nSupplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 46,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 31 | Functional validation of the predicted FT gene Zm00001d033325 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 46,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 31 | Functional validation of the predicted FT gene Zm00001d033325 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 47,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig. 32 | Functional validation of the predicted FT gene Zm00001d039589 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 47,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 32 | Functional validation of the predicted FT gene Zm00001d039589 \nby evaluation of EMS mutant. See legend of Supplementary Fig. 16 for details. The details \nof individuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 48,
+      "pattern": "predic",
+      "context": " \nSupplementary Fig.  33 | Functional validation of the predicted FT gene ZmSPL6 by \nCRISPR gene editing. See legend o f Supplementary Fig.  16 for details.  The details of \nindividuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 48,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig.  33 | Functional validation of the predicted FT gene ZmSPL6 by \nCRISPR gene editing. See legend o f Supplementary Fig.  16 for details.  The details of \nindividuals number, mean value and SD were deposited in Supplementary Table 13. \n  \n"
+    },
+    {
+      "pdf_page": 49,
+      "pattern": "\\bFT\\b",
+      "context": " \nSupplementary Fig. 34 | Additive allelic effects of 5 FT genes in the same growing \nlocation (2020 summer, Shandong Province, China). DTT: days to tasseling; DTA: days to \nanthesis; DTS: days to silking. \n"
+    }
+  ],
+  "table11_label_match": {
+    "table11_rows": 68,
+    "table11_type_counts": {
+      "Positive": 34,
+      "Negative": 34
+    },
+    "train_rows": 68,
+    "train_gene_column": "00gene",
+    "merge_status_counts": {
+      "both": 68,
+      "left_only": 0,
+      "right_only": 0
+    },
+    "type_label_crosstab": {
+      "0": {
+        "Negative": 34,
+        "Positive": 0
+      },
+      "1": {
+        "Negative": 0,
+        "Positive": 34
+      }
+    },
+    "original_txt_path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\github_audit\\4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb\\Section5\\data\\traingene-34pos+34neg.txt",
+    "original_txt_rows": 68,
+    "txt_vs_excel_label_mismatches": 0,
+    "txt_merge_status_counts": {
+      "both": 68,
+      "left_only": 0,
+      "right_only": 0
+    },
+    "match_table_path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\table11_original_training_label_match.csv"
+  },
+  "threshold_conclusion": {
+    "status": "UNCONFIRMED",
+    "conclusion": "No final numeric candidate-selection probability threshold, rank cutoff, or scoring rule is stated in the extracted SI PDF text. The only threshold keyword occurrence is unrelated sRNA gap-threshold discussion (PDF page 2). The absence of a disclosed rule must not be replaced with an assumed 0.5 cutoff.",
+    "text_search_patterns": [
+      "flowering",
+      "logistic",
+      "2[,\\s]?651",
+      "threshold",
+      "probab",
+      "cut.?off",
+      "machine learning",
+      "predic",
+      "\\bFT\\b",
+      "candidate",
+      "score"
+    ],
+    "limitation": "Text search cannot exclude unextracted text embedded in figures. The relevant Supplementary Fig. 14 page was rendered and visually checked; it contains ROC/PR curves and feature importance, no final candidate-selection threshold."
+  },
+  "rendered_checks": [
+    {
+      "pdf_page": 28,
+      "figure": "Supplementary Fig. 14",
+      "image_path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\si_pdf_page28.png",
+      "observed": "LogisticRegression ROC and PR curves with 20 random repetitions; Top 30 features of Logistic Regression model using integrative data. No final candidate selection threshold appears in this figure or caption.",
+      "renderer": "pdftoppm",
+      "renderer_warnings": [
+        "No display font for Symbol",
+        "No display font for ArialUnicode"
+      ]
+    }
+  ],
+  "extraction_warning": "A separate PdfReader(strict=True) initialization emitted: Xref table not zero-indexed. ID numbers for objects will be corrected. The required independent preflight returned PASS with declared/enumerated/reader counts all 49 and no warnings; warning is retained for transparency.",
+  "label_biological_interpretation": {
+    "label_1": "Positive: 34 previously reported flowering-time-related maize genes, as designated in Table 11 and paper Methods. Individual gene evidence strength is not regraded by this label match.",
+    "label_0": "Negative: 34 classical maize genes selected by the authors as non-FT controls. This author selection does not establish experimentally proven absence of any flowering-time effect."
+  }
+}

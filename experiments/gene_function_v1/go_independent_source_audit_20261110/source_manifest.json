@@ -1,0 +1,179 @@
+{
+  "inputs": {
+    "B73_genes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv",
+      "sha256": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3",
+      "bytes": 15532737
+    },
+    "v1_train_IDs": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\splits\\train_gene_ids.csv",
+      "sha256": "cd5825bb231db1a72318c653041240254ab1e3cc51065e79c2e9436c472669cd",
+      "bytes": 60682
+    },
+    "v1_validation_IDs": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\splits\\validation_gene_ids.csv",
+      "sha256": "f55162bf475576e8eb898ffe1eb1bb0e798ec4357070081ace41cd11c4f35f9a",
+      "bytes": 15190
+    },
+    "v1_test_IDs": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\splits\\test_gene_ids.csv",
+      "sha256": "d46ae036d3ad1f2c564183944daf822efb988731080b576eb5f3ba9a670e70c5",
+      "bytes": 18981
+    },
+    "v1_1_split_IDs": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\go_v1_1\\run_development\\split_ids.csv",
+      "sha256": "b097bb27a697687a484100d96baa2634196e0a6cbe0700b16928e615f861122e",
+      "bytes": 148398
+    },
+    "GOA_pilot_eligibility_only": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\external_goa_pilot\\independent_test_eligibility.csv",
+      "sha256": "6e4f27da832b68ddae8e690114418c96667f2af22d86dfaa0b5818c3e18ab518",
+      "bytes": 37481
+    },
+    "v1_1_term_index_only": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\go_v1_1\\run_development\\predictions\\vocabulary.csv",
+      "sha256": "fda5b4c8ed77fa37785f191440d38a7623708423f82aaf87df72d0b20ef4ab3e",
+      "bytes": 72554
+    },
+    "v1_0_BP_vocabulary_only": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\results\\frozen_predictions\\BP_terms.json",
+      "sha256": "63afafdfb1c6fe0fdbe5ec20fb82e6f13ab24d53d6dd57fd851a4253a4241f8a",
+      "bytes": 15632
+    },
+    "v1_0_MF_vocabulary_only": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\results\\frozen_predictions\\MF_terms.json",
+      "sha256": "f2d69376e0a68c130cb569f0445678560c7c93eea8e881b33391771678afec19",
+      "bytes": 14497
+    },
+    "v1_0_CC_vocabulary_only": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\results\\frozen_predictions\\CC_terms.json",
+      "sha256": "191a618145873226770d7b640f3ecd900720008e7017a71e2fb387fb591f1562",
+      "bytes": 6438
+    },
+    "frozen_GO_ontology": {
+      "path": "D:\\cyq\\1\\plant-kg-audit-baseline-20260812\\PlantKG-data\\ontology\\go-basic.obo",
+      "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc",
+      "bytes": 32227785
+    },
+    "B73_transcripts": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_transcript.csv",
+      "sha256": "3f96902cdd5311522f6108413789fe99f04b451c1890c177657f86c697217f32",
+      "bytes": 8922351
+    },
+    "Ensembl63_Entrez_xrefs": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\Zea_mays.Zm-B73-REFERENCE-NAM-5.0.63.entrez.tsv.gz",
+      "sha256": "7d03dc0f45fe29321380a998568b116822593dce1314aec2c35abbc619ab2fa0",
+      "bytes": 550270
+    },
+    "NCBI_B73_v5_feature_table": {
+      "path": "D:\\cyq\\1\\plant-kg-audit-baseline-20260812\\PlantKG-data\\plantkg\\benchmarks\\knowledge-evolution-gwas-v0.1\\real-b73-v4-v5\\source\\v5\\GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0_feature_table.txt.gz",
+      "sha256": "b954759924e55f2b072862ae5d900e5f5c41bf61e1bd12861b70f2032004f4a8",
+      "bytes": 4520491
+    },
+    "GOA_prior_gaf": {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-09\\files-pasted-by-the-user-v1\\work\\go_source_trace\\MAIZE-uniprot.gaf.gz",
+      "sha256": "094738e2751119541424350d45d31b5f346f4789b8f037deecb0af5ffc33567e",
+      "bytes": 3182206
+    },
+    "GOA_prior_gpi": {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-09\\files-pasted-by-the-user-v1\\work\\go_source_trace\\MAIZE-uniprot.gpi.gz",
+      "sha256": "2d796cbabbef25fe5cda3d7fea6d24350d3e872b12c85b9b8e2f901670e75dbe",
+      "bytes": 1153392
+    },
+    "old_graph_edges_nonhistorical_candidates_only": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_go.csv",
+      "sha256": "6dbfd4373561b447019d07f0277822b38e3bb35a0451a0fe37f6b1650db0cc05",
+      "bytes": 25734420
+    },
+    "PANNZER_nonhistorical_candidates_only": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\go\\B73_v5_GO.out",
+      "sha256": "5c809f069d26ed8cc2b5d4ecace0a95dc89c343d3e7824be8b9c739771727db4",
+      "bytes": 30634708
+    },
+    "PanGene_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_pan_gene.csv",
+      "sha256": "ea2d43da487afe8dc6a3e7ccbb750bab6fb6d852efd2d61aaa773f3a55e2bcd2",
+      "bytes": 5300447
+    },
+    "rice_wheat_ortholog_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\edges_gene_ortholog.csv",
+      "sha256": "4a021f4323c64746745c92ecd47ef9868546001a8d167f7e863c7476f458dea9",
+      "bytes": 90645428
+    }
+  },
+  "retrieved_current_GAF_and_GPI": false,
+  "old_test_access": "nonsealed ID roster only; historic-gene evidence rows redacted",
+  "historical_counts": {
+    "train": 3569,
+    "validation": 893,
+    "test": 1116,
+    "v1_1_development": 4462,
+    "used_pilot_genes": 34,
+    "used_pilot_relations": 44,
+    "used_pilot_PMIDs": 33,
+    "previously_screened_PMIDs": 53,
+    "all_excluded_gene_ids": 5612
+  },
+  "scanned_evidence_code_counts": {
+    "GOA_prior_2026-07-28": {
+      "IBA": 35913,
+      "IEA": 108428,
+      "IPI": 62,
+      "IDA": 400,
+      "IMP": 111,
+      "ISS": 208,
+      "TAS": 139,
+      "EXP": 88,
+      "IEP": 102,
+      "IGI": 8,
+      "RCA": 13,
+      "NAS": 4,
+      "ND": 5,
+      "IC": 3
+    }
+  },
+  "hard_gate_priority": [
+    "historical_test_gene",
+    "v1_train_gene",
+    "v1_validation_gene",
+    "used_goa_pilot_gene",
+    "v1_1_development_gene",
+    "used_goa_pilot_relation",
+    "not_zea_mays_gene_product",
+    "non_unique_B73_v5_mapping",
+    "unmapped_B73_v5",
+    "NOT_or_missing_relation",
+    "missing_PMID_or_assigner",
+    "invalid_frozen_ontology_term_or_aspect",
+    "computational_transfer_source",
+    "experimental_NOT_conflict",
+    "known_pilot_PMID_overlap",
+    "old_graph_exact_pair",
+    "domain_exact_pair",
+    "pannzer_exact_pair",
+    "explicit_homology_exact_pair",
+    "outside_v1_1_frozen_vocabulary",
+    "possible_computational_ancestor",
+    "shared_historical_PanGene_group",
+    "shared_historical_cross_species_target"
+  ],
+  "conclusions": "no record is certified strict without source, material and family adjudication",
+  "candidate_rows": 178,
+  "review_rows": 0,
+  "review_papers": 0,
+  "followup_only_papers": 11,
+  "raw_evidence_rows": 771,
+  "source_experimental_codes": {
+    "EXP": "experimental_unspecified",
+    "IDA": "direct_assay",
+    "IMP": "mutant_phenotype",
+    "IGI": "genetic_interaction",
+    "IPI": "physical_interaction",
+    "IEP": "expression_pattern",
+    "HTP": "high_throughput_experimental_unspecified",
+    "HDA": "high_throughput_direct_assay",
+    "HMP": "high_throughput_mutant_phenotype",
+    "HGI": "high_throughput_genetic_interaction",
+    "HEP": "high_throughput_expression_pattern"
+  }
+}

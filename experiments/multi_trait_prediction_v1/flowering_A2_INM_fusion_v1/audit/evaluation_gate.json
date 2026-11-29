@@ -1,0 +1,25 @@
+{
+  "stage1_audit": "COMPLETE",
+  "evaluation_gate": "BLOCKED",
+  "reason_codes": [
+    "AUTHOR34_MIXES_MAIZE_FUNCTION_HOMOLOGY_ASSOCIATION_AND_MORPHOLOGY",
+    "HISTORICAL31_IS_REUSED_SUBSET_NOT_EXTERNAL_COHORT",
+    "BROAD10_HAS_MULTIPLE_NONINTERCHANGEABLE_ENDPOINTS",
+    "ORIGINAL_ENDPOINT_METHOD_RECHECK_UNRESOLVED_AFTER_BOUNDED_FAILED_FETCHES",
+    "UNIFORM_PHENOTYPE_AND_ADMISSION_NOT_LOCKED"
+  ],
+  "all_raw_author_labels": 68,
+  "historical_reused_positive_records": 31,
+  "broad_prior_function_positive_records": 10,
+  "broad_unique_strict_v5_after_official_fallback": 10,
+  "explicit_DTA_source_entries_not_yet_harmonized": 2,
+  "DTA50_not_imposed_as_current_user_requirement": true,
+  "no_false_claim_other_maize_flowering_positives_absent": true,
+  "uniform_cohort_admitted": 0,
+  "new_folds_generated": 0,
+  "models_trained": 0,
+  "A2_N_or_fusion_scores_generated": 0,
+  "new_recall_values_generated": 0,
+  "all_sealed_test_labels_unopened": true,
+  "mappingfallback_recorded_onlynewdirectory": true
+}

@@ -1,0 +1,37 @@
+{
+  "status": "METHOD_REPRODUCTION",
+  "module": "direct",
+  "score_status": "NA_NO_PUBLISHED_GENE_SCORE_FOR_THIS_MODULE",
+  "retrieval": {
+    "status": "OK",
+    "trait_id": "tassel_branch_number",
+    "seeds": [
+      {
+        "trait_id": "tassel_branch_number",
+        "gene_id_v5": "Zm00001eb217930",
+        "gene_id_v4": "Zm00001d013603",
+        "approved": true,
+        "dois": [
+          "10.1111/pbi.14463"
+        ],
+        "source_evidence_ids": "prior_primary_seed_audit:57ec4b2cf60589aeccfb",
+        "admission": "reuse frozen v0.3, no new functional assertion"
+      }
+    ],
+    "retrieval_mode": "frozen_KG_exact_phenotype_and_alias_lookup",
+    "rag_hit_count": null,
+    "rag_admission_rule": "semantic hits alone do not admit functional seeds"
+  },
+  "seed_genes": [
+    "Zm00001d013603"
+  ],
+  "covered_seeds": [
+    "Zm00001d013603"
+  ],
+  "missing_seeds": [],
+  "candidate_count": 895,
+  "strict_v5_candidates": 749,
+  "selected_nodes": 896,
+  "induced_edge_records": 254054,
+  "warning": "Associations are hypotheses. ID display order is not a score ranking. No QTG score generated."
+}

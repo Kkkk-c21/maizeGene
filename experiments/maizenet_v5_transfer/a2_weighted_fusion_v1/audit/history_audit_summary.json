@@ -1,0 +1,14 @@
+{
+  "folds": 205,
+  "kernel_TBN_prior_score_reproduced": 200,
+  "DTA_cases": 5,
+  "max_old_rrf_error": 0.0,
+  "max_prior_maizenet_metric_error": 0,
+  "DTA_native_seed_counts": [
+    3,
+    3,
+    3,
+    3,
+    4
+  ]
+}

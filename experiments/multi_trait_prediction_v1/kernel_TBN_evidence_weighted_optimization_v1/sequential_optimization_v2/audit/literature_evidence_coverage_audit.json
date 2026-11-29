@@ -1,0 +1,13 @@
+{
+  "output": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\sequential_optimization_v2\\results\\literature_evidence_coverage.csv",
+  "input_hashes": {
+    "D:\\cyq\\maizeGene\\experiments\\rag_gene_ranking_v1\\evidence_enrichment_v2\\evidence\\literature_links_review_state.csv": "640dfe8a5277a41c5b1ddbb61375e51098de862c48119f6fb47bb8088995374c",
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\sequential_optimization_v2\\inputs\\embedding_texts_common25289_eval_scope.jsonl": "4a6c0be1563213caaf9bb3b4c3e01864ec62240320da889c18acb7b15968f5af",
+    "D:\\cyq\\maizeGene\\backend\\gene_literature_curated.json": "e79bc3506c1fc8cc6480176592914a757edeae4455b2fe7c9bfbe5e9b6dbf0f6",
+    "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\01_原始数据\\maize_papers.csv": "a2ffcc8bf2f575fb369d6fdd4f47adac2fbbcaa31d6e70de8ef47a0a639303aa"
+  },
+  "review_rows": 99,
+  "review_unique_genes": 89,
+  "candidate_corpus_genes": 25289,
+  "literature_feature_available_in_corpus": false
+}

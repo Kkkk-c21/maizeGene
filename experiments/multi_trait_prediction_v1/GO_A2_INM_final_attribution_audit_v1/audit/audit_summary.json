@@ -1,0 +1,170 @@
+{
+  "set_reconciliation": [
+    {
+      "trait": "kernel",
+      "old_rows": 25229,
+      "new_rows": 25289,
+      "common_IDs": 25229,
+      "added_mapped_positives": 60,
+      "added_mapped_weak_controls": 0,
+      "new_other_additions": 0,
+      "old_only_removed": 0,
+      "ID_pair_changes": 0,
+      "new_unique_v4": 25289,
+      "new_unique_v5": 25289,
+      "mapping_rule_change_found": false,
+      "old_scope": "nonseed mapped candidates",
+      "new_scope": "full strictcommon including mappedlabelrows; no label rows used as heldout seeds"
+    },
+    {
+      "trait": "TBN",
+      "old_rows": 25177,
+      "new_rows": 25289,
+      "common_IDs": 25177,
+      "added_mapped_positives": 53,
+      "added_mapped_weak_controls": 59,
+      "new_other_additions": 0,
+      "old_only_removed": 0,
+      "ID_pair_changes": 0,
+      "new_unique_v4": 25289,
+      "new_unique_v5": 25289,
+      "mapping_rule_change_found": false,
+      "old_scope": "mapped candidates excluding57positive_and63weakcontrols",
+      "new_scope": "full strictcommon including mappedlabelrows; no label rows used as heldout seeds"
+    }
+  ],
+  "changed_genes": {
+    "kernel": {
+      "new": [
+        "Zm00001d003776",
+        "Zm00001d049576"
+      ],
+      "lost": [
+        "Zm00001d007838"
+      ]
+    },
+    "TBN": {
+      "new": [
+        "Zm00001d033859",
+        "Zm00001d037317"
+      ],
+      "lost": [
+        "Zm00001d024523"
+      ]
+    }
+  },
+  "paired_vs_A2": [
+    {
+      "trait": "kernel",
+      "metric": "Recall@50",
+      "paired_mean_pp": -1.0284313725490195,
+      "paired_SD_pp": 5.191698406551716,
+      "empirical_Q025_pp": -12.5,
+      "median_pp": 0.0,
+      "empirical_Q975_pp": 6.666666666666667,
+      "win_rounds": 22,
+      "tie_rounds": 44,
+      "loss_rounds": 34,
+      "interpretation": "correlated repeat splits, empirical distribution not independent biological CI"
+    },
+    {
+      "trait": "kernel",
+      "metric": "Recall@100",
+      "paired_mean_pp": -0.03799019607843142,
+      "paired_SD_pp": 4.7917730398965155,
+      "empirical_Q025_pp": -6.468749999999999,
+      "median_pp": 0.0,
+      "empirical_Q975_pp": 6.666666666666667,
+      "win_rounds": 26,
+      "tie_rounds": 48,
+      "loss_rounds": 26,
+      "interpretation": "correlated repeat splits, empirical distribution not independent biological CI"
+    },
+    {
+      "trait": "kernel",
+      "metric": "Recall@500",
+      "paired_mean_pp": 7.275000000000001,
+      "paired_SD_pp": 7.698245090771172,
+      "empirical_Q025_pp": -6.25,
+      "median_pp": 6.25,
+      "empirical_Q975_pp": 23.52941176470588,
+      "win_rounds": 67,
+      "tie_rounds": 27,
+      "loss_rounds": 6,
+      "interpretation": "correlated repeat splits, empirical distribution not independent biological CI"
+    },
+    {
+      "trait": "TBN",
+      "metric": "Recall@50",
+      "paired_mean_pp": -1.1517676767676766,
+      "paired_SD_pp": 6.131866557199691,
+      "empirical_Q025_pp": -14.823232323232322,
+      "median_pp": 0.0,
+      "empirical_Q975_pp": 10.583333333333323,
+      "win_rounds": 9,
+      "tie_rounds": 72,
+      "loss_rounds": 19,
+      "interpretation": "correlated repeat splits, empirical distribution not independent biological CI"
+    },
+    {
+      "trait": "TBN",
+      "metric": "Recall@100",
+      "paired_mean_pp": -1.47979797979798,
+      "paired_SD_pp": 6.472444496798138,
+      "empirical_Q025_pp": -15.482954545454545,
+      "median_pp": 0.0,
+      "empirical_Q975_pp": 10.583333333333325,
+      "win_rounds": 12,
+      "tie_rounds": 63,
+      "loss_rounds": 25,
+      "interpretation": "correlated repeat splits, empirical distribution not independent biological CI"
+    },
+    {
+      "trait": "TBN",
+      "metric": "Recall@500",
+      "paired_mean_pp": -3.1396464646464644,
+      "paired_SD_pp": 12.39097945972889,
+      "empirical_Q025_pp": -27.272727272727277,
+      "median_pp": 0.0,
+      "empirical_Q975_pp": 20.0,
+      "win_rounds": 25,
+      "tie_rounds": 32,
+      "loss_rounds": 43,
+      "interpretation": "correlated repeat splits, empirical distribution not independent biological CI"
+    }
+  ],
+  "final_head_categories": [
+    {
+      "trait": "kernel",
+      "category": "A2_101_500",
+      "gene_count": 2
+    },
+    {
+      "trait": "kernel",
+      "category": "A2_BELOW500_NETWORK_PROMOTED",
+      "gene_count": 25
+    },
+    {
+      "trait": "kernel",
+      "category": "ALREADY_A2_TOP50",
+      "gene_count": 23
+    },
+    {
+      "trait": "TBN",
+      "category": "A2_51_100_NEAR_HEAD",
+      "gene_count": 1
+    },
+    {
+      "trait": "TBN",
+      "category": "A2_BELOW500_NETWORK_PROMOTED",
+      "gene_count": 28
+    },
+    {
+      "trait": "TBN",
+      "category": "ALREADY_A2_TOP50",
+      "gene_count": 21
+    }
+  ],
+  "no_model_training_or_refusion_or_weight_optimization": true,
+  "distinct_candidate_not_independent_evidence": true
+}

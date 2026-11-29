@@ -1,0 +1,19 @@
+{
+  "resource_count": 29,
+  "availability_counts": {
+    "LOCAL_FOUND": 18,
+    "OFFICIAL_PUBLIC_NOT_DOWNLOADED": 2,
+    "SOURCE_CONFIRMED_HISTORICAL_VERSION_UNRECOVERED": 6,
+    "UNDETERMINED": 3
+  },
+  "GEO_public_date": "2022-10-30",
+  "GEO_last_update": "2024-06-03",
+  "network_file_Last_Modified": "Tue, 02 Aug 2022 03:11:37 GMT",
+  "Zenodo_publication_date": "2022-10-29",
+  "functional_verified_with_source_date": 7,
+  "globally_earliest_function_dates": 0,
+  "verified_functional_after_2022_10_30": 0,
+  "strict_temporal_fusion_cohort_currently_confirmed": 0,
+  "non_temporal_independent_experiment_possible_in_principle": true,
+  "no_new_TBN_download_request": true
+}

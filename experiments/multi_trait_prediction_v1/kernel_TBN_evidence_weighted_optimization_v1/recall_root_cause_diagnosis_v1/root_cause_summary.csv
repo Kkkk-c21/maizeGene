@@ -1,0 +1,23 @@
+﻿trait,cause_code,genes,denominator,percent,status
+kernel,R1,0,60,0.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R2,15,60,25.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R3,24,60,40.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R4,60,60,100.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R5,15,60,25.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R6,0,60,0.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R7,0,60,0.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R8,3,60,5.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R9,60,60,100.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R10,0,60,0.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+kernel,R11,48,60,80.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R1,0,53,0.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R2,6,53,11.320754716981131,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R3,29,53,54.716981132075475,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R4,53,53,100.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R5,6,53,11.320754716981131,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R6,0,53,0.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R7,0,53,0.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R8,4,53,7.547169811320755,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R9,53,53,100.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R10,0,53,0.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv
+TBN,R11,53,53,100.0,EXPLORATORY_TAG; distinguish confirmed vs possible using root_cause_per_gene.csv

@@ -1,0 +1,16 @@
+{
+  "full_concept_query_genes": 44303,
+  "query_gene": "Zm00001eb385180",
+  "query_GO": "GO:0006415",
+  "query_GO_name": "translational termination",
+  "pair_score_both_directions": 1.0,
+  "concept_to_gene_rank": 2,
+  "gene_to_concept_rank": 1,
+  "unknown_candidate_rows": 197432,
+  "unknown_status_rows": 215931,
+  "no_GO_any_branch_genes": 13966,
+  "no_GO_any_branch_with_any_prediction": 7972,
+  "no_GO_any_branch_without_any_input_modality": 5962,
+  "test_genes_sharing_a_pan_group_with_train": 13,
+  "second_evaluation": "Rejected before label access"
+}

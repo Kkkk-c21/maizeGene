@@ -1,0 +1,32 @@
+{
+  "old_full44303_A2_kernel_Top50_count": 4,
+  "old_full44303_A2_kernel_all4_direct_GO": true,
+  "new_same_common_cohort_audit": {
+    "kernel": {
+      "A2_unique50": 4,
+      "fusion_unique50": 5,
+      "new_vs_A2": [
+        "Zm00001d003776",
+        "Zm00001d049576"
+      ],
+      "lost_vs_A2": [
+        "Zm00001d007838"
+      ],
+      "fusion_direct_GO_unique50": 3,
+      "fusion_without_BP_unique50": 1
+    },
+    "TBN": {
+      "A2_unique50": 10,
+      "fusion_unique50": 11,
+      "new_vs_A2": [
+        "Zm00001d033859",
+        "Zm00001d037317"
+      ],
+      "lost_vs_A2": [
+        "Zm00001d024523"
+      ],
+      "fusion_direct_GO_unique50": 0,
+      "fusion_without_BP_unique50": 2
+    }
+  }
+}

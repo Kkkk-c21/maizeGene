@@ -1,0 +1,32 @@
+from pathlib import Path
+import csv,json,hashlib,collections,pickle
+P=Path(r'D:\cyq\maizeGene');M=P/'experiments/multi_trait_prediction_v1';O=M/'flowering_DTA_LOO_and_label_expansion_v1';G=M/'GO_functional_ranking_full_v1/cache'
+def rd(p):return list(csv.DictReader(p.open(encoding='utf-8-sig',newline='')))
+def cw(p,rs,overwrite_new=False):
+ if p.exists() and not overwrite_new:raise FileExistsError(p)
+ with p.open('w',encoding='utf-8-sig',newline='') as f:w=csv.DictWriter(f,fieldnames=list(rs[0]));w.writeheader();w.writerows(rs)
+core=rd(O/'task_A/core_DTA5_frozen.csv');ann=rd(O/'task_A/heldout_GO_annotation.csv');by=collections.defaultdict(list)
+for r in ann:by[r['heldout_v5']].append(r)
+rawnames={r['id']:r['name'] for r in rd(P/'data/maizegdb/core/nodes_go.csv')};rawgo=collections.defaultdict(set)
+for r in csv.DictReader((P/'data/maizegdb/relationships/edges_gene_go.csv').open(encoding='utf-8-sig',newline='')):
+ if r['start_id'] in {x['gene_id_v5'] for x in core}:rawgo[r['start_id']].add(r['end_id'])
+leak=[]
+for x in core:
+ g=x['gene_id_v5'];direct=[z for z in by[g] if 'photoperiodism, flowering' in z['GO_name'] or 'timing of transition' in z['GO_name'] or z['GO_ID']=='GO:0010228'];assert all(z['GO_ID'] in rawgo[g] for z in direct)
+ leak.append({'gene_id_v5':g,'symbol':x['curated_symbol'],'previous_narrow_root_target_GO_ids':x['explicit_timing_transition_GO_ids'],'current_explicit_timing_GO_ids':'|'.join(z['GO_ID'] for z in direct) or 'NA','current_GO_ontology_names':'|'.join(z['GO_name'] for z in direct) or 'NA','local_export_names_for_same_ID':'|'.join(rawnames.get(z['GO_ID'],'NA') for z in direct) or 'NA','direct_assertion_IDs_verified':str(bool(direct)),'broad_flower_process_GO_ids':x['broad_flower_process_GO_ids'],'interpretation':'DIRECT_TARGET_ANSWER_POTENTIAL' if direct else 'BROAD_FLOWER_POTENTIAL' if x['broad_flower_process_GO_ids']!='NA' else 'NO_EXPLICIT_TARGET_FOUND_NOT_PROOF_OF_NO_LEAKAGE','why_previous_check_differed':'old3root is_a/part_of closure omits regulates-linked explicitphotoperiodismflowering terms; canonicalOBO names retainflowering while sourceexport namestruncate','scoring_or_labels_modified':'False','historical_registry_modified':'False'})
+cw(O/'task_A/GO_leakage_scope_correction.csv',leak)
+rows=rd(O/'task_A/heldout_gene_ranks_5folds.csv');before={(r['fold'],r['method']):tuple(r[k] for k in ['score','rank_min','rank_max','rank_mid','candidate_count']) for r in rows};li={r['gene_id_v5']:r for r in leak}
+for r in rows:
+ l=li[r['heldout_v5']];r['legacy_narrow_root_target_GO_ids']=r.pop('direct_target_GO_ids');r['explicit_target_GO_ids_current_obo']=l['current_explicit_timing_GO_ids'];r['explicit_target_GO_names_current_obo']=l['current_GO_ontology_names'];r['leakage_interpretation']=l['interpretation']
+cw(O/'task_A/heldout_gene_ranks_5folds.csv',rows,True);assert before=={(r['fold'],r['method']):tuple(r[k] for k in ['score','rank_min','rank_max','rank_mid','candidate_count']) for r in rd(O/'task_A/heldout_gene_ranks_5folds.csv')}
+(O/'audit/posthoc_leakage_annotation_no_score_change.json').write_text(json.dumps({'status':'PASS','score_rank_keys_unchanged':len(before),'newlyrecognized_core_genes':[r['symbol'] for r in leak if r['current_explicit_timing_GO_ids']!='NA'],'interpretation_only_not_weight_or_label_selection':True},ensure_ascii=False,indent=2),encoding='utf-8')
+# Keep primary-source receipts concise; sources are read/institutional/indexed versions, not fabricated local fulltexts.
+sources=[
+{'DOI':'10.1111/nph.15512','URL':'https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.15512','read':'publisher full text','locators':'Fig4c/f and functionalvalidationResults','evidence':'maize MADS69 OE and Mu mutant measuredDTA','ID_basis':'localMaizeGDBuniqueofficialalias + strictv4/v5 export','limit':'exacteventpercentage and startdate not recovered; not earliestpriorityclaim'},
+{'DOI':'10.1093/plcell/koac296','URL':'https://pmc.ncbi.nlm.nih.gov/articles/PMC9806612/','read':'PMCfulltext; directOUPredirectfailed once','locators':'Results singlemutants; Fig3; accessionnumbers','evidence':'ELF3.1 singleKO delaysmaizeanthesis/silking; exactv4d044232','ID_basis':'primaryexplicitv4 + officialstrictmapping','limit':'DTAorigin/threshold notharmonized'},
+{'DOI':'10.1111/pbi.14236','URL':'https://pmc.ncbi.nlm.nih.gov/articles/PMC10955496/','read':'PMCfulltext','locators':'Fig1b/e; Results explicitd007240','evidence':'Ds/CRISPR/OE maizeDTA','ID_basis':'primaryexplicitv4 + strictv5','limit':'PRR37symbol aliasesdifferacrosspapers; useID'},
+{'DOI':'10.1111/jipb.13639','URL':'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jipb.13639','read':'indexedprimaryPDF; directpublisherHTML403once','locators':'Results p944; Fig1B-I','evidence':'twoindividualFKF1singleKOgeneexperiments; germination-to-pollenshedding andsilk','ID_basis':'primaryexplicitd007445/d053091 + strictv5','limit':'germinationstart differsfromsowing; samepaper not2independentstudies'},
+{'DOI':'10.1111/nph.16772','URL':'https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.16772','read':'publisherfulltext','locators':'Methods traitmeasurement andmutantvalidation; Fig2g; Fig6','evidence':'maizeDLF1 Mu7; individualMADS4 andMADS67CRISPR; DTAfromsowing tohalfcentralspikepollen','ID_basis':'DLF1primaryexplicitv4; MADS4uniqueofficialalias+strictmap; MADS67ambiguousretained','limit':'MADS67notassignedtoonev5fromname; noforcedmapping'},
+{'DOI':'10.1073/pnas.1310949110','URL':'https://doi.org/10.1073/pnas.1310949110','read':'priorlocalcurationreused, no newdownload','locators':'priorCCT10audit andFig3','evidence':'preexistingauxiliaryCCT10maizefloweringexperiment','ID_basis':'priorofficialstrictreverse','limit':'networkabsent; notcountednew'}]
+(O/'references/primary_source_review_receipts.json').write_text(json.dumps({'date':'2026-11-26','single_assistant_source_review':True,'sources':sources,'MaizeGDB_live_access':'fourgene-recordURLs wereblocked/cachemiss once; no repeatattempt; used frozenlocalofficialsnapshot, not claimed live verification','MaizeGDB_live_search_secondary':'officialnew_genes page search confirmedDLF1 IDs; bulksearch noisynotused toassignlabels','no_large_database_download':True,'bounded_search_selection':'fixed8genes selected for evidence before scores; no rank-based selection'},ensure_ascii=False,indent=2),encoding='utf-8')
+print('LEAKAGE_SCOPE_UPDATED_ONLY', [r['symbol'] for r in leak if r['current_explicit_timing_GO_ids']!='NA'])

@@ -1,0 +1,4 @@
+reference,ties,spearman_with_fusion,median_signed_rank_gain,median_absolute_rank_change
+A1,average ranks for both routes and fusion,0.7666442952091241,-1168.0,2234.0
+N,average ranks for both routes and fusion,0.652711379731217,-1022.5,3595.0
+NF,average ranks for both routes and fusion,0.41957933191432023,-217.0,5073.0

@@ -1,0 +1,26 @@
+﻿item,value,rows,missing,out_of_probability_range,min,max,meaning,reason
+candidate_rows,15231,,,,,,,
+duplicate_candidate_IDs,0,,,,,,,
+same_candidate_ID_order,True,,,,,,,
+original_feature_count,124,,,,,,,
+per_draw_feature_count,110,,,,,,,
+candidate_training_overlap,0,,,,,,,
+baggingpredresult,,15231,0,0,0.0458333333333333,0.9543333333333331,"mean of20 class1 predict_proba/sigmoid scores, not causal probability",
+lrpredresult,,15231,0,0,2.28101052693987e-124,1.0,"mean of20 class1 predict_proba/sigmoid scores, not causal probability",
+nnpredresult,,15231,0,0,0.0,1.0,"mean of20 class1 predict_proba/sigmoid scores, not causal probability",
+svmpredresult,,15231,0,0,8.464127463872252e-06,0.9374858260519308,"mean of20 class1 predict_proba/sigmoid scores, not causal probability",
+xgbpredresult,,15231,0,0,0.0649121436697896,0.933307307958603,"mean of20 class1 predict_proba/sigmoid scores, not causal probability",
+mapping:strict_reciprocal_one_to_one,12705,,,,,,,
+mapping:multiple_targets,1410,,,,,,,
+mapping:unique_forward_nonreciprocal,491,,,,,,,
+mapping:unmapped,625,,,,,,,
+published_candidate_unique,2651,,,,,,,
+published_candidates_in_15231,2651,,,,,,,
+published_candidates_LR_mean_score,0.8868225791019342,,,,,,,
+author_2651_threshold,NA,,,,,,,not specified by candidate export script; no artificial Top2651 reproduction
+published_rank_correlation,NA,,,,,,,gene membership list has no verified reference ordering
+LR_Top100_published_members,100,,,,,,,membership concordance only; not accuracy; no original threshold inferred
+LR_Top500_published_members,500,,,,,,,membership concordance only; not accuracy; no original threshold inferred
+LR_Top1000_published_members,1000,,,,,,,membership concordance only; not accuracy; no original threshold inferred
+LR_default0.5_gene_count,10645,,,,,,,"diagnostic classifier threshold, not the paper candidate rule"
+LR_default0.5_published_overlap,2651,,,,,,,membership concordance only

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "folds": 92,
+  "unique_trait_gene_pairs": 124,
+  "reconstructed_seed_cache_folds": 92,
+  "rank_records": 1440,
+  "candidate_snapshot_RRF_checks": 4,
+  "competitor_examples": 15,
+  "input_hashes_unchanged": 15,
+  "no_new_embeddings": true,
+  "no_new_prediction_scores": true,
+  "source_code_sha256": "ee123c7ca5828fb403b049b454636e2babbf44fd3ab777d5c796c322f1163878",
+  "summary_refinement_source": "failure_gene_diagnosis.csv; trait_failure_summary.csv",
+  "summary_refinement_sha256": "a4c7880b8af3f6c531262e52ace6d017f1aa063ff96c5f284a8c778a2b0f2c06",
+  "all_folds_semantic_below500_including_missing": {
+    "M0": 120,
+    "M3": 121
+  },
+  "all_folds_network_zero": {
+    "M0": 87,
+    "M3": 65
+  }
+}

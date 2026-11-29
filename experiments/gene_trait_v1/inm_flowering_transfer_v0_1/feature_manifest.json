@@ -1,0 +1,178 @@
+{
+  "genome": "Zm-B73-REFERENCE-NAM-5.0",
+  "n_genes": 44303,
+  "input_sha256": {
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\inm_train.xlsx": "82db4a703c0c25bd2901d510dd25928771c7216c133bee9aaad65297ae0f34bf",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\inm_roster.txt": "49287d342347c92b6b76de2eb6f74eb1a60d370cc2b679f4eb11440b7324cb9e",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\flowering_seed_review.csv": "3a29f52b694d51544039051ecca454cd907b8cba9981fbf59b0a250149304635",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\trait_ranker.py": "6b7939d41b752073bfbfee2ec04c1c96d5e9fc66f9bd75dabde70fa97f19976c",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\seed_evidence.csv": "0f7773a1831277dc5ce2edb45503b605791a308e0220133ee5d9bbba7117e0ed",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\network_builder.py": "c3a3fe2a7de47d4c3acf9b236063191643343113e05e0117d65a678b884f5c77",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\network_rwr.py": "582495dd1ebb0c32cea9618d324824a1eb9747e7a9bd268d43304c932697cd42",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\network_gene_index.csv": "bfc8bf4cdd3214e5d1ff83f71a6019da35f13e3bfe280036f02a42bd168418ea",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\model_config.json": "2721ad266027767b57d5dcf6b83ef422db2daec65fa79d4f136bb19edca4a657",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\network_manifest.json": "3e87faeb23df4ec8b4ad53f1af15d12f52ac2244a573e297fc769b4d0431092b",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\common.py": "2d4eb03a90a3bccee14eab48290ef1f8e0ef4a5cc93d516c32c08ba340f6f46d",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\ppi\\geo_y2h_adjacency.npz": "4980551871051a55f2a5e5d1d4741c9429f9088e26f14de567436b034f6ce0f5",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\expression\\geo_gene_features.parquet": "2b97885d164a633b16836ca056292b2cc7ad3c3ccbc1bbb0caa3c48a3241de0b",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\expression\\walley_gene_features.parquet": "01c9c5cce1e83c0f0c2fe5d385d37e59c2fefb2363c881f5c239d939b64063ae",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\manifests\\feature_manifest.json": "c7c93a6ec7a568fef3afe0b54b93c68ba91666bb64a6007770f555cc4b1a8526",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\metadata\\b73_gene_order.csv": "decd60e45e52d8cb787e13a24a2e7e10a24134a7684c695ef1c5b2a81251fb63",
+    "D:\\cyq\\maizeGene\\experiments\\inm_flowering_reproduction_20261112\\results\\summary.json": "22053649f64f0e9048a692116bc32711fecb977bee4cd08ecc563a4a3b25e924",
+    "D:\\cyq\\maizeGene\\experiments\\inm_flowering_reproduction_20261112\\results\\fold_metrics.csv": "0ac2864ab356c3dff9e7c879399cc14e788aa9e2e3daa1e053df8466e7741772",
+    "D:\\cyq\\maizeGene\\experiments\\inm_flowering_reproduction_20261112\\run_inm_flowering.py": "ab71240fbd9eeec05a110ce01ad8cd17fa55dd38a1e2acc9929e6e35020fc7e3",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_domain.csv": "d21191fe0b20328dc341b9f220fb086f595c678469ee462699939e7de374e5b9",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_protein_domain.csv": "8696e8f5ccb3b5a62b4d10e547c346d8ce128b36ce8756168e7089517a2e18bd",
+    "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet": "b4b424f2f4ec2d5a13bb0afbbb0b551cecc1d245e4a3bcc00f0fb336eda2cee3",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker.py": "e92802bdb6c79464a84e133dadbb501c9a93a5d29862af57819ed1d8e29a1833",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker_config.json": "a665ccc2c3371be938cd577bd9141da956015da0bb84dade898985d11a5a1df3",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\B73v3_to_B73v4_official.tsv": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\B73v4_to_B73v5_official.tsv": "7bd5ed2692235b1eec100022c35fdab17075db58515393c6d32ee53824924cee"
+  },
+  "GEO_Ribo": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE160nnn/GSE160288/suppl/GSE160288_ribo-TPM.txt.gz",
+    "sha256": "aee435841602893c0c2f477ce06f9b87c5bb0292845e00390f995a921ee46b1f",
+    "n_source_rows": 39498,
+    "malformed_source_lines": [],
+    "collision_targets": 1,
+    "n_genes": 27148
+  },
+  "original_author_replay": {
+    "integrative": {
+      "roc_auc": {
+        "mean": 0.8939880952380953,
+        "sd": 0.09411657555778848
+      },
+      "f1": {
+        "mean": 0.8605393381128676,
+        "sd": 0.07558263419904991
+      },
+      "average_precision": {
+        "mean": 0.8763907155454774,
+        "sd": 0.10997032787631773
+      },
+      "repeats": 20,
+      "repeats_with_convergence_warnings": 0,
+      "repeats_with_selected_fit_at_iteration_limit": 0
+    },
+    "interactome": {
+      "roc_auc": {
+        "mean": 0.7515079365079365,
+        "sd": 0.12531818912702616
+      },
+      "f1": {
+        "mean": 0.7219347400965048,
+        "sd": 0.1350061536031546
+      },
+      "average_precision": {
+        "mean": 0.7619865391442773,
+        "sd": 0.15144283627194866
+      },
+      "repeats": 20,
+      "repeats_with_convergence_warnings": 0,
+      "repeats_with_selected_fit_at_iteration_limit": 0
+    },
+    "expression": {
+      "roc_auc": {
+        "mean": 0.9062301587301587,
+        "sd": 0.10313709073214429
+      },
+      "f1": {
+        "mean": 0.8159833303950951,
+        "sd": 0.12924984997216546
+      },
+      "average_precision": {
+        "mean": 0.8982679909926933,
+        "sd": 0.1127470726430808
+      },
+      "repeats": 20,
+      "repeats_with_convergence_warnings": 0,
+      "repeats_with_selected_fit_at_iteration_limit": 0
+    }
+  },
+  "author_comparison": "workbook historical classification only",
+  "variants": {
+    "M3_author_workbook_LR": [
+      "author_distances",
+      "author_static"
+    ],
+    "M4_multimodal_LR": [
+      "y2h_distances",
+      "y2h_nodes",
+      "han_rna",
+      "han_ribo",
+      "walley"
+    ],
+    "M4_network_only_LR": [
+      "y2h_distances",
+      "y2h_nodes"
+    ],
+    "M4_expression_only_LR": [
+      "han_rna",
+      "han_ribo",
+      "walley"
+    ],
+    "M4_Walley_only_LR": [
+      "walley"
+    ]
+  },
+  "search": [
+    [
+      0.1,
+      true
+    ],
+    [
+      0.1,
+      false
+    ],
+    [
+      1.0,
+      true
+    ],
+    [
+      1.0,
+      false
+    ],
+    [
+      10.0,
+      true
+    ],
+    [
+      10.0,
+      false
+    ]
+  ],
+  "seed": 20261112,
+  "scikit_learn": "1.5.1",
+  "landmarks_per_component": 64,
+  "landmarks_exclude_entire_historical_roster": true,
+  "fold_counts": {
+    "stratified_random": 20,
+    "family_proxy_grouped": 5
+  },
+  "author_code": {
+    "commit": "4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb",
+    "predresult.py": "7eba60b414b2e184e81370e2efaea00e4f9d743a1b7b895b6d8c86d28a59d01b",
+    "Training_results_for_different_features.py": "517a79ab6d53d641cbb0d5f4007b736f9d2ff1cfee769cf18cfe66b2afa020ef"
+  },
+  "family_proxy": "union of full-genome ortholog-sharing and PanGene connected components; does not establish independence for all maize homologues",
+  "n_labeled_family_proxies": 56,
+  "max_labeled_per_proxy": 2,
+  "label_evidence_counts": {
+    "historical_control": 30,
+    "historical_positive_evidence_subtype_unresolved": 22,
+    "direct_maize_functional": 9
+  },
+  "source_group_validation": "unavailable: all controls and many positives have only the INM roster source",
+  "M5": "unavailable in existing project environment; omitted as optional",
+  "full_model": {
+    "C": 0.1,
+    "fit_intercept": false,
+    "n_labels": 61,
+    "n_scored": 27149,
+    "n_abstained": 17154,
+    "n_ranked_unlabeled": 27088,
+    "selected_features": 111
+  }
+}

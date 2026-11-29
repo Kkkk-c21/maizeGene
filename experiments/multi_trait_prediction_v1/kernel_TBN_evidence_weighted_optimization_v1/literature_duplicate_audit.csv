@@ -1,0 +1,15 @@
+﻿doi,pmid,title,existing_key,confirmed_duplicate,basis
+10.1016/j.jia.2026.11.018,NA,ZmMORF3 orchestrates mitochondrial RNA editing and kernel development through ZmMORF1/8-PPR module in maize,NA,False,NO_IDENTIFIER_MATCH; title similarity not enough alone
+10.1016/j.cj.2024.12.002,NA,ZmADT2 regulates maize kernel development via the auxin signaling pathway,NA,False,NO_IDENTIFIER_MATCH; title similarity not enough alone
+10.3724/SP.J.1006.2026.63022,NA,干旱胁迫下玉米雄穗结构性状的GWAS及全基因组选择,NA,False,NO_IDENTIFIER_MATCH; title similarity not enough alone
+10.1038/s41477-026-02238-3,41857407,ZmMYB127 controls maize endosperm filling via dual-transcriptional regulation to improve grain yield and quality.,DOI:10.1038/s41477-026-02238-3,True,EXACT_DOI_OR_PMID
+10.1016/j.molp.2021.11.013,34848346,The O2-ZmGRAS11 transcriptional regulatory network orchestrates the coordination of endosperm cell expansion and grain filling in maize.,DOI:10.1016/j.molp.2021.11.013,True,EXACT_DOI_OR_PMID
+10.1093/plcell/koaa008,33751093,The B3 domain-containing transcription factor ZmABI19 coordinates expression of key factors required for maize seed development and grain filling.,DOI:10.1093/plcell/koaa008,True,EXACT_DOI_OR_PMID
+10.1111/nph.71543,42713704,Polycomb protein ZmEMF1a restricts endosperm proliferation and directs differentiation via stage-specific H2Aub1 and H3K27me3 landscapes in maize.,DOI:10.1111/nph.71543,True,EXACT_DOI_OR_PMID
+10.1038/s41467-023-41022-1,37633966,QTG-Miner aids rapid dissection of the genetic base of tassel branch number in maize.,DOI:10.1038/s41467-023-41022-1,True,EXACT_DOI_OR_PMID
+10.1371/journal.pgen.1008764,32330129,"UNBRANCHED3 Expression and Inflorescence Development is Mediated by UNBRANCHED2 and the Distal Enhancer, KRN4, in Maize.",DOI:10.1371/journal.pgen.1008764,True,EXACT_DOI_OR_PMID
+10.3390/ijms23052586,35269730,Genetic Variation in ZmPAT7 Contributes to Tassel Branch Number in Maize.,DOI:10.3390/ijms23052586,True,EXACT_DOI_OR_PMID
+10.1111/pbi.14463,39302972,KRN5b regulates maize kernel row number through mediating phosphoinositol signalling.,DOI:10.1111/pbi.14463,True,EXACT_DOI_OR_PMID
+10.1038/s41477-025-02007-8,40506505,Transcription factor binding divergence drives transcriptional and phenotypic variation in maize.,DOI:10.1038/s41477-025-02007-8,True,EXACT_DOI_OR_PMID
+10.1111/j.1365-313x.2009.03802.x,19154226,Natural variation in maize architecture is mediated by allelic differences at the PINOID co-ortholog barren inflorescence2.,DOI:10.1111/j.1365-313x.2009.03802.x,True,EXACT_DOI_OR_PMID
+10.3389/fpls.2023.1183697,37332723,Genetic mapping and functional analysis of a classical tassel branch number mutant Tp2 in maize.,DOI:10.3389/fpls.2023.1183697,True,EXACT_DOI_OR_PMID

@@ -1,0 +1,12 @@
+{
+  "completed_utc": "2026-11-09T14:08:32.123673+00:00",
+  "outputs_sha256": {
+    "height_heldout_gene_ranks.csv": "6e30f66b36732857a42e6e2bcf6f0c03411ba54e4061fca7e7ec0793e163ee12",
+    "height_model_report.md": "74ae21d3cce936e9f6170a861bf1fa4afd1a7f9d1253de81466658aaef3ba50f",
+    "height_novel_candidates.csv": "e76fbdb7c9446c96c3a8ee3fe7d90168c64bff6f52a7149367e871efcc6dfa78",
+    "height_predictions_all_genes.csv": "2842c80d38977c15a14a78ac599e86abd577b2a3a4e05040fa873d2c336d3f89",
+    "height_validation_metrics.csv": "6b490ae6842bb4872e173c59a308778ef2250eed3ecfae7af7df16db9b6eb520"
+  },
+  "prediction_sha256": "0b66e233d50f8c03af824476c8402c1be39a42ccfac0e9f8501e7bd87229ed73",
+  "sealed_labels_sha256": "706704cab72e23d22988b7a01351060a7b8a0fb67c6e95a61adc0af9298c2722"
+}

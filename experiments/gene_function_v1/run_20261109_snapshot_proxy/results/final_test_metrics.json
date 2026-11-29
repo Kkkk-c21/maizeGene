@@ -1,0 +1,1813 @@
+{
+  "target_tier": "snapshot_proxy",
+  "primary": "fusion",
+  "evaluation_protocol": {
+    "gene_to_GO": "Macro recall over held-out genes with positives in each branch. Denominator includes positives absent from the training vocabulary.",
+    "GO_to_gene": "Macro recall over training vocabulary terms with held-out positives. All held-out genes are the candidate pool, including genes without a branch label.",
+    "ties": "GO IDs or B73 gene IDs in ascending order; positive KNN scores alone receive ranks.",
+    "first_positive": "Median first known-positive rank over terms with a ranked positive; report miss count.",
+    "intervals": "Percentile bootstrap across genes or GO terms, 500 resamples, conditional on frozen split.",
+    "baselines": "Uniform random on full candidate sets; training GO frequency for gene-to-GO only."
+  },
+  "test_genes": 1116,
+  "test_positive_pairs": 2138,
+  "test_feature_coverage": {
+    "has_domain": 0.921146953405018,
+    "has_ortholog": 0.8261648745519713,
+    "has_pan": 0.8933691756272402
+  },
+  "test_no_feature_fraction": 0.008064516129032258,
+  "branches": {
+    "BP": {
+      "labeled_feature_coverage": {
+        "has_domain": 0.8934624697336562,
+        "has_ortholog": 0.7796610169491526,
+        "has_pan": 0.8305084745762712
+      },
+      "models": {
+        "random": {
+          "candidate_genes": 1116,
+          "labeled_genes": 413,
+          "known_positive_pairs": 604,
+          "observed_terms": 280,
+          "evaluable_terms": 207,
+          "out_of_training_vocab_terms": 73,
+          "scored_genes": 1116,
+          "unscored_fraction": 0.0,
+          "labeled_unscored_fraction": 0.0,
+          "known_label_vocab_coverage": {
+            "estimate": 0.8737691686844229,
+            "ci95": [
+              0.8441000807102503,
+              0.9016323648103309
+            ],
+            "n": 413
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.8737691686844229,
+            "ci95": [
+              0.8441000807102503,
+              0.9016323648103309
+            ],
+            "n": 413
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.00847457627118644,
+              "ci95": [
+                0.0012106537530266344,
+                0.01694915254237288
+              ],
+              "n": 413
+            },
+            "recall_at_10": {
+              "estimate": 0.019249394673123487,
+              "ci95": [
+                0.00774818401937046,
+                0.032814769975786924
+              ],
+              "n": 413
+            },
+            "recall_at_20": {
+              "estimate": 0.032041969330104926,
+              "ci95": [
+                0.015443906376109765,
+                0.0494774011299435
+              ],
+              "n": 413
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.004853922245226593,
+              "ci95": [
+                0.0003450655624568668,
+                0.011711525189786059
+              ],
+              "n": 207
+            },
+            "recall_at_50": {
+              "estimate": 0.04077716432788897,
+              "ci95": [
+                0.021038168085269537,
+                0.06493937389770722
+              ],
+              "n": 207
+            },
+            "recall_at_100": {
+              "estimate": 0.08600968274881318,
+              "ci95": [
+                0.05428203707189215,
+                0.12000583387358749
+              ],
+              "n": 207
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 359.0,
+            "ci95": [
+              302.0,
+              450.0
+            ],
+            "n": 207
+          },
+          "terms_with_no_ranked_positive": 0
+        },
+        "frequency": {
+          "candidate_genes": 1116,
+          "labeled_genes": 413,
+          "known_positive_pairs": 604,
+          "observed_terms": 280,
+          "evaluable_terms": 207,
+          "out_of_training_vocab_terms": 73,
+          "scored_genes": 1116,
+          "unscored_fraction": 0.0,
+          "labeled_unscored_fraction": 0.0,
+          "known_label_vocab_coverage": {
+            "estimate": 0.8737691686844229,
+            "ci95": [
+              0.8441000807102503,
+              0.9016323648103309
+            ],
+            "n": 413
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.8737691686844229,
+            "ci95": [
+              0.8441000807102503,
+              0.9016323648103309
+            ],
+            "n": 413
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.17480110688343137,
+              "ci95": [
+                0.14505520004612013,
+                0.2097101637265075
+              ],
+              "n": 413
+            },
+            "recall_at_10": {
+              "estimate": 0.2503516660901649,
+              "ci95": [
+                0.2138707771244091,
+                0.2893502824858757
+              ],
+              "n": 413
+            },
+            "recall_at_20": {
+              "estimate": 0.3934912948230139,
+              "ci95": [
+                0.34710970829009574,
+                0.43581214689265535
+              ],
+              "n": 413
+            }
+          },
+          "GO_to_gene": null,
+          "first_positive_rank_median": {
+            "estimate": null,
+            "ci95": null,
+            "n": 0
+          },
+          "terms_with_no_ranked_positive": null
+        },
+        "fusion": {
+          "candidate_genes": 1116,
+          "labeled_genes": 413,
+          "known_positive_pairs": 604,
+          "observed_terms": 280,
+          "evaluable_terms": 207,
+          "out_of_training_vocab_terms": 73,
+          "scored_genes": 1090,
+          "unscored_fraction": 0.023297491039426577,
+          "labeled_unscored_fraction": 0.02421307506053272,
+          "known_label_vocab_coverage": {
+            "estimate": 0.8737691686844229,
+            "ci95": [
+              0.8441000807102503,
+              0.9016323648103309
+            ],
+            "n": 413
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.5862792574656981,
+            "ci95": [
+              0.543112389023406,
+              0.6323496771589993
+            ],
+            "n": 413
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.38446327683615816,
+              "ci95": [
+                0.3404782082324455,
+                0.4292403147699758
+              ],
+              "n": 413
+            },
+            "recall_at_10": {
+              "estimate": 0.4134843768015681,
+              "ci95": [
+                0.36885895883777237,
+                0.4583481782543526
+              ],
+              "n": 413
+            },
+            "recall_at_20": {
+              "estimate": 0.49176755447941894,
+              "ci95": [
+                0.44493341404358355,
+                0.5351977401129944
+              ],
+              "n": 413
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.394657962731279,
+              "ci95": [
+                0.3362016123972646,
+                0.4599336404888408
+              ],
+              "n": 207
+            },
+            "recall_at_50": {
+              "estimate": 0.4356387834009317,
+              "ci95": [
+                0.3795786917094462,
+                0.49900237763089417
+              ],
+              "n": 207
+            },
+            "recall_at_100": {
+              "estimate": 0.46371223500379516,
+              "ci95": [
+                0.40597333630421867,
+                0.5272267931107445
+              ],
+              "n": 207
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 1.0,
+            "ci95": [
+              1.0,
+              2.0
+            ],
+            "n": 139
+          },
+          "terms_with_no_ranked_positive": 68
+        },
+        "domain": {
+          "candidate_genes": 1116,
+          "labeled_genes": 413,
+          "known_positive_pairs": 604,
+          "observed_terms": 280,
+          "evaluable_terms": 207,
+          "out_of_training_vocab_terms": 73,
+          "scored_genes": 712,
+          "unscored_fraction": 0.36200716845878134,
+          "labeled_unscored_fraction": 0.2905569007263923,
+          "known_label_vocab_coverage": {
+            "estimate": 0.8737691686844229,
+            "ci95": [
+              0.8441000807102503,
+              0.9016323648103309
+            ],
+            "n": 413
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.5667473769168684,
+            "ci95": [
+              0.5175292574656982,
+              0.6098708635996771
+            ],
+            "n": 413
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.5585149313962874,
+              "ci95": [
+                0.5113337368845843,
+                0.6018462469733656
+              ],
+              "n": 413
+            },
+            "recall_at_10": {
+              "estimate": 0.5655367231638417,
+              "ci95": [
+                0.516866424535916,
+                0.6087661420500403
+              ],
+              "n": 413
+            },
+            "recall_at_20": {
+              "estimate": 0.5667473769168684,
+              "ci95": [
+                0.5175292574656982,
+                0.6098708635996771
+              ],
+              "n": 413
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.4781546947574228,
+              "ci95": [
+                0.41704243342777014,
+                0.5431010263496411
+              ],
+              "n": 207
+            },
+            "recall_at_50": {
+              "estimate": 0.5147571911212149,
+              "ci95": [
+                0.45878627417150436,
+                0.5799177960234013
+              ],
+              "n": 207
+            },
+            "recall_at_100": {
+              "estimate": 0.5195525875406523,
+              "ci95": [
+                0.46254605384827036,
+                0.5865986515379099
+              ],
+              "n": 207
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 134
+          },
+          "terms_with_no_ranked_positive": 73
+        },
+        "ortholog_pan": {
+          "candidate_genes": 1116,
+          "labeled_genes": 413,
+          "known_positive_pairs": 604,
+          "observed_terms": 280,
+          "evaluable_terms": 207,
+          "out_of_training_vocab_terms": 73,
+          "scored_genes": 1066,
+          "unscored_fraction": 0.04480286738351258,
+          "labeled_unscored_fraction": 0.06295399515738498,
+          "known_label_vocab_coverage": {
+            "estimate": 0.8737691686844229,
+            "ci95": [
+              0.8441000807102503,
+              0.9016323648103309
+            ],
+            "n": 413
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.43018563357546413,
+            "ci95": [
+              0.3851856335754641,
+              0.4782798627925747
+            ],
+            "n": 413
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.14047619047619048,
+              "ci95": [
+                0.10926755447941888,
+                0.17026230831315575
+              ],
+              "n": 413
+            },
+            "recall_at_10": {
+              "estimate": 0.220344748068719,
+              "ci95": [
+                0.17855600714862216,
+                0.2550559206733541
+              ],
+              "n": 413
+            },
+            "recall_at_20": {
+              "estimate": 0.2804277643260694,
+              "ci95": [
+                0.23945924132364813,
+                0.32183414043583536
+              ],
+              "n": 413
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.1037544486393591,
+              "ci95": [
+                0.06910450412048878,
+                0.14087851324104517
+              ],
+              "n": 207
+            },
+            "recall_at_50": {
+              "estimate": 0.13377420943490848,
+              "ci95": [
+                0.09419837405024958,
+                0.1746475779595984
+              ],
+              "n": 207
+            },
+            "recall_at_100": {
+              "estimate": 0.17717422058854282,
+              "ci95": [
+                0.13660458792651886,
+                0.22076540508605727
+              ],
+              "n": 207
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 13.0,
+            "ci95": [
+              6.0,
+              69.0
+            ],
+            "n": 83
+          },
+          "terms_with_no_ranked_positive": 124
+        },
+        "ortholog": {
+          "candidate_genes": 1116,
+          "labeled_genes": 413,
+          "known_positive_pairs": 604,
+          "observed_terms": 280,
+          "evaluable_terms": 207,
+          "out_of_training_vocab_terms": 73,
+          "scored_genes": 922,
+          "unscored_fraction": 0.1738351254480287,
+          "labeled_unscored_fraction": 0.22033898305084743,
+          "known_label_vocab_coverage": {
+            "estimate": 0.8737691686844229,
+            "ci95": [
+              0.8441000807102503,
+              0.9016323648103309
+            ],
+            "n": 413
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.38910411622276025,
+            "ci95": [
+              0.347134786117837,
+              0.4276271186440678
+            ],
+            "n": 413
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.18054882970137207,
+              "ci95": [
+                0.14473970944309925,
+                0.2151775625504439
+              ],
+              "n": 413
+            },
+            "recall_at_10": {
+              "estimate": 0.2583996310388562,
+              "ci95": [
+                0.21885535570160264,
+                0.29576818863138477
+              ],
+              "n": 413
+            },
+            "recall_at_20": {
+              "estimate": 0.33688458434221147,
+              "ci95": [
+                0.2883535108958838,
+                0.3786622276029056
+              ],
+              "n": 413
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.11406030425638268,
+              "ci95": [
+                0.0772293342018406,
+                0.15076345909466113
+              ],
+              "n": 207
+            },
+            "recall_at_50": {
+              "estimate": 0.1729754000853745,
+              "ci95": [
+                0.12846990692046106,
+                0.22031547818951908
+              ],
+              "n": 207
+            },
+            "recall_at_100": {
+              "estimate": 0.21367588317716196,
+              "ci95": [
+                0.16315550513866794,
+                0.26129228642122926
+              ],
+              "n": 207
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 14.0,
+            "ci95": [
+              9.0,
+              34.0
+            ],
+            "n": 81
+          },
+          "terms_with_no_ranked_positive": 126
+        },
+        "pan": {
+          "candidate_genes": 1116,
+          "labeled_genes": 413,
+          "known_positive_pairs": 604,
+          "observed_terms": 280,
+          "evaluable_terms": 207,
+          "out_of_training_vocab_terms": 73,
+          "scored_genes": 997,
+          "unscored_fraction": 0.10663082437275984,
+          "labeled_unscored_fraction": 0.1694915254237288,
+          "known_label_vocab_coverage": {
+            "estimate": 0.8737691686844229,
+            "ci95": [
+              0.8441000807102503,
+              0.9016323648103309
+            ],
+            "n": 413
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.33627925746569814,
+            "ci95": [
+              0.2950474172719935,
+              0.38448345439870857
+            ],
+            "n": 413
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.05916061339790153,
+              "ci95": [
+                0.03966606133979015,
+                0.08013418079096044
+              ],
+              "n": 413
+            },
+            "recall_at_10": {
+              "estimate": 0.08216303470540759,
+              "ci95": [
+                0.057803672316384176,
+                0.11017352703793382
+              ],
+              "n": 413
+            },
+            "recall_at_20": {
+              "estimate": 0.10476190476190476,
+              "ci95": [
+                0.07679580306698951,
+                0.13395278450363196
+              ],
+              "n": 413
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.012338010888735526,
+              "ci95": [
+                0.003596062418526187,
+                0.024482497507859812
+              ],
+              "n": 207
+            },
+            "recall_at_50": {
+              "estimate": 0.0427139908810838,
+              "ci95": [
+                0.022556726687161473,
+                0.06563912221307788
+              ],
+              "n": 207
+            },
+            "recall_at_100": {
+              "estimate": 0.06526036560137156,
+              "ci95": [
+                0.04098745902987165,
+                0.0913281723170896
+              ],
+              "n": 207
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 90.0,
+            "ci95": [
+              53.0,
+              129.0
+            ],
+            "n": 60
+          },
+          "terms_with_no_ranked_positive": 147
+        }
+      }
+    },
+    "MF": {
+      "labeled_feature_coverage": {
+        "has_domain": 0.929845422116528,
+        "has_ortholog": 0.8109393579072532,
+        "has_pan": 0.8846611177170036
+      },
+      "models": {
+        "random": {
+          "candidate_genes": 1116,
+          "labeled_genes": 841,
+          "known_positive_pairs": 1152,
+          "observed_terms": 277,
+          "evaluable_terms": 212,
+          "out_of_training_vocab_terms": 65,
+          "scored_genes": 1116,
+          "unscored_fraction": 0.0,
+          "labeled_unscored_fraction": 0.0,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9447945567446163,
+            "ci95": [
+              0.9311808032765226,
+              0.9593273550006605
+            ],
+            "n": 841
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.9447945567446163,
+            "ci95": [
+              0.9311808032765226,
+              0.9593273550006605
+            ],
+            "n": 841
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.009083102127097372,
+              "ci95": [
+                0.004290527150217994,
+                0.014981338353811597
+              ],
+              "n": 841
+            },
+            "recall_at_10": {
+              "estimate": 0.020062095389087063,
+              "ci95": [
+                0.012074250231206235,
+                0.02946211520676442
+              ],
+              "n": 841
+            },
+            "recall_at_20": {
+              "estimate": 0.03472717664156427,
+              "ci95": [
+                0.02319758224336108,
+                0.04612382745408904
+              ],
+              "n": 841
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.005773671092304506,
+              "ci95": [
+                0.0017329547955685237,
+                0.01130106051854704
+              ],
+              "n": 212
+            },
+            "recall_at_50": {
+              "estimate": 0.036780364392949176,
+              "ci95": [
+                0.01968434275623415,
+                0.05783258420443448
+              ],
+              "n": 212
+            },
+            "recall_at_100": {
+              "estimate": 0.07121673005328508,
+              "ci95": [
+                0.04674915466494506,
+                0.10080552047347534
+              ],
+              "n": 212
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 278.0,
+            "ci95": [
+              236.0,
+              380.5
+            ],
+            "n": 212
+          },
+          "terms_with_no_ranked_positive": 0
+        },
+        "frequency": {
+          "candidate_genes": 1116,
+          "labeled_genes": 841,
+          "known_positive_pairs": 1152,
+          "observed_terms": 277,
+          "evaluable_terms": 212,
+          "out_of_training_vocab_terms": 65,
+          "scored_genes": 1116,
+          "unscored_fraction": 0.0,
+          "labeled_unscored_fraction": 0.0,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9447945567446163,
+            "ci95": [
+              0.9311808032765226,
+              0.9593273550006605
+            ],
+            "n": 841
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.9447945567446163,
+            "ci95": [
+              0.9311808032765226,
+              0.9593273550006605
+            ],
+            "n": 841
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.4226412245437215,
+              "ci95": [
+                0.39111578242077644,
+                0.45642177679633084
+              ],
+              "n": 841
+            },
+            "recall_at_10": {
+              "estimate": 0.5039729724628654,
+              "ci95": [
+                0.47370640110978995,
+                0.5341612168053904
+              ],
+              "n": 841
+            },
+            "recall_at_20": {
+              "estimate": 0.5922682747296303,
+              "ci95": [
+                0.5597594275522337,
+                0.6221398844912519
+              ],
+              "n": 841
+            }
+          },
+          "GO_to_gene": null,
+          "first_positive_rank_median": {
+            "estimate": null,
+            "ci95": null,
+            "n": 0
+          },
+          "terms_with_no_ranked_positive": null
+        },
+        "fusion": {
+          "candidate_genes": 1116,
+          "labeled_genes": 841,
+          "known_positive_pairs": 1152,
+          "observed_terms": 277,
+          "evaluable_terms": 212,
+          "out_of_training_vocab_terms": 65,
+          "scored_genes": 1099,
+          "unscored_fraction": 0.015232974910394215,
+          "labeled_unscored_fraction": 0.014268727705113005,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9447945567446163,
+            "ci95": [
+              0.9311808032765226,
+              0.9593273550006605
+            ],
+            "n": 841
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.7581611082800144,
+            "ci95": [
+              0.7308355982107468,
+              0.7873263593982976
+            ],
+            "n": 841
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.5828171300228375,
+              "ci95": [
+                0.5475852631976295,
+                0.6123353009455863
+              ],
+              "n": 841
+            },
+            "recall_at_10": {
+              "estimate": 0.6209973010210823,
+              "ci95": [
+                0.5862730734386501,
+                0.65001226808599
+              ],
+              "n": 841
+            },
+            "recall_at_20": {
+              "estimate": 0.6875846969782758,
+              "ci95": [
+                0.652264098861899,
+                0.7152349810316516
+              ],
+              "n": 841
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.41623363352040077,
+              "ci95": [
+                0.3598480003873376,
+                0.4724891779369807
+              ],
+              "n": 212
+            },
+            "recall_at_50": {
+              "estimate": 0.47601163566676447,
+              "ci95": [
+                0.41796102521526757,
+                0.5315682072681736
+              ],
+              "n": 212
+            },
+            "recall_at_100": {
+              "estimate": 0.5082854837668295,
+              "ci95": [
+                0.454479246375659,
+                0.5627679216043477
+              ],
+              "n": 212
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 153
+          },
+          "terms_with_no_ranked_positive": 59
+        },
+        "domain": {
+          "candidate_genes": 1116,
+          "labeled_genes": 841,
+          "known_positive_pairs": 1152,
+          "observed_terms": 277,
+          "evaluable_terms": 212,
+          "out_of_training_vocab_terms": 65,
+          "scored_genes": 832,
+          "unscored_fraction": 0.2544802867383512,
+          "labeled_unscored_fraction": 0.16171224732461353,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9447945567446163,
+            "ci95": [
+              0.9311808032765226,
+              0.9593273550006605
+            ],
+            "n": 841
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.7536653266141969,
+            "ci95": [
+              0.7264952909423777,
+              0.7820384604495781
+            ],
+            "n": 841
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.7392578751675066,
+              "ci95": [
+                0.7110787894230225,
+                0.7685983947681331
+              ],
+              "n": 841
+            },
+            "recall_at_10": {
+              "estimate": 0.7514457467489573,
+              "ci95": [
+                0.723752878281713,
+                0.7791721637128891
+              ],
+              "n": 841
+            },
+            "recall_at_20": {
+              "estimate": 0.7536653266141969,
+              "ci95": [
+                0.7264952909423777,
+                0.7820384604495781
+              ],
+              "n": 841
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.5279022943352459,
+              "ci95": [
+                0.4708739094887433,
+                0.5869050396855316
+              ],
+              "n": 212
+            },
+            "recall_at_50": {
+              "estimate": 0.5883386132361811,
+              "ci95": [
+                0.5337657249220026,
+                0.6476328563424235
+              ],
+              "n": 212
+            },
+            "recall_at_100": {
+              "estimate": 0.5929448955011476,
+              "ci95": [
+                0.5379075720940845,
+                0.6514029918444993
+              ],
+              "n": 212
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 155
+          },
+          "terms_with_no_ranked_positive": 57
+        },
+        "ortholog_pan": {
+          "candidate_genes": 1116,
+          "labeled_genes": 841,
+          "known_positive_pairs": 1152,
+          "observed_terms": 277,
+          "evaluable_terms": 212,
+          "out_of_training_vocab_terms": 65,
+          "scored_genes": 1066,
+          "unscored_fraction": 0.04480286738351258,
+          "labeled_unscored_fraction": 0.05231866825208087,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9447945567446163,
+            "ci95": [
+              0.9311808032765226,
+              0.9593273550006605
+            ],
+            "n": 841
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.5350725704471245,
+            "ci95": [
+              0.5043700809693675,
+              0.5687540343128928
+            ],
+            "n": 841
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.3230243663061737,
+              "ci95": [
+                0.2931946331842289,
+                0.3540049166713851
+              ],
+              "n": 841
+            },
+            "recall_at_10": {
+              "estimate": 0.3603655889624974,
+              "ci95": [
+                0.32818373346167634,
+                0.39123275390219503
+              ],
+              "n": 841
+            },
+            "recall_at_20": {
+              "estimate": 0.4393786686295604,
+              "ci95": [
+                0.4060226629296189,
+                0.47335796387520523
+              ],
+              "n": 841
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.03983791338188908,
+              "ci95": [
+                0.020502189955869155,
+                0.06018412859916121
+              ],
+              "n": 212
+            },
+            "recall_at_50": {
+              "estimate": 0.07985777188111749,
+              "ci95": [
+                0.05183565665672641,
+                0.10603788993568211
+              ],
+              "n": 212
+            },
+            "recall_at_100": {
+              "estimate": 0.10985782848031725,
+              "ci95": [
+                0.07664381248705192,
+                0.1393339629089728
+              ],
+              "n": 212
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 19.0,
+            "ci95": [
+              12.0,
+              37.0
+            ],
+            "n": 69
+          },
+          "terms_with_no_ranked_positive": 143
+        },
+        "ortholog": {
+          "candidate_genes": 1116,
+          "labeled_genes": 841,
+          "known_positive_pairs": 1152,
+          "observed_terms": 277,
+          "evaluable_terms": 212,
+          "out_of_training_vocab_terms": 65,
+          "scored_genes": 922,
+          "unscored_fraction": 0.1738351254480287,
+          "labeled_unscored_fraction": 0.18906064209274676,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9447945567446163,
+            "ci95": [
+              0.9311808032765226,
+              0.9593273550006605
+            ],
+            "n": 841
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.5455731083555103,
+            "ci95": [
+              0.5109417879319782,
+              0.5797310693996187
+            ],
+            "n": 841
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.3779193326161222,
+              "ci95": [
+                0.34664566936564556,
+                0.40983348432516087
+              ],
+              "n": 841
+            },
+            "recall_at_10": {
+              "estimate": 0.44891097144367065,
+              "ci95": [
+                0.41630565464394237,
+                0.4791329058377215
+              ],
+              "n": 841
+            },
+            "recall_at_20": {
+              "estimate": 0.5091170752883001,
+              "ci95": [
+                0.4742426344299115,
+                0.5435779400939924
+              ],
+              "n": 841
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.08279347266686345,
+              "ci95": [
+                0.0487301850842737,
+                0.11539632906099342
+              ],
+              "n": 212
+            },
+            "recall_at_50": {
+              "estimate": 0.144488205450206,
+              "ci95": [
+                0.10607205592753789,
+                0.18230774537704994
+              ],
+              "n": 212
+            },
+            "recall_at_100": {
+              "estimate": 0.1763037396583492,
+              "ci95": [
+                0.13948738897202595,
+                0.21823143977933485
+              ],
+              "n": 212
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 18.0,
+            "ci95": [
+              8.0,
+              33.0
+            ],
+            "n": 85
+          },
+          "terms_with_no_ranked_positive": 127
+        },
+        "pan": {
+          "candidate_genes": 1116,
+          "labeled_genes": 841,
+          "known_positive_pairs": 1152,
+          "observed_terms": 277,
+          "evaluable_terms": 212,
+          "out_of_training_vocab_terms": 65,
+          "scored_genes": 997,
+          "unscored_fraction": 0.10663082437275984,
+          "labeled_unscored_fraction": 0.11533888228299638,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9447945567446163,
+            "ci95": [
+              0.9311808032765226,
+              0.9593273550006605
+            ],
+            "n": 841
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.5508663156106676,
+            "ci95": [
+              0.5175052375290187,
+              0.5821442726912406
+            ],
+            "n": 841
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.30916709133118164,
+              "ci95": [
+                0.27714568823962404,
+                0.3387277051129607
+              ],
+              "n": 841
+            },
+            "recall_at_10": {
+              "estimate": 0.3741690730989185,
+              "ci95": [
+                0.3405820027178529,
+                0.40320444765302077
+              ],
+              "n": 841
+            },
+            "recall_at_20": {
+              "estimate": 0.45334069418492723,
+              "ci95": [
+                0.42051157918577653,
+                0.4865185295283393
+              ],
+              "n": 841
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.0008290456952235539,
+              "ci95": [
+                6.811525100469996e-05,
+                0.001964024200375607
+              ],
+              "n": 212
+            },
+            "recall_at_50": {
+              "estimate": 0.04265965573749264,
+              "ci95": [
+                0.023190141695455024,
+                0.0649511725517064
+              ],
+              "n": 212
+            },
+            "recall_at_100": {
+              "estimate": 0.05153875618697549,
+              "ci95": [
+                0.03097617031963661,
+                0.07480706207994443
+              ],
+              "n": 212
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 80.0,
+            "ci95": [
+              31.0,
+              132.0
+            ],
+            "n": 57
+          },
+          "terms_with_no_ranked_positive": 155
+        }
+      }
+    },
+    "CC": {
+      "labeled_feature_coverage": {
+        "has_domain": 0.8,
+        "has_ortholog": 0.7071428571428572,
+        "has_pan": 0.825
+      },
+      "models": {
+        "random": {
+          "candidate_genes": 1116,
+          "labeled_genes": 280,
+          "known_positive_pairs": 382,
+          "observed_terms": 117,
+          "evaluable_terms": 92,
+          "out_of_training_vocab_terms": 25,
+          "scored_genes": 1116,
+          "unscored_fraction": 0.0,
+          "labeled_unscored_fraction": 0.0,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9404761904761906,
+            "ci95": [
+              0.9113095238095239,
+              0.9628125
+            ],
+            "n": 280
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.9404761904761906,
+            "ci95": [
+              0.9113095238095239,
+              0.9628125
+            ],
+            "n": 280
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.015476190476190475,
+              "ci95": [
+                0.0035714285714285713,
+                0.03007440476190475
+              ],
+              "n": 280
+            },
+            "recall_at_10": {
+              "estimate": 0.044047619047619044,
+              "ci95": [
+                0.025,
+                0.06816964285714283
+              ],
+              "n": 280
+            },
+            "recall_at_20": {
+              "estimate": 0.06636904761904762,
+              "ci95": [
+                0.044047619047619044,
+                0.09943452380952378
+              ],
+              "n": 280
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.020177411294352823,
+              "ci95": [
+                0.001155672163918041,
+                0.047482508745627185
+              ],
+              "n": 92
+            },
+            "recall_at_50": {
+              "estimate": 0.06626013916118864,
+              "ci95": [
+                0.028837924787606193,
+                0.10807438828662591
+              ],
+              "n": 92
+            },
+            "recall_at_100": {
+              "estimate": 0.08492788861979265,
+              "ci95": [
+                0.045615713777726524,
+                0.12804749468214613
+              ],
+              "n": 92
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 269.0,
+            "ci95": [
+              212.0,
+              392.04999999999995
+            ],
+            "n": 92
+          },
+          "terms_with_no_ranked_positive": 0
+        },
+        "frequency": {
+          "candidate_genes": 1116,
+          "labeled_genes": 280,
+          "known_positive_pairs": 382,
+          "observed_terms": 117,
+          "evaluable_terms": 92,
+          "out_of_training_vocab_terms": 25,
+          "scored_genes": 1116,
+          "unscored_fraction": 0.0,
+          "labeled_unscored_fraction": 0.0,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9404761904761906,
+            "ci95": [
+              0.9113095238095239,
+              0.9628125
+            ],
+            "n": 280
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.9404761904761906,
+            "ci95": [
+              0.9113095238095239,
+              0.9628125
+            ],
+            "n": 280
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.4379166666666666,
+              "ci95": [
+                0.38329910714285714,
+                0.49447321428571434
+              ],
+              "n": 280
+            },
+            "recall_at_10": {
+              "estimate": 0.5608333333333332,
+              "ci95": [
+                0.5035684523809525,
+                0.6144419642857143
+              ],
+              "n": 280
+            },
+            "recall_at_20": {
+              "estimate": 0.6507142857142857,
+              "ci95": [
+                0.6020520833333334,
+                0.7010491071428571
+              ],
+              "n": 280
+            }
+          },
+          "GO_to_gene": null,
+          "first_positive_rank_median": {
+            "estimate": null,
+            "ci95": null,
+            "n": 0
+          },
+          "terms_with_no_ranked_positive": null
+        },
+        "fusion": {
+          "candidate_genes": 1116,
+          "labeled_genes": 280,
+          "known_positive_pairs": 382,
+          "observed_terms": 117,
+          "evaluable_terms": 92,
+          "out_of_training_vocab_terms": 25,
+          "scored_genes": 1093,
+          "unscored_fraction": 0.020609318996415715,
+          "labeled_unscored_fraction": 0.0357142857142857,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9404761904761906,
+            "ci95": [
+              0.9113095238095239,
+              0.9628125
+            ],
+            "n": 280
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.6733928571428572,
+            "ci95": [
+              0.6183616071428572,
+              0.7285029761904761
+            ],
+            "n": 280
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.46226190476190476,
+              "ci95": [
+                0.41163541666666664,
+                0.5161949404761904
+              ],
+              "n": 280
+            },
+            "recall_at_10": {
+              "estimate": 0.5967857142857143,
+              "ci95": [
+                0.5413005952380953,
+                0.6496324404761905
+              ],
+              "n": 280
+            },
+            "recall_at_20": {
+              "estimate": 0.6274404761904762,
+              "ci95": [
+                0.5706904761904762,
+                0.6796502976190476
+              ],
+              "n": 280
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.20175246365744864,
+              "ci95": [
+                0.13808233057495142,
+                0.27037278363295036
+              ],
+              "n": 92
+            },
+            "recall_at_50": {
+              "estimate": 0.264774267149642,
+              "ci95": [
+                0.19314165906557212,
+                0.334531541047658
+              ],
+              "n": 92
+            },
+            "recall_at_100": {
+              "estimate": 0.3127572358925432,
+              "ci95": [
+                0.23704775289365806,
+                0.38315371433601386
+              ],
+              "n": 92
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 2.0,
+            "ci95": [
+              1.0,
+              9.0
+            ],
+            "n": 50
+          },
+          "terms_with_no_ranked_positive": 42
+        },
+        "domain": {
+          "candidate_genes": 1116,
+          "labeled_genes": 280,
+          "known_positive_pairs": 382,
+          "observed_terms": 117,
+          "evaluable_terms": 92,
+          "out_of_training_vocab_terms": 25,
+          "scored_genes": 620,
+          "unscored_fraction": 0.4444444444444444,
+          "labeled_unscored_fraction": 0.4928571428571429,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9404761904761906,
+            "ci95": [
+              0.9113095238095239,
+              0.9628125
+            ],
+            "n": 280
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.33535714285714285,
+            "ci95": [
+              0.2825505952380952,
+              0.3848363095238095
+            ],
+            "n": 280
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.3236309523809524,
+              "ci95": [
+                0.2747276785714286,
+                0.37598214285714276
+              ],
+              "n": 280
+            },
+            "recall_at_10": {
+              "estimate": 0.33464285714285713,
+              "ci95": [
+                0.2821755952380952,
+                0.3848363095238095
+              ],
+              "n": 280
+            },
+            "recall_at_20": {
+              "estimate": 0.33535714285714285,
+              "ci95": [
+                0.2825505952380952,
+                0.3848363095238095
+              ],
+              "n": 280
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.23170383776643147,
+              "ci95": [
+                0.165514804879029,
+                0.3035787536738623
+              ],
+              "n": 92
+            },
+            "recall_at_50": {
+              "estimate": 0.2704044939942616,
+              "ci95": [
+                0.2051432748988268,
+                0.343531397271207
+              ],
+              "n": 92
+            },
+            "recall_at_100": {
+              "estimate": 0.2727283320752212,
+              "ci95": [
+                0.20749000499750125,
+                0.34425775311644874
+              ],
+              "n": 92
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 1.0,
+            "ci95": [
+              1.0,
+              2.0
+            ],
+            "n": 42
+          },
+          "terms_with_no_ranked_positive": 50
+        },
+        "ortholog_pan": {
+          "candidate_genes": 1116,
+          "labeled_genes": 280,
+          "known_positive_pairs": 382,
+          "observed_terms": 117,
+          "evaluable_terms": 92,
+          "out_of_training_vocab_terms": 25,
+          "scored_genes": 1066,
+          "unscored_fraction": 0.04480286738351258,
+          "labeled_unscored_fraction": 0.08571428571428574,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9404761904761906,
+            "ci95": [
+              0.9113095238095239,
+              0.9628125
+            ],
+            "n": 280
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.5833928571428572,
+            "ci95": [
+              0.5289136904761904,
+              0.6348809523809523
+            ],
+            "n": 280
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.35130952380952385,
+              "ci95": [
+                0.29458482142857145,
+                0.40737053571428566
+              ],
+              "n": 280
+            },
+            "recall_at_10": {
+              "estimate": 0.48267857142857135,
+              "ci95": [
+                0.42335565476190473,
+                0.5390193452380951
+              ],
+              "n": 280
+            },
+            "recall_at_20": {
+              "estimate": 0.5149404761904762,
+              "ci95": [
+                0.4599508928571429,
+                0.5714598214285714
+              ],
+              "n": 280
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.06961883641512577,
+              "ci95": [
+                0.031275312864401134,
+                0.11465413126769947
+              ],
+              "n": 92
+            },
+            "recall_at_50": {
+              "estimate": 0.11821862961293246,
+              "ci95": [
+                0.06646969611420979,
+                0.1758250251877266
+              ],
+              "n": 92
+            },
+            "recall_at_100": {
+              "estimate": 0.15981826248880224,
+              "ci95": [
+                0.10237332819604182,
+                0.22115627209705171
+              ],
+              "n": 92
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 35.5,
+            "ci95": [
+              6.0,
+              81.0
+            ],
+            "n": 36
+          },
+          "terms_with_no_ranked_positive": 56
+        },
+        "ortholog": {
+          "candidate_genes": 1116,
+          "labeled_genes": 280,
+          "known_positive_pairs": 382,
+          "observed_terms": 117,
+          "evaluable_terms": 92,
+          "out_of_training_vocab_terms": 25,
+          "scored_genes": 922,
+          "unscored_fraction": 0.1738351254480287,
+          "labeled_unscored_fraction": 0.2928571428571428,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9404761904761906,
+            "ci95": [
+              0.9113095238095239,
+              0.9628125
+            ],
+            "n": 280
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.4000595238095238,
+            "ci95": [
+              0.3446770833333333,
+              0.4585639880952381
+            ],
+            "n": 280
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.2895238095238095,
+              "ci95": [
+                0.2366860119047619,
+                0.33967857142857144
+              ],
+              "n": 280
+            },
+            "recall_at_10": {
+              "estimate": 0.3631547619047619,
+              "ci95": [
+                0.31206249999999996,
+                0.41813244047619047
+              ],
+              "n": 280
+            },
+            "recall_at_20": {
+              "estimate": 0.39648809523809525,
+              "ci95": [
+                0.3402857142857143,
+                0.4558705357142857
+              ],
+              "n": 280
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.08194860902881893,
+              "ci95": [
+                0.033597003581542564,
+                0.1284612901882392
+              ],
+              "n": 92
+            },
+            "recall_at_50": {
+              "estimate": 0.1355484116915901,
+              "ci95": [
+                0.08110797365740206,
+                0.19896110638590958
+              ],
+              "n": 92
+            },
+            "recall_at_100": {
+              "estimate": 0.14604850473947176,
+              "ci95": [
+                0.0903903908331382,
+                0.20710416936054116
+              ],
+              "n": 92
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 20.0,
+            "ci95": [
+              7.0,
+              35.0
+            ],
+            "n": 31
+          },
+          "terms_with_no_ranked_positive": 61
+        },
+        "pan": {
+          "candidate_genes": 1116,
+          "labeled_genes": 280,
+          "known_positive_pairs": 382,
+          "observed_terms": 117,
+          "evaluable_terms": 92,
+          "out_of_training_vocab_terms": 25,
+          "scored_genes": 997,
+          "unscored_fraction": 0.10663082437275984,
+          "labeled_unscored_fraction": 0.17500000000000004,
+          "known_label_vocab_coverage": {
+            "estimate": 0.9404761904761906,
+            "ci95": [
+              0.9113095238095239,
+              0.9628125
+            ],
+            "n": 280
+          },
+          "known_label_scored_coverage": {
+            "estimate": 0.5110119047619047,
+            "ci95": [
+              0.45280505952380945,
+              0.5641592261904761
+            ],
+            "n": 280
+          },
+          "gene_to_GO": {
+            "recall_at_5": {
+              "estimate": 0.3416666666666667,
+              "ci95": [
+                0.2903199404761905,
+                0.39464285714285713
+              ],
+              "n": 280
+            },
+            "recall_at_10": {
+              "estimate": 0.4232142857142857,
+              "ci95": [
+                0.3697842261904762,
+                0.4773809523809524
+              ],
+              "n": 280
+            },
+            "recall_at_20": {
+              "estimate": 0.469047619047619,
+              "ci95": [
+                0.41290922619047615,
+                0.5247619047619047
+              ],
+              "n": 280
+            }
+          },
+          "GO_to_gene": {
+            "recall_at_10": {
+              "estimate": 0.0024446911159804715,
+              "ci95": [
+                0.0,
+                0.005748327759197325
+              ],
+              "n": 92
+            },
+            "recall_at_50": {
+              "estimate": 0.031009174899729625,
+              "ci95": [
+                0.010112291610604954,
+                0.06133263596567099
+              ],
+              "n": 92
+            },
+            "recall_at_100": {
+              "estimate": 0.06806790369384072,
+              "ci95": [
+                0.034307701190197444,
+                0.11215661764106288
+              ],
+              "n": 92
+            }
+          },
+          "first_positive_rank_median": {
+            "estimate": 66.0,
+            "ci95": [
+              40.0,
+              121.5
+            ],
+            "n": 30
+          },
+          "terms_with_no_ranked_positive": 62
+        }
+      }
+    }
+  }
+}

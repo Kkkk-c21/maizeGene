@@ -1,0 +1,19 @@
+{
+  "corpus_rows": 25289,
+  "unique_ids": 25289,
+  "split_folds": 200,
+  "query_count": 10,
+  "candidate_checks": "training IDs absent; every strict-mapped test v5 ID retained in each fold candidate list",
+  "BM25": "ASCII [a-z]+ tokenizer, frozen stoplist, k1=1.2,b=0.75, binary unique query tokens",
+  "RRF": "equal route weights, k=60; BM25 route contributes zero when its raw score is zero",
+  "outputs": [
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\sequential_optimization_v2\\results\\retrieval_complementarity.csv",
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\sequential_optimization_v2\\results\\retrieval_complementarity_per_round.csv",
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\sequential_optimization_v2\\results\\retrieval_complementarity_positive_ranks.csv"
+  ],
+  "input_sha256": {
+    "corpus": "4a6c0be1563213caaf9bb3b4c3e01864ec62240320da889c18acb7b15968f5af",
+    "query_embeddings": "edb9f4ba2497e03f68994eef53eb6905c1eb29af7f1ec600f9b0644dda5ed752",
+    "splits": "cb0cd238b3408aef6398bdabf322fbc12dd3678e61d18a95fb3593b09d40c75d"
+  }
+}

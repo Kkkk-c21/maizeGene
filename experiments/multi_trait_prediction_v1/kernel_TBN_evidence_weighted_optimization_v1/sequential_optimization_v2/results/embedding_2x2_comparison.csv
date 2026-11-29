@@ -1,0 +1,49 @@
+﻿trait,method,K,rounds,mean_recall,sd_recall,mean_hits,mean_test_denominator,mean_candidate_count,distinct_positive_ids_with_nonzero_expected_hit,positive_id_repeat_records,status,reason
+TBN,A2_cached_baseline,50,100,0.13568434343434344,0.10597108941031425,1.42,10.34,25234.34,10.0,142.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,A2_cached_baseline,100,100,0.18072474747474745,0.11588002057397755,1.89,10.34,25234.34,12.0,189.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,A2_cached_baseline,500,100,0.3161641414141414,0.13882402180105916,3.28,10.34,25234.34,18.0,328.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,A2_cached_baseline,1000,100,0.41188383838383835,0.14043848896472513,4.27,10.34,25234.34,25.0,427.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,E1_baseline_text_MiniLM,50,100,0.0,0.0,0.0,10.34,25234.34,0.0,0.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,E1_baseline_text_MiniLM,100,100,0.0,0.0,0.0,10.34,25234.34,0.0,0.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,E1_baseline_text_MiniLM,500,100,0.015626262626262627,0.03614573098452309,0.16,10.34,25234.34,1.0,16.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,E1_baseline_text_MiniLM,1000,100,0.028919191919191917,0.048190972241655465,0.3,10.34,25234.34,2.0,30.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,E3_structured_text_MiniLM,50,100,0.0,0.0,0.0,10.34,25234.34,0.0,0.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,E3_structured_text_MiniLM,100,100,0.0,0.0,0.0,10.34,25234.34,0.0,0.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,E3_structured_text_MiniLM,500,100,0.04646212121212121,0.060371878774753335,0.48,10.34,25234.34,3.0,48.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,E3_structured_text_MiniLM,1000,100,0.07163131313131313,0.08045623633614539,0.73,10.34,25234.34,4.0,73.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,Random_expectation,50,100,0.0019814268984093527,5.604894418104386e-08,0.020487914522495834,10.34,25234.34,,,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,Random_expectation,100,100,0.003962853796818705,1.1209788836208772e-07,0.04097582904499167,10.34,25234.34,,,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,Random_expectation,500,100,0.019814268984093525,5.604894418105797e-07,0.20487914522495834,10.34,25234.34,,,EVALUATED,conditional known-positive recovery; repeated historical splits
+TBN,Random_expectation,1000,100,0.03962853796818705,1.1209788836211594e-06,0.4097582904499167,10.34,25234.34,,,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,A2_cached_baseline,50,100,0.06566421568627451,0.05073432049751689,1.08,16.38,25242.38,4.0,108.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,A2_cached_baseline,100,100,0.09158823529411764,0.05873742294907451,1.51,16.38,25242.38,5.0,151.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,A2_cached_baseline,500,100,0.16809803921568625,0.07391162724795966,2.77,16.38,25242.38,11.0,277.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,A2_cached_baseline,1000,100,0.20596813725490196,0.07883737458301271,3.39,16.38,25242.38,15.0,339.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,E1_baseline_text_MiniLM,50,100,0.0,0.0,0.0,16.38,25242.38,0.0,0.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,E1_baseline_text_MiniLM,100,100,0.0,0.0,0.0,16.38,25242.38,0.0,0.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,E1_baseline_text_MiniLM,500,100,0.01954656862745098,0.0286841692050973,0.32,16.38,25242.38,1.0,32.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,E1_baseline_text_MiniLM,1000,100,0.01954656862745098,0.0286841692050973,0.32,16.38,25242.38,1.0,32.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,E3_structured_text_MiniLM,50,100,0.0,0.0,0.0,16.38,25242.38,0.0,0.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,E3_structured_text_MiniLM,100,100,0.0,0.0,0.0,16.38,25242.38,0.0,0.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,E3_structured_text_MiniLM,500,100,0.01954656862745098,0.0286841692050973,0.32,16.38,25242.38,1.0,32.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,E3_structured_text_MiniLM,1000,100,0.01954656862745098,0.0286841692050973,0.32,16.38,25242.38,1.0,32.0,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,Random_expectation,50,100,0.001980795790148215,5.4390190785957544e-08,0.03244539772112673,16.38,25242.38,,,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,Random_expectation,100,100,0.00396159158029643,1.0878038157191509e-07,0.06489079544225346,16.38,25242.38,,,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,Random_expectation,500,100,0.01980795790148215,5.439019078599472e-07,0.32445397721126723,16.38,25242.38,,,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,Random_expectation,1000,100,0.0396159158029643,1.0878038157198943e-06,0.6489079544225345,16.38,25242.38,,,EVALUATED,conditional known-positive recovery; repeated historical splits
+kernel,E0_baseline_text_EmbeddingGemma,50,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+kernel,E0_baseline_text_EmbeddingGemma,100,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+kernel,E0_baseline_text_EmbeddingGemma,500,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+kernel,E0_baseline_text_EmbeddingGemma,1000,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+kernel,E2_structured_text_EmbeddingGemma,50,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+kernel,E2_structured_text_EmbeddingGemma,100,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+kernel,E2_structured_text_EmbeddingGemma,500,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+kernel,E2_structured_text_EmbeddingGemma,1000,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+TBN,E0_baseline_text_EmbeddingGemma,50,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+TBN,E0_baseline_text_EmbeddingGemma,100,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+TBN,E0_baseline_text_EmbeddingGemma,500,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+TBN,E0_baseline_text_EmbeddingGemma,1000,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+TBN,E2_structured_text_EmbeddingGemma,50,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+TBN,E2_structured_text_EmbeddingGemma,100,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+TBN,E2_structured_text_EmbeddingGemma,500,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"
+TBN,E2_structured_text_EmbeddingGemma,1000,0,,,,,,,,BLOCKED,"No complete embeddings for corrected 25,289-row evaluation corpus; old partial vectors use incorrect 25,229 scope"

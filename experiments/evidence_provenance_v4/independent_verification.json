@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "input_hash_checks": 78,
+  "annotations": 145484,
+  "admitted_raw": 28409,
+  "admitted_gene_count": 16807,
+  "folds": 174,
+  "raw_score_recomputed": 20,
+  "metric_unique_keys": 12180,
+  "positive_records": 9360,
+  "E5_equals_E1": true,
+  "date_isolation": "NOT_EVALUABLE",
+  "source_scope": "traceable electronic molecular function, no full historical knowledge isolation",
+  "code_sha256": {
+    "encode_v4.py": "130df7456b1bb9f70048ed35c84bfae1cf760c55df34a8f9122c0670cee9f5bc",
+    "evaluate_v4.py": "134369a344cdb85467f26e5d48d13df8d616bd9f077885feb919e9e50805e846",
+    "fetch_v4.py": "525aab58ce76be03b575b6385f86ca04ffaaebe02d65c20256821e13349c178c",
+    "literature_v4.py": "74b68c400c511774d18dd3782e0344ead0bbfb5152d10bb7220df6fa389906cb",
+    "prepare_v4.py": "fcf49e7ff38dcdbbc33f08597e7e03afe7bd7fb7402603d1a56e06c03294898d",
+    "run_remaining_v4.py": "d6c98374493430137ed39c81424320018a3e507bfb5acf76168bd5b98664d130",
+    "verify_report_v4.py": "25fa1bcfad43611aa19d2434e40aabfcd14a78c99f6a44afd4b4bbf6d624daf6"
+  },
+  "existing_GO_graph_sha256_before_and_after": "6dbfd4373561b447019d07f0277822b38e3bb35a0451a0fe37f6b1650db0cc05"
+}

@@ -1,0 +1,7 @@
+# 读取前的字段限制
+
+本目录数据准备已完成，自动语义清理未成功。原始original_reported_qtl有112条非空值，但全是“-”占位符。因此preparation_summary.json的source_QTL_interval_nonblank_rows=112只能理解成原字符串非空计数，不能解释为112个QTL区间。实际确认的QTL区间为0。
+
+plant_height_label_inventory.csv中的reported_QTL_interval是原始字段转存，保留“-”；列名不构成区间证据。SNP坐标不是QTL区间，GWAS候选不是因果基因。后续使用前在新版本明确raw字段与缺失状态。
+
+3个直接功能基因和2个严格网络映射、29个弱GWAS旧训练种子的覆盖结果不受这一报告字段问题影响。本轮没有株高新预测。

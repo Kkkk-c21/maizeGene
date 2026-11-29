@@ -1,0 +1,7 @@
+{
+  "stage": "COMPLETE",
+  "folds": 174,
+  "E0_recomputed": 1440,
+  "metrics": 12180,
+  "groups": "E0,E1,E5,E6 computed; E2,E3,E4 NA"
+}

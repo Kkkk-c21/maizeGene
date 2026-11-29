@@ -1,0 +1,282 @@
+[
+  {
+    "index": 0,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "aleurone_layer_organization",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb020000"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 1,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "aleurone_layer_organization",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb020000"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 2,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "aleurone_layer_organization",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb020000"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 3,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "aleurone_layer_organization",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb020000"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 4,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anther_dehiscence",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb001570"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 5,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anther_dehiscence",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb001570"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 6,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anther_dehiscence",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb001570"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 7,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anther_dehiscence",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb001570"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 8,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anther_development",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb332170"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 9,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anther_development",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb332170"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 10,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anther_development",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb332170"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 11,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anther_development",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb332170"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 12,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anthesis_silking_interval",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb062750"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 13,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anthesis_silking_interval",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb062750"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 14,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anthesis_silking_interval",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb062750"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 15,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "anthesis_silking_interval",
+    "fold": "semantic_only_01",
+    "test": [
+      "Zm00001eb062750"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 16,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "cold_tolerance",
+    "fold": "loo_01",
+    "test": [
+      "Zm00001eb352920"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 17,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "model",
+    "method": "improved_semantic_INM_RRF",
+    "trait": "cold_tolerance",
+    "fold": "loo_01",
+    "test": [
+      "Zm00001eb352920"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 18,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "semantic_S0",
+    "trait": "cold_tolerance",
+    "fold": "loo_01",
+    "test": [
+      "Zm00001eb352920"
+    ],
+    "original_n": 1
+  },
+  {
+    "index": 19,
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "shared_scored",
+    "stage": "model",
+    "method": "improved_semantic_INM_RRF",
+    "trait": "cold_tolerance",
+    "fold": "loo_01",
+    "test": [
+      "Zm00001eb352920"
+    ],
+    "original_n": 1
+  }
+]

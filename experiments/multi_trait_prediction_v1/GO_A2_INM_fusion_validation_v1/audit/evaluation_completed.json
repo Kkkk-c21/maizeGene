@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "folds": 200,
+  "methods": [
+    "A1",
+    "A2",
+    "GO-E",
+    "INM",
+    "A1+INM",
+    "A2+INM"
+  ],
+  "same_candidates_within_every_fold": true,
+  "no_test_seed_network_reference": true,
+  "no_fullseed_table_for_validation": true
+}

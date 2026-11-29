@@ -1,0 +1,40 @@
+[
+  {
+    "path": "D:\\cyq\\1\\plant-kg-audit-baseline-20260812\\PlantKG-data\\maizegdb\\raw\\maize-gamer-v4\\maize.B73.AGPv4.aggregate.gaf.gz",
+    "annotation_rows": 450632,
+    "strict_valid_dates": 0,
+    "invalid_dates": 450632,
+    "valid_date_years": {},
+    "invalid_date_examples": [
+      "20175230",
+      "10202017",
+      "10202017",
+      "10202017",
+      "10202017"
+    ],
+    "evidence_code_counts": {
+      "IEA": 450632
+    },
+    "no_date_format_guessing": true
+  },
+  {
+    "path": "D:\\cyq\\1\\plant-kg-audit-baseline-20260812\\PlantKG-data\\maizegdb\\raw\\maize-gamer\\maize.B73.AGPv3.aggregate.gaf.gz",
+    "annotation_rows": 596068,
+    "strict_valid_dates": 60203,
+    "invalid_dates": 535865,
+    "valid_date_years": {
+      "2017": 60203
+    },
+    "invalid_date_examples": [
+      "3272017",
+      "3272017",
+      "3272017",
+      "3272017",
+      "3272017"
+    ],
+    "evidence_code_counts": {
+      "IEA": 596068
+    },
+    "no_date_format_guessing": true
+  }
+]

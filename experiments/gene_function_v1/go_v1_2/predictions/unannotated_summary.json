@@ -1,0 +1,14 @@
+{
+  "gene_count": 13966,
+  "scored_genes": 954,
+  "no_input_features": 6092,
+  "has_input_but_abstains": 6920,
+  "maximum_active_modality_counts": {
+    "0": 13012,
+    "1": 936,
+    "2": 18
+  },
+  "ranked_pairs": 9439,
+  "multimodal_consensus_pairs": 39,
+  "multimodal_consensus_genes": 17
+}

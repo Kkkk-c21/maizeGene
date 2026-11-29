@@ -1,0 +1,3 @@
+主报告ranking_optimization_report_zh.md。results/method_comparison.csv为两性状25种方法的全部指标；paired_changes*为逐轮配对变化，positive_per_round.csv为逐阳性真实并列名次，positive_rank_changes.csv为相对原M1U融合的变化，network_bias*为网络偏倚，single_route_dilution_diagnosis.csv解释MAX挽救/损失。cache/*all_method_scores.npz保存逐轮完整候选分数，ID索引按GO_A2_INM_fusion_validation_v1/audit/strict_common_identity.csv的v5升序。rankings/*_full_seed/*.csv.gz为25种全种子完整候选排名，严禁反算同批阳性Recall；static_retrieval_all44303.csv为全基因检索。figures/为Recall-K与百分比曲线，默认不替换任何线上模型。
+
+逐轮NPZ索引的交付副本为cache/common_gene_identity_order.csv；全部排名使用真实平均并列，TopK_display仅为固定数量展示。代码版本及依赖见config/runtime_environment.json，唯一类型修复见code/compatibility_fix.diff。

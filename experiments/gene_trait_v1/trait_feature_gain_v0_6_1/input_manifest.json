@@ -1,0 +1,179 @@
+{
+  "config": {
+    "version": "MaizeGene v0.6.1 development experiment",
+    "top_k": [
+      10,
+      20,
+      50,
+      100
+    ],
+    "domain_k": 5,
+    "decimals": 12,
+    "expression": "log2(x+1), standard deviation from fold background, complete seeds' median center, 1/(1+RMS standardized distance)",
+    "height_walley": [
+      "fpkm_median_internode_6_7",
+      "fpkm_median_internode_7_8",
+      "fpkm_median_vegetative_meristem"
+    ],
+    "flowering_walley": [
+      "fpkm_median_vegetative_meristem"
+    ],
+    "height_han": [
+      "tpm_total-15",
+      "tpm_total-18",
+      "tpm_total-19",
+      "tpm_total-20",
+      "tpm_total-21"
+    ],
+    "fusion": "fixed equal mid-percentile average; exact complete coverage only",
+    "random": {
+      "first_seed": 20261111,
+      "replicates": 100,
+      "generator": "numpy.PCG64"
+    },
+    "ties": "score descending, canonical gene ID ascending; full rank interval retained",
+    "height_core": [
+      "H0",
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "height_pairs": [
+      [
+        "H0",
+        "H0b"
+      ],
+      [
+        "H0",
+        "H1"
+      ],
+      [
+        "H0",
+        "H2"
+      ],
+      [
+        "H0",
+        "H3"
+      ],
+      [
+        "H1",
+        "H3"
+      ],
+      [
+        "H2",
+        "H3"
+      ],
+      [
+        "H0",
+        "H4"
+      ],
+      [
+        "H0",
+        "H5"
+      ],
+      [
+        "H0",
+        "H6"
+      ],
+      [
+        "H3",
+        "H6"
+      ],
+      [
+        "H5",
+        "H6"
+      ]
+    ],
+    "flowering_core": [
+      "F0",
+      "F1",
+      "F2"
+    ],
+    "flowering_pairs": [
+      [
+        "F0",
+        "F1"
+      ],
+      [
+        "F0",
+        "F2"
+      ],
+      [
+        "F1",
+        "F2"
+      ]
+    ]
+  },
+  "source_review": {
+    "height_seed_papers": {
+      "27379126": {
+        "studies": [
+          "ST1115"
+        ],
+        "design": "2015 field plant-height GWAS, 258 inbreds from Tangsipingtou, Reid and CIMMYT groups",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4908132/"
+      },
+      "29754325": {
+        "studies": [
+          "ST757",
+          "ST760",
+          "ST762",
+          "ST764"
+        ],
+        "design": "Two maize inbred panels evaluated for low-phosphorus traits in field trials, 2014–2015",
+        "url": "https://link.springer.com/article/10.1007/s00122-018-3108-4"
+      }
+    },
+    "Han": {
+      "pmid": "36581701",
+      "accession": "GSE160288",
+      "bioproject": "PRJNA669197",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160288",
+      "height": "admit_for_development_distinct_measurement_source",
+      "height_basis": "Published B73 tissue RNA-seq libraries and RLL yeast two-hybrid gene pairs are distinct assays from the two seed papers' multi-inbred field height measurements and GWAS association data. No target height association, GWAS panel phenotype, GO feature or label-derived Han network is used. The B73 accession/reference may be common, so this is source-level independence, not proof of genotype disjointness.",
+      "flowering": "exclude_entire_study_with_expression_and_Y2H"
+    },
+    "Walley": {
+      "pmid": "27540173",
+      "accession": "GSE50191",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50191",
+      "status": "admit_exploratory_group_medians_only",
+      "limitation": "No verified column-to-GSM mapping. No per-sample inference. Baseline tissue features only."
+    }
+  },
+  "scope": "exploratory_development",
+  "input_sha256": {
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\trait_ranker.py": "6b7939d41b752073bfbfee2ec04c1c96d5e9fc66f9bd75dabde70fa97f19976c",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\ranker_config.json": "37a927121321bcaf9c8bca064f56f3f1577d44a8e440903ac4da2e46c8a3186e",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\universal_trait_ranker_v0_4\\seed_evidence.csv": "0f7773a1831277dc5ce2edb45503b605791a308e0220133ee5d9bbba7117e0ed",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\network_manifest.json": "3e87faeb23df4ec8b4ad53f1af15d12f52ac2244a573e297fc769b4d0431092b",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\heldout_ranks.csv": "64064f4ec081766d5c97f864bbf67f5f5af194a20036549c22cf52bc62017ce5",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\random_heldout_ranks.csv": "ce722e89ee2f6dddc13d341b75924653d46d2f958bb7fcedaf2379ccd145f3c0",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\network_builder.py": "c3a3fe2a7de47d4c3acf9b236063191643343113e05e0117d65a678b884f5c77",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\network_rwr.py": "582495dd1ebb0c32cea9618d324824a1eb9747e7a9bd268d43304c932697cd42",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\network_ranker_v0_5\\model_config.json": "2721ad266027767b57d5dcf6b83ef422db2daec65fa79d4f136bb19edca4a657",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\expression\\walley_gene_features.parquet": "01c9c5cce1e83c0f0c2fe5d385d37e59c2fefb2363c881f5c239d939b64063ae",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\expression\\geo_gene_features.parquet": "2b97885d164a633b16836ca056292b2cc7ad3c3ccbc1bbb0caa3c48a3241de0b",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\ppi\\geo_y2h_adjacency.npz": "4980551871051a55f2a5e5d1d4741c9429f9088e26f14de567436b034f6ce0f5",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\metadata\\geo_expression_samples.csv": "393fc6881c9541210225ede70fd931a6ecea32f5721a49af5e9efa9cba0a5cd6",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\metadata\\b73_gene_order.csv": "decd60e45e52d8cb787e13a24a2e7e10a24134a7684c695ef1c5b2a81251fb63",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\metadata\\walley_verified_groups.csv": "710464b6ae5783555c18a165a5aa040b919f8c1bbe598e053f0c4003870a3d93",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\manifests\\feature_manifest.json": "c7c93a6ec7a568fef3afe0b54b93c68ba91666bb64a6007770f555cc4b1a8526",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_domain.csv": "d21191fe0b20328dc341b9f220fb086f595c678469ee462699939e7de374e5b9",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_protein_domain.csv": "8696e8f5ccb3b5a62b4d10e547c346d8ce128b36ce8756168e7089517a2e18bd",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_trait_evidence.csv": "32fc5c309a7a0e882c1d2dd5cea4fb498996f92961fb52acaae929b0b0531fe3",
+    "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet": "b4b424f2f4ec2d5a13bb0afbbb0b551cecc1d245e4a3bcc00f0fb336eda2cee3",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker.py": "e92802bdb6c79464a84e133dadbb501c9a93a5d29862af57819ed1d8e29a1833",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker_config.json": "a665ccc2c3371be938cd577bd9141da956015da0bb84dade898985d11a5a1df3"
+  },
+  "n_genes": 44303,
+  "n_folds": 39,
+  "baseline_parity_checks": 97,
+  "random_parity_checks": 7800,
+  "runtime": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "pandas": "3.0.3",
+    "scipy": "1.16.0"
+  }
+}

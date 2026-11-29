@@ -1,0 +1,46 @@
+{
+  "kernel": {
+    "original_positive_records": 62,
+    "strict_v5": 60,
+    "network_present": 62,
+    "candidate_DOI_PMID_available": 56,
+    "pilot_adjudicated": 5,
+    "evidence_classes": {
+      "D": 57,
+      "A": 5
+    },
+    "strict_single_gene_target_function_verified": 5,
+    "broader_functional_intervention_supported": 5,
+    "verified_single_target_and_strict_v5": 3,
+    "knowledge_risk_states": {
+      "POTENTIAL_SOURCE_KNOWLEDGE": 45,
+      "DIRECT_TARGET_KNOWLEDGE_PRESENT": 16,
+      "UNRESOLVED_NOT_PROVEN_SAFE": 1
+    },
+    "card_broad_target_context": 46,
+    "independent_eligible": 0,
+    "globally_earliest_source_established": 0
+  },
+  "TBN": {
+    "original_positive_records": 57,
+    "strict_v5": 53,
+    "network_present": 57,
+    "candidate_DOI_PMID_available": 5,
+    "pilot_adjudicated": 5,
+    "evidence_classes": {
+      "D": 52,
+      "A": 2,
+      "B": 3
+    },
+    "strict_single_gene_target_function_verified": 2,
+    "broader_functional_intervention_supported": 5,
+    "verified_single_target_and_strict_v5": 2,
+    "knowledge_risk_states": {
+      "UNRESOLVED_NOT_PROVEN_SAFE": 43,
+      "POTENTIAL_SOURCE_KNOWLEDGE": 14
+    },
+    "card_broad_target_context": 22,
+    "independent_eligible": 0,
+    "globally_earliest_source_established": 0
+  }
+}

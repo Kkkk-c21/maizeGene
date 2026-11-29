@@ -1,0 +1,16 @@
+{
+  "rule": "each full official table has one source and one target globally; chain both; reject prior reciprocal conflicts; target must be in V5 registry",
+  "network_nodes": 26624,
+  "network_strict_mapped_v3": 19499,
+  "unique_v5": 19499,
+  "fraction_of_network_nodes": 0.7323843149038461,
+  "v5_registry_genes": 44303,
+  "fraction_of_v5_registry": 0.4401282080220301,
+  "official_reference_strict_chain_count": 23765,
+  "mapping_status_counts": {
+    "strict_official_reciprocal_chain": 19499,
+    "no_official_v3_to_v4": 1755,
+    "ambiguous_v3_v4_no_transfer": 3224,
+    "ambiguous_or_missing_v4_v5_no_transfer": 2146
+  }
+}

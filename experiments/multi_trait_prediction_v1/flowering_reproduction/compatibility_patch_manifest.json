@@ -1,0 +1,58 @@
+[
+  {
+    "file": "Training_results_for_different_features.py",
+    "old": "np.float",
+    "new": "float",
+    "occurrences": 6,
+    "reason": "NumPy removed scalar alias; equivalent Python float",
+    "scope": "compatibility_only_not_training_executed"
+  },
+  {
+    "file": "Training_results_for_different_features.py",
+    "old": "np.int",
+    "new": "int",
+    "occurrences": 8,
+    "reason": "NumPy removed scalar alias; equivalent Python int",
+    "scope": "compatibility_only_not_training_executed"
+  },
+  {
+    "file": "Training_results_for_different_features.py",
+    "old": "pd.read_excel('input.xlsx')",
+    "new": "pd.read_excel('inputs/train.xlsx')",
+    "occurrences": 1,
+    "reason": "Path-only planned alias to the public workbook matching all 126 expected columns; never changes sample contents",
+    "scope": "compatibility_only_not_training_executed"
+  },
+  {
+    "file": "predresult.py",
+    "old": "np.float",
+    "new": "float",
+    "occurrences": 1,
+    "reason": "NumPy removed scalar alias; equivalent Python float",
+    "scope": "compatibility_only_not_training_executed"
+  },
+  {
+    "file": "predresult.py",
+    "old": "np.int",
+    "new": "int",
+    "occurrences": 3,
+    "reason": "NumPy removed scalar alias; equivalent Python int",
+    "scope": "compatibility_only_not_training_executed"
+  },
+  {
+    "file": "predresult.py",
+    "old": "pd.read_excel('train.xlsx')",
+    "new": "pd.read_excel('inputs/train.xlsx')",
+    "occurrences": 2,
+    "reason": "Path-only input resolution; byte-identical original workbook",
+    "scope": "compatibility_only_not_training_executed"
+  },
+  {
+    "file": "predresult.py",
+    "old": "pd.read_excel('test.xlsx')",
+    "new": "pd.read_excel('inputs/test.xls')",
+    "occurrences": 1,
+    "reason": "Actual original extension .xls preserved; no format conversion",
+    "scope": "compatibility_only_not_training_executed"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "task": "known-knowledge retrieval only; no unknown-function accuracy",
+  "fixed_K": [
+    20,
+    50,
+    100,
+    500,
+    1000
+  ],
+  "positive_denominators": {
+    "kernel": 60,
+    "TBN": 53
+  },
+  "original_positive_counts": {
+    "kernel": 62,
+    "TBN": 57
+  },
+  "Hit_at_K_definition": "number of distinct mapped positive v5 IDs intersecting the first K original stored ranks; count, not hit-rate probability",
+  "Recall_at_K_definition": "Hit_at_K_count / fixed_strict_mapped_positive_count",
+  "Hit_any_at_K_definition": "1 if at least one known positive in TopK, else0; not main metric",
+  "candidate_universe": "original44303 for each trait/method; no seed removal",
+  "tie_rule": "reuse original score descending, v5 ascending ordinal ranks; verify ordering and K-boundary ties, do not silently change historical ranks",
+  "no_function_verified_significance_testing": true,
+  "no_network_or_fusion_Recall": true,
+  "stratum_no_direct_name": "not detected in current direct-target screen; never treated as proven leak-free"
+}

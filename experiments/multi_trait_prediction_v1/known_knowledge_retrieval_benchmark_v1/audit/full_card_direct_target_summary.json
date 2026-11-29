@@ -1,0 +1,16 @@
+{
+  "kernel": {
+    "mapped_denominator": 60,
+    "prior_direct_target_count": 16,
+    "fullcard_audit_direct_target_count": 17,
+    "fullcard_title_only_matching_genes": 9,
+    "no_direct_detected_not_proven_safe": 43
+  },
+  "TBN": {
+    "mapped_denominator": 53,
+    "prior_direct_target_count": 0,
+    "fullcard_audit_direct_target_count": 1,
+    "fullcard_title_only_matching_genes": 1,
+    "no_direct_detected_not_proven_safe": 52
+  }
+}

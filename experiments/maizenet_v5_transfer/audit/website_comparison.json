@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "compared_rows": 50,
+  "competition_ranks_all_match": true,
+  "scores_all_match_at_4_decimal_display_precision": true,
+  "max_abs_score_difference": 4.863901683549443e-05,
+  "website": "https://www.inetbio.org/maizenet/gp.php",
+  "input": "official built-in 20 RefGen_v3 cellulose synthase genes",
+  "scope": "current live website, not 2019 TableS2",
+  "website_auc": "blank_not_returned"
+}

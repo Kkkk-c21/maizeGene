@@ -1,0 +1,270 @@
+{
+  "source_name": "CNCB-NGDC GWAS Atlas maize association result",
+  "official_download_catalog_url": "https://ngdc.cncb.ac.cn/gwas/download",
+  "listed_ftp_url": "ftp://download.big.ac.cn/gwas_atlas/gwas_association_result_for_maize.txt.gz",
+  "website_release_label": "GWAS Atlas 2.0",
+  "file_release_id": null,
+  "file_release_note": "No release tag embedded in the TSV. Server Last-Modified is a file fingerprint, not a formal release date. Website counters were not used.",
+  "file_name": "gwas_association_result_for_maize.txt.gz",
+  "download": {
+    "download_page": "https://ngdc.cncb.ac.cn/gwas/download",
+    "official_href": "ftp://download.big.ac.cn/gwas_atlas/gwas_association_result_for_maize.txt.gz",
+    "download_url": "https://download.cncb.ac.cn/gwas_atlas/gwas_association_result_for_maize.txt.gz",
+    "resolved_url": "https://download.cncb.ac.cn/gwas_atlas/gwas_association_result_for_maize.txt.gz",
+    "site_version": "GWAS Atlas 2.0",
+    "utc": "2026-11-09T09:10:33.239717+00:00",
+    "bytes": 1142883,
+    "decompressed_bytes": 21644318,
+    "sha256": "08e8e8304b9aae9beee3b399bcd5566847887296456bf951cb90bd543d7a84c7",
+    "last_modified": "Mon, 27 Jun 2022 02:54:42 GMT",
+    "etag": "\"62b91bf2-117063\"",
+    "ftp_attempt": "HTTP 502 through FTP proxy"
+  },
+  "ppto_ontology_download": {
+    "url": "https://download.cncb.ac.cn/gwas_atlas/PPTO.obo.gz",
+    "bytes": 53929,
+    "sha256": "fce5c49069ac8c20f4d1d958d0d8265d38bacca28c69807669f1a0cea0eecb59",
+    "last_modified": "Mon, 27 Jun 2022 02:54:42 GMT"
+  },
+  "compressed_sha256_verified": "08e8e8304b9aae9beee3b399bcd5566847887296456bf951cb90bd543d7a84c7",
+  "uncompressed_bytes": 21644318,
+  "reference_assembly_in_source": "B73 RefGen v4",
+  "target_reference_assembly": "Zm-B73-REFERENCE-NAM-5.0",
+  "target_annotation_release": "Zm00001eb.1",
+  "liftover": {
+    "forward": {
+      "url": "https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-55/assembly_chain/zea_mays/B73_RefGen_v4_to_Zm-B73-REFERENCE-NAM-5.0.chain.gz",
+      "bytes": 656693,
+      "sha256": "cc9c3a275605d9339cc86453856e2e6c4ff300342152ba228051658fb8ec23bd",
+      "decompressed_sha256": "56bbab09555a163405a180359d7783e4eb10c3c08fcf2720f5779bdc3b3bc982",
+      "last_modified": "Mon, 15 Aug 2022 07:46:55 GMT"
+    },
+    "reverse": {
+      "url": "https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-55/assembly_chain/zea_mays/Zm-B73-REFERENCE-NAM-5.0_to_B73_RefGen_v4.chain.gz",
+      "bytes": 722675,
+      "sha256": "6c5f9b5a96a471a5f404a2789fc97a64040096c39eedb0b049000ac8121c9e76",
+      "decompressed_sha256": "87bcd03958de45a9aa89353e0eee331bc801f8d67ecc9fa32a0bcefaf54645bc"
+    },
+    "reverse_check_basis": "separate_reverse_chain",
+    "initial_maizegdb_chain_endpoint_result": "HTTP 403, used Ensembl Plants release 55"
+  },
+  "local_readonly_inputs": [
+    {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv",
+      "bytes": 15532737,
+      "sha256": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_xref.csv",
+      "bytes": 12072760,
+      "sha256": "4df21cb655f6f370cfce9acc5bc992fa0cc1d4faccdbd817671ae0e3fe5c27e0"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\B73v3_to_B73v4_official.tsv",
+      "bytes": 1106551,
+      "sha256": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\B73v4_to_B73v5_official.tsv",
+      "bytes": 1197480,
+      "sha256": "7bd5ed2692235b1eec100022c35fdab17075db58515393c6d32ee53824924cee"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\Zea_mays.Zm-B73-REFERENCE-NAM-5.0.63.entrez.tsv.gz",
+      "bytes": 550270,
+      "sha256": "7d03dc0f45fe29321380a998568b116822593dce1314aec2c35abbc619ab2fa0"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\trait_evidence_tiers.csv",
+      "bytes": 6461236,
+      "sha256": "16651bc8db4163cad21f0538efa9433c380ff817441fb60308786e26673332de"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_trait_evidence.csv",
+      "bytes": 17852702,
+      "sha256": "16d71af0fdc38d2970bcbbb318916b867805bcc5153229075cded684d1028802"
+    }
+  ],
+  "row_count": 43015,
+  "column_count": 31,
+  "columns_as_downloaded": [
+    "#GaP_id",
+    "Chr",
+    "Pos",
+    "Ref ver",
+    "StudyId",
+    "Environment",
+    "Sampling spot",
+    "Sampling year",
+    "Sampling condition",
+    "Species/Population",
+    "Sample size",
+    "Tissue",
+    "Trait",
+    "Trait accession",
+    "Penotype type",
+    "Genotype technology",
+    "GWAS model",
+    "Reported location",
+    "Effect allele",
+    "Effect allele frequence",
+    "P-value",
+    "R2(%)",
+    "Reported gene(S)",
+    "Gene symbol",
+    "QTL",
+    "PMID",
+    "Journal",
+    "Title",
+    "First author",
+    "Corresponding author",
+    "Published time"
+  ],
+  "candidate_summary": {
+    "rows": 43015,
+    "atlas_unique_gap_ids": 33103,
+    "multirow_gap_ids": 8949,
+    "unique_pp_to_terms": 321,
+    "unique_studies": 616,
+    "unique_pmids": 157,
+    "unique_study_trait_site_units": 42806,
+    "unique_v4_sites": 34174,
+    "rows_p_le_5e_8": 16177,
+    "sites_p_le_5e_8": 12971,
+    "study_trait_site_p_le_5e_8": 16153,
+    "source_gene_nonblank_cells": 11094,
+    "raw_distinct_gene_tokens": 7835,
+    "distinct_b73v5_genes": 4824,
+    "genes_outside_151": 4793,
+    "native_candidate_pairs": 6259,
+    "candidate_pp_to_terms": 194,
+    "candidate_pmids": 94,
+    "candidate_studies": 287,
+    "candidate_source_rows": 9234,
+    "priority_source_rows": 2867,
+    "priority_candidate_pairs": 1969,
+    "priority_distinct_genes": 1671,
+    "priority_p_le_5e_8_pairs": 652,
+    "priority_p_le_5e_8_genes": 614,
+    "native_candidate_pairs_with_2plus_pmids": 33,
+    "native_priority_pairs_with_2plus_pmids": 21,
+    "native_priority_p_le_5e_8_pairs_with_2plus_pmids": 3,
+    "shared_pmid_count": 30,
+    "unlinked_publication_count": 127,
+    "study_ids_on_shared_publication": 144,
+    "mapped_pairs_in_exact_match_themes": 734,
+    "exact_pair_overlaps": 2,
+    "candidate_pairs_without_exact_old_pair_in_comparable_themes": 732,
+    "comparable_new_pairs_with_pmid_absent_from_literature_evidence": 651,
+    "priority_pairs_in_exact_match_themes": 247,
+    "new_priority_pairs_in_exact_match_themes": 247,
+    "ppto_obo_matched_native_terms": 321,
+    "raw_effect_allele_simple_base_rows": 605,
+    "qtl_nonblank_nonsentinel_rows": 461,
+    "qtl_exact_labels_pmid_scoped": 191
+  },
+  "targeted_original_publication_checks": [
+    {
+      "source_tsv_line": 18180,
+      "pmid": "30062652",
+      "trait_accession": "PPTO:0000364",
+      "reported_gene_token": "GRMZM2G110141",
+      "b73_v5_gene_id": "Zm00001eb289240",
+      "gene_mapping_status": "unique_reciprocal_gene_id",
+      "reviewed_assay_host": "",
+      "reviewed_assay_pmid": "30062652",
+      "reviewed_assay_source": "https://doi.org/10.1007/s00122-018-3152-0",
+      "targeted_publication_review_status": "candidate_resequencing_expression_association"
+    },
+    {
+      "source_tsv_line": 28001,
+      "pmid": "24089449",
+      "trait_accession": "PPTO:0000392",
+      "reported_gene_token": "GRMZM2G381691",
+      "b73_v5_gene_id": "Zm00001eb418700",
+      "gene_mapping_status": "unique_reciprocal_gene_id",
+      "reviewed_assay_host": "Zea mays",
+      "reviewed_assay_pmid": "34615461",
+      "reviewed_assay_source": "https://doi.org/10.1186/s12870-021-03231-y",
+      "targeted_publication_review_status": "maize_functional_assay_other_publication"
+    },
+    {
+      "source_tsv_line": 28002,
+      "pmid": "24089449",
+      "trait_accession": "PPTO:0000392",
+      "reported_gene_token": "GRMZM2G381691",
+      "b73_v5_gene_id": "Zm00001eb418700",
+      "gene_mapping_status": "unique_reciprocal_gene_id",
+      "reviewed_assay_host": "Zea mays",
+      "reviewed_assay_pmid": "34615461",
+      "reviewed_assay_source": "https://doi.org/10.1186/s12870-021-03231-y",
+      "targeted_publication_review_status": "maize_functional_assay_other_publication"
+    },
+    {
+      "source_tsv_line": 29862,
+      "pmid": "27526320",
+      "trait_accession": "PPTO:0000127",
+      "reported_gene_token": "Zm00001d046591",
+      "b73_v5_gene_id": "Zm00001eb387010",
+      "gene_mapping_status": "unique_reciprocal_gene_id",
+      "reviewed_assay_host": "Zea mays",
+      "reviewed_assay_pmid": "27526320",
+      "reviewed_assay_source": "https://doi.org/10.1038/ng.3636",
+      "targeted_publication_review_status": "maize_functional_assay_same_publication"
+    },
+    {
+      "source_tsv_line": 40521,
+      "pmid": "30803125",
+      "trait_accession": "PPTO:0000577",
+      "reported_gene_token": "GRMZM2G077295",
+      "b73_v5_gene_id": "Zm00001eb215130",
+      "gene_mapping_status": "unique_reciprocal_gene_id",
+      "reviewed_assay_host": "Arabidopsis thaliana",
+      "reviewed_assay_pmid": "30803125",
+      "reviewed_assay_source": "https://doi.org/10.1111/jipb.12797",
+      "targeted_publication_review_status": "heterologous_functional_assay_same_publication"
+    },
+    {
+      "source_tsv_line": 40547,
+      "pmid": "30803125",
+      "trait_accession": "PPTO:0000577",
+      "reported_gene_token": "GRMZM2G106056",
+      "b73_v5_gene_id": "",
+      "gene_mapping_status": "multiple_v5_candidates",
+      "reviewed_assay_host": "Arabidopsis thaliana",
+      "reviewed_assay_pmid": "30803125",
+      "reviewed_assay_source": "https://doi.org/10.1111/jipb.12797",
+      "targeted_publication_review_status": "heterologous_assay_and_unresolved_b73_v5_gene"
+    }
+  ],
+  "documented_cohort_reuse": {
+    "scope": "Grain oil content",
+    "atlas_pmids": [
+      "23242369",
+      "25211220"
+    ],
+    "source": "https://doi.org/10.1371/journal.pgen.1004573"
+  },
+  "csv_outputs": {
+    "gwas_gene_mapping_audit.csv": {
+      "rows": 50702,
+      "sha256": "711edba07f745ad292151d1d14c379e401b62a61482ef0a57b9079374638fc72"
+    },
+    "gwas_evidence_levels.csv": {
+      "rows": 43015,
+      "sha256": "e87665f1207b77c53f7b2a16292e64c75ac789c814ea968613751cde9a3f5443"
+    },
+    "gwas_trait_coverage.csv": {
+      "rows": 321,
+      "sha256": "a894fcfd5982fa095990a2568fdeaf23603e6c07ef55536f8282a1765fa7ea72"
+    },
+    "gwas_existing_overlap.csv": {
+      "rows": 7032,
+      "sha256": "56939f692703275be773d251003128c2fcb75eb65612063f261fe9a1af4bf066"
+    },
+    "trait_model_readiness_after_gwas.csv": {
+      "rows": 374,
+      "sha256": "668507d0b98301228e79e4955a3ef0396eda7f12b815a92670c060b5910a9d50"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "prediction_rows": 1063272,
+  "scored_gene_trait_pairs": 940,
+  "independently_verified_direct_seed_edges": 940,
+  "traits": 24,
+  "strict_v5_nodes": 19499,
+  "frozen_protocol_fold_audits": 400,
+  "test_seed_overlap": 0,
+  "shared_candidate_hashes_identical_between_methods": true,
+  "missing_scores_and_ranks_never_filled": true,
+  "seed_neighbor_sums_verified_directly_from_original_network": true
+}

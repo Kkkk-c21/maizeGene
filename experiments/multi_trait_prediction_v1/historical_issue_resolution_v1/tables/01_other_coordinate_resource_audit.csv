@@ -1,0 +1,3 @@
+source,plant_height_rows,nonplaceholder_reported_QTL_field,both_LD_endpoints_present,numeric_valid_LD_intervals,verified_QTL_intervals,reason,raw_examples
+D:\cyq\maizeGene\experiments\gene_trait_v1\external_gwas_audit\gwas_evidence_levels.csv,3908,0,0,0,0,singleGWASpositions andgene-modelcoordinatesnotQTL; noverifiedQTLconfidenceinterval source,
+D:\cyq\maizeGene\experiments\gene_trait_v1\feature_enrichment_v0_6\data\gwas\target_trait_association_evidence.csv,4196,0,0,0,0,singleGWASpositions andgene-modelcoordinatesnotQTL; noverifiedQTLconfidenceinterval source,

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "fold_records": 3,
+  "eligible_fold_count": 3,
+  "computed_space_rows": 9,
+  "NA_folds": 0,
+  "positive_rank_rows": 9,
+  "zero_score_policy": "unranked; no tie mass for no-evidence genes",
+  "weights": [
+    1,
+    0.01
+  ],
+  "full_genome": 44303,
+  "new_fusions": 0,
+  "new_trainings": 0,
+  "historical_hashes_unchanged": true
+}

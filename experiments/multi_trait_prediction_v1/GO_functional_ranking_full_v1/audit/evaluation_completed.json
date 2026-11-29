@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "folds": 200,
+  "methods": [
+    "A0",
+    "A1",
+    "GO-E",
+    "GO-S",
+    "GO-Function",
+    "A2",
+    "A1_GO_diagnostic"
+  ],
+  "all44303_per_fold_outputs": 200,
+  "no_weight_changes": true,
+  "no_fusion_with_INM": true
+}

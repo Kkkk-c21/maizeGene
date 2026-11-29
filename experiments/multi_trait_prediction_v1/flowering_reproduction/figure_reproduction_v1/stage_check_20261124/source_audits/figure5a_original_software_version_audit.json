@@ -1,0 +1,239 @@
+{
+  "scope": "Read-only software version trace. No model fit/predict, running-process modification, or D-drive writes. Publisher PDF downloaded only into chat work directory.",
+  "decision": "AUTHOR_REPORTED_SCIKIT_LEARN_0_21_2_FOUND_BUT_COMPLETE_ENVIRONMENT_UNCONFIRMED_AND_HEAD_INCONSISTENT",
+  "reporting_summary": {
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-022-01262-1/MediaObjects/41588_2022_1262_MOESM2_ESM.pdf",
+    "link_origin": "Exact Reporting Summary download anchor in previously downloaded publisher_article.html; not a guessed asset URL.",
+    "local_pdf": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\41588_2022_1262_MOESM2_ESM.pdf",
+    "http_status": 200,
+    "bytes": 1639054,
+    "sha256": "954fec02e8962c4f243f0d370fea025792341897478e1ec83de54767ef1ef74a",
+    "pages": 2,
+    "author_last_updated": "Nov 1, 2022",
+    "visual_verification": {
+      "method": "pypdf extract_text returned empty for both pages. No AcroForm fields. Rendered complete pages1-2 via Poppler pdftoppm140dpi and directly visually inspected; version is visible in page1 Software and code / Data analysis / Python Package.",
+      "page1_png": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\reporting_summary_render-1.png",
+      "page2_png": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\reporting_summary_render-2.png",
+      "verbatim_relevant_entry": "Python Package:\nScikit-learn-0.21.2.",
+      "reported_scikit_learn_version": "0.21.2",
+      "python_interpreter_version": "NOT REPORTED",
+      "scipy_version": "NOT REPORTED",
+      "numpy_version": "NOT REPORTED",
+      "tensorflow_keras_versions": "NOT REPORTED",
+      "caveat": "The form reports scikit-learn0.21.2 but does not independently demonstrate which exact repository revision or environment produced Fig5a. It is actual version evidence, not a complete lockfile."
+    }
+  },
+  "body_and_SI_search": {
+    "files": [
+      "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt",
+      "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\si_pdf_text.txt"
+    ],
+    "terms": [
+      "python",
+      "scikit",
+      "sklearn",
+      "scipy",
+      "software version"
+    ],
+    "findings": "No Python interpreter/scikit-learn/SciPy version was found in main article or49-page SI text. Biopython appears only as an unrelated needle tutorial URL in article line176. Bioinformatics-tool versions elsewhere are not evidence for ML interpreter/SciPy versions."
+  },
+  "repository_environment_search": {
+    "head_and_early_complete_trees": [
+      {
+        "commit": "4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb",
+        "url": "https://api.github.com/repos/hanlinqian/IntegrativeNetworkMap/git/trees/4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb",
+        "truncated": false,
+        "total_tree_entries": 124,
+        "environment_manifest_paths": []
+      },
+      {
+        "commit": "5748df035715df84718282d7e33584d94aa4ff42",
+        "url": "https://api.github.com/repos/hanlinqian/IntegrativeNetworkMap/git/trees/5748df035715df84718282d7e33584d94aa4ff42",
+        "truncated": false,
+        "total_tree_entries": 122,
+        "environment_manifest_paths": []
+      }
+    ],
+    "local_readme_result": "HEAD README and checked Section5 README do not list an ML dependency lock or Python/scikit-learn/SciPy versions.",
+    "checked_history": "Previously downloaded early/current Section5/chapter5 code snapshots and full_prediction_history/history_manifest.json; no pinned ML versions in checked text.",
+    "negative_evidence_limit": "Absence is scoped to checked complete HEAD and earliest-code trees/local historical snapshots, not a claim that every historical commit has been exhaustively searched."
+  },
+  "verified_default_differences": [
+    {
+      "topic": "LogisticRegressionCV internal C-selection CV",
+      "source_F_constructor": {
+        "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb/Section5/code/Training_results_for_different_features.py#L30",
+        "line": 30,
+        "text": "LogisticRegressionCV() supplies no cv"
+      },
+      "sklearn_0_21_2": {
+        "effective_default_folds": 3,
+        "constructor": "cv='warn'",
+        "evidence": [
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/0.21.2/sklearn/linear_model/logistic.py",
+            "blob_sha": "faa75a88a87a66bc926bbd5b281e712e9b89a72d",
+            "from_line": 1717,
+            "to_line": 1725,
+            "text": "1717:     cv : int or cross-validation generator, optional (default=None)\n1718:         The default cross-validation generator used is Stratified K-Folds.\n1719:         If an integer is provided, then it is the number of folds used.\n1720:         See the module :mod:`sklearn.model_selection` module for the\n1721:         list of possible cross-validation objects.\n1722: \n1723:         .. versionchanged:: 0.20\n1724:             ``cv`` default value if None will change from 3-fold to 5-fold\n1725:             in v0.22."
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/0.21.2/sklearn/linear_model/logistic.py",
+            "blob_sha": "faa75a88a87a66bc926bbd5b281e712e9b89a72d",
+            "from_line": 1929,
+            "to_line": 1933,
+            "text": "1929:     def __init__(self, Cs=10, fit_intercept=True, cv='warn', dual=False,\n1930:                  penalty='l2', scoring=None, solver='lbfgs', tol=1e-4,\n1931:                  max_iter=100, class_weight=None, n_jobs=None, verbose=0,\n1932:                  refit=True, intercept_scaling=1., multi_class='warn',\n1933:                  random_state=None, l1_ratios=None):"
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/0.21.2/sklearn/linear_model/logistic.py",
+            "blob_sha": "faa75a88a87a66bc926bbd5b281e712e9b89a72d",
+            "from_line": 2028,
+            "to_line": 2030,
+            "text": "2028:         # init cross-validation generator\n2029:         cv = check_cv(self.cv, y, classifier=True)\n2030:         folds = list(cv.split(X, y))"
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/0.21.2/sklearn/model_selection/_split.py",
+            "blob_sha": "24fefef5216feb64471b04dc8dcced9b4254d300",
+            "from_line": 1940,
+            "to_line": 1955,
+            "text": "1940: def check_cv(cv='warn', y=None, classifier=False):\n1941:     \"\"\"Input checker utility for building a cross-validator\n1942: \n1943:     Parameters\n1944:     ----------\n1945:     cv : int, cross-validation generator or an iterable, optional\n1946:         Determines the cross-validation splitting strategy.\n1947:         Possible inputs for cv are:\n1948: \n1949:         - None, to use the default 3-fold cross-validation,\n1950:         - integer, to specify the number of folds.\n1951:         - :term:`CV splitter`,\n1952:         - An iterable yielding (train, test) splits as arrays of indices.\n1953: \n1954:         For integer/None inputs, if classifier is True and ``y`` is either\n1955:         binary or multiclass, :class:`StratifiedKFold` is used. In all other"
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/0.21.2/sklearn/model_selection/_split.py",
+            "blob_sha": "24fefef5216feb64471b04dc8dcced9b4254d300",
+            "from_line": 1977,
+            "to_line": 1986,
+            "text": "1977:     if cv is None or cv == 'warn':\n1978:         warnings.warn(CV_WARNING, FutureWarning)\n1979:         cv = 3\n1980: \n1981:     if isinstance(cv, numbers.Integral):\n1982:         if (classifier and (y is not None) and\n1983:                 (type_of_target(y) in ('binary', 'multiclass'))):\n1984:             return StratifiedKFold(cv)\n1985:         else:\n1986:             return KFold(cv)"
+          }
+        ]
+      },
+      "sklearn_1_1_3": {
+        "effective_default_folds": 5,
+        "constructor": "cv=None",
+        "evidence": [
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/1.1.3/sklearn/linear_model/_logistic.py",
+            "blob_sha": "93f6e31b122237b1672f9fbb556b11e1c097502d",
+            "from_line": 1612,
+            "to_line": 1622,
+            "text": "1612:     def __init__(\n1613:         self,\n1614:         *,\n1615:         Cs=10,\n1616:         fit_intercept=True,\n1617:         cv=None,\n1618:         dual=False,\n1619:         penalty=\"l2\",\n1620:         scoring=None,\n1621:         solver=\"lbfgs\",\n1622:         tol=1e-4,"
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/1.1.3/sklearn/model_selection/_split.py",
+            "blob_sha": "3be828b4c611451a9f2c29412675c2431110f5f1",
+            "from_line": 2290,
+            "to_line": 2297,
+            "text": "2290: def check_cv(cv=5, y=None, *, classifier=False):\n2291:     \"\"\"Input checker utility for building a cross-validator.\n2292: \n2293:     Parameters\n2294:     ----------\n2295:     cv : int, cross-validation generator or an iterable, default=None\n2296:         Determines the cross-validation splitting strategy.\n2297:         Possible inputs for cv are:"
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/1.1.3/sklearn/model_selection/_split.py",
+            "blob_sha": "3be828b4c611451a9f2c29412675c2431110f5f1",
+            "from_line": 2326,
+            "to_line": 2333,
+            "text": "2326:     cv = 5 if cv is None else cv\n2327:     if isinstance(cv, numbers.Integral):\n2328:         if (\n2329:             classifier\n2330:             and (y is not None)\n2331:             and (type_of_target(y, input_name=\"y\") in (\"binary\", \"multiclass\"))\n2332:         ):\n2333:             return StratifiedKFold(cv)"
+          }
+        ]
+      },
+      "implication": "The source-explicit outer GridSearchCV(cv=5) is unchanged in both versions, but LogisticRegressionCV's nested C-selection CV changes3->5 without any source change. A1.1.3 run therefore is not numerically version-equivalent to0.21.2 by matching only the explicit parameter grid."
+    },
+    {
+      "topic": "GridSearchCV iid weighting",
+      "source_F_grid": {
+        "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb/Section5/code/Training_results_for_different_features.py#L370",
+        "lines": [
+          370,
+          374
+        ],
+        "explicit_iid": false
+      },
+      "sklearn_0_21_2": {
+        "constructor_default": "iid='warn'",
+        "effective_behavior": "iid=True; test-fold scores weighted by number of validation samples in each fold",
+        "evidence": [
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/0.21.2/sklearn/model_selection/_search.py",
+            "blob_sha": "6fe2a8edfa12ad247b6e79d3161c1455c331c671",
+            "from_line": 895,
+            "to_line": 906,
+            "text": "895:     iid : boolean, default='warn'\n896:         If True, return the average score across folds, weighted by the number\n897:         of samples in each test set. In this case, the data is assumed to be\n898:         identically distributed across the folds, and the loss minimized is\n899:         the total loss per sample, and not the mean loss across the folds. If\n900:         False, return the average score across folds. Default is True, but\n901:         will change to False in version 0.22, to correspond to the standard\n902:         definition of cross-validation.\n903: \n904:         .. versionchanged:: 0.20\n905:             Parameter ``iid`` will change from True to False by default in\n906:             version 0.22, and will be removed in 0.24."
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/0.21.2/sklearn/model_selection/_search.py",
+            "blob_sha": "6fe2a8edfa12ad247b6e79d3161c1455c331c671",
+            "from_line": 1134,
+            "to_line": 1141,
+            "text": "1134:     def __init__(self, estimator, param_grid, scoring=None,\n1135:                  n_jobs=None, iid='warn', refit=True, cv='warn', verbose=0,\n1136:                  pre_dispatch='2*n_jobs', error_score='raise-deprecating',\n1137:                  return_train_score=False):\n1138:         super().__init__(\n1139:             estimator=estimator, scoring=scoring,\n1140:             n_jobs=n_jobs, iid=iid, refit=refit, cv=cv, verbose=verbose,\n1141:             pre_dispatch=pre_dispatch, error_score=error_score,"
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/0.21.2/sklearn/model_selection/_search.py",
+            "blob_sha": "6fe2a8edfa12ad247b6e79d3161c1455c331c671",
+            "from_line": 791,
+            "to_line": 820,
+            "text": "791:         # NOTE test_sample counts (weights) remain the same for all candidates\n792:         test_sample_counts = np.array(test_sample_counts[:n_splits],\n793:                                       dtype=np.int)\n794:         iid = self.iid\n795:         if self.iid == 'warn':\n796:             warn = False\n797:             for scorer_name in scorers.keys():\n798:                 scores = test_scores[scorer_name].reshape(n_candidates,\n799:                                                           n_splits)\n800:                 means_weighted = np.average(scores, axis=1,\n801:                                             weights=test_sample_counts)\n802:                 means_unweighted = np.average(scores, axis=1)\n803:                 if not np.allclose(means_weighted, means_unweighted,\n804:                                    rtol=1e-4, atol=1e-4):\n805:                     warn = True\n806:                     break\n807: \n808:             if warn:\n809:                 warnings.warn(\"The default of the `iid` parameter will change \"\n810:                               \"from True to False in version 0.22 and will be\"\n811:                               \" removed in 0.24. This will change numeric\"\n812:                               \" results when test-set sizes are unequal.\",\n813:                               DeprecationWarning)\n814:             iid = True\n815: \n816:         for scorer_name in scorers.keys():\n817:             # Computed the (weighted) mean and std for test scores alone\n818:             _store('test_%s' % scorer_name, test_scores[scorer_name],\n819:                    splits=True, rank=True,\n820:                    weights=test_sample_counts if iid else None)"
+          }
+        ]
+      },
+      "sklearn_1_1_3": {
+        "constructor_iid_parameter": "absent",
+        "effective_behavior": "unweighted mean of fold test scores",
+        "evidence": [
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/1.1.3/sklearn/model_selection/_search.py",
+            "blob_sha": "4e2a0bd1c5207817cab0f32236994d6aecb60d6e",
+            "from_line": 1350,
+            "to_line": 1363,
+            "text": "1350:     def __init__(\n1351:         self,\n1352:         estimator,\n1353:         param_grid,\n1354:         *,\n1355:         scoring=None,\n1356:         n_jobs=None,\n1357:         refit=True,\n1358:         cv=None,\n1359:         verbose=0,\n1360:         pre_dispatch=\"2*n_jobs\",\n1361:         error_score=np.nan,\n1362:         return_train_score=False,\n1363:     ):"
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/1.1.3/sklearn/model_selection/_search.py",
+            "blob_sha": "4e2a0bd1c5207817cab0f32236994d6aecb60d6e",
+            "from_line": 937,
+            "to_line": 948,
+            "text": "937:         def _store(key_name, array, weights=None, splits=False, rank=False):\n938:             \"\"\"A small helper to store the scores/times to the cv_results_\"\"\"\n939:             # When iterated first by splits, then by parameters\n940:             # We want `array` to have `n_candidates` rows and `n_splits` cols.\n941:             array = np.array(array, dtype=np.float64).reshape(n_candidates, n_splits)\n942:             if splits:\n943:                 for split_idx in range(n_splits):\n944:                     # Uses closure to alter the results\n945:                     results[\"split%d_%s\" % (split_idx, key_name)] = array[:, split_idx]\n946: \n947:             array_means = np.average(array, axis=1, weights=weights)\n948:             results[\"mean_%s\" % key_name] = array_means"
+          },
+          {
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/1.1.3/sklearn/model_selection/_search.py",
+            "blob_sha": "4e2a0bd1c5207817cab0f32236994d6aecb60d6e",
+            "from_line": 1002,
+            "to_line": 1010,
+            "text": "1002:         for scorer_name in test_scores_dict:\n1003:             # Computed the (weighted) mean and std for test scores alone\n1004:             _store(\n1005:                 \"test_%s\" % scorer_name,\n1006:                 test_scores_dict[scorer_name],\n1007:                 splits=True,\n1008:                 rank=True,\n1009:                 weights=None,\n1010:             )"
+          }
+        ]
+      },
+      "implication": "If fold sizes differ, weighted and unweighted means can differ and may change chosen parameters. No adjustment has been made; this is a documented version-default discrepancy."
+    },
+    {
+      "topic": "KNNImputer availability conflicts with reported version",
+      "official_introduction_version": "0.22",
+      "evidence": [
+        {
+          "url": "https://github.com/scikit-learn/scikit-learn/blob/0.22/sklearn/impute/_knn.py",
+          "blob_sha": "fe1a94304ed574ab3103e1f3d487e7e388ee5a62",
+          "from_line": 19,
+          "to_line": 28,
+          "text": "19: class KNNImputer(_BaseImputer):\n20:     \"\"\"Imputation for completing missing values using k-Nearest Neighbors.\n21: \n22:     Each sample's missing values are imputed using the mean value from\n23:     `n_neighbors` nearest neighbors found in the training set. Two samples are\n24:     close if the features that neither is missing are close.\n25: \n26:     Read more in the :ref:`User Guide <knnimpute>`.\n27: \n28:     .. versionadded:: 0.22"
+        }
+      ],
+      "official_documentation": "https://scikit-learn.org/stable/modules/generated/sklearn.impute.KNNImputer.html",
+      "current_F": {
+        "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb/Section5/code/Training_results_for_different_features.py#L23",
+        "import_line": 23,
+        "calls_lines": [
+          113,
+          114,
+          166,
+          167,
+          168
+        ]
+      },
+      "history_addition": {
+        "commit": "d7c51fbca891678185b4b3ed453769f4c6595910",
+        "date_utc": "2022-08-13T08:53:34Z",
+        "url": "https://github.com/hanlinqian/IntegrativeNetworkMap/commit/d7c51fbca891678185b4b3ed453769f4c6595910",
+        "verified_from": "Previously saved commit diff in full_prediction_history/history_manifest.json adds KNNImputer import/calls; older checked F snapshots lack those calls."
+      },
+      "implication": "Current public F cannot be imported unchanged using scikit-learn0.21.2 because its KNNImputer API did not yet exist. This establishes a source/version inconsistency, not permission to silently pick a new version, omit an API, or invent authors' environment. Original table's no missing cells does not resolve source provenance."
+    }
+  ],
+  "constraints_and_next_stage": "Do not modify data/solver lists/parameters, guess Python/SciPy versions, or describe current sklearn1.1.3 as recovered original environment. Report sklearn0.21.2 as an explicit author statement alongside incompatible current-source API/defaults. Any future compatibility route must be separately documented and authorized; no such route was executed here."
+}

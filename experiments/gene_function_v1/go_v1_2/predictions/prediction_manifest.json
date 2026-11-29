@@ -1,0 +1,10 @@
+{
+  "genome_genes": 44303,
+  "scored_any_branch": 20583,
+  "snapshot_unannotated_genes": 13966,
+  "unannotated_scored_any_branch": 954,
+  "GO_to_Gene_rank_scope": "one GO term within one exact branch coverage group",
+  "Gene_to_GO_rank_scope": "one gene and one GO branch",
+  "source_tier": "filtered_snapshot_proxy",
+  "score_is_probability": false
+}

@@ -1,0 +1,10 @@
+{
+  "metadata_records": 3,
+  "target_roots": {
+    "GO:0010228": "vegetative to reproductive phase transition of meristem",
+    "GO:0048510": "regulation of timing of transition from vegetative to reproductive phase",
+    "GO:0048573": "photoperiodism, flowering"
+  },
+  "GO_cache_reused": true,
+  "GO_assertion_rows": 398
+}

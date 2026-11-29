@@ -1,0 +1,130 @@
+{
+  "state": "COMPLETED_RESULT_AUDIT_AND_TABLE_ASSEMBLY",
+  "no_network_propagation_or_100_validation_repeated": true,
+  "source_rows_unchanged": true,
+  "raw_MaizeMine_export_located": false,
+  "available_crosscheck_source": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\inputs\\flowering_v5_strict_1to1_13546.csv",
+  "available_crosscheck_source_kind": "existing13546-row derived prediction table with user-exported-official-MaizeMine mapping_source, not raw genes_to_alias_ids.csv",
+  "counterpart_v4_unique": true,
+  "counterpart_v5_unique": true,
+  "original23329_bridge_pairs_reconfirmed": 23329,
+  "MaizeMine_derived_pair_crosscheck_counts": {
+    "consistent": 12411,
+    "unverifiable": 10902,
+    "inconsistent": 16
+  },
+  "conflict_detail_counts": {
+    "forward_pair_disagreement": 8,
+    "reverse_pair_disagreement": 8
+  },
+  "valid_candidate_records": 30904,
+  "AGPv4_candidate_records": 30594,
+  "nonzero_score_candidates": 7714,
+  "zero_score_candidates": 23190,
+  "v5_pair_agreement_candidate_records": 12411,
+  "v5_pair_agreement_nonzero_score_candidates": 4504,
+  "duplicate_original_IDs": 0,
+  "duplicate_v5_IDs_in_pair_agreement_table": 0,
+  "missing_or_nonfinite_score_count": 0,
+  "known_seeds_in_candidates_or_TopK": 0,
+  "selfloops_in_existing_score_graph": 0,
+  "degree_columns_agree_with_existing_cached_graph": true,
+  "exact_score_tied_groups_gt1": 558,
+  "rows_in_exact_score_ties": 24920,
+  "positive_score_tied_groups_gt1": 557,
+  "TopK": [
+    {
+      "universe": "all_original_candidates",
+      "K": 100,
+      "count": 100,
+      "known_seed_count": 0,
+      "boundary_score": 0.0006432530711271881,
+      "boundary_tie_size": 1,
+      "selected_boundary_ties": 1,
+      "tie_rule": "score descending, original v4/networkID ascending; do not expandK for ties"
+    },
+    {
+      "universe": "all_original_candidates",
+      "K": 500,
+      "count": 500,
+      "known_seed_count": 0,
+      "boundary_score": 0.00027045235776177834,
+      "boundary_tie_size": 1,
+      "selected_boundary_ties": 1,
+      "tie_rule": "score descending, original v4/networkID ascending; do not expandK for ties"
+    },
+    {
+      "universe": "all_original_candidates",
+      "K": 1000,
+      "count": 1000,
+      "known_seed_count": 0,
+      "boundary_score": 0.00018335006017615368,
+      "boundary_tie_size": 1,
+      "selected_boundary_ties": 1,
+      "tie_rule": "score descending, original v4/networkID ascending; do not expandK for ties"
+    },
+    {
+      "universe": "v5_pair_agreement_subset",
+      "K": 100,
+      "count": 100,
+      "known_seed_count": 0,
+      "boundary_score": 0.00036841923567085586,
+      "boundary_tie_size": 1,
+      "selected_boundary_ties": 1,
+      "tie_rule": "score descending, original v4/networkID ascending; do not expandK for ties"
+    },
+    {
+      "universe": "v5_pair_agreement_subset",
+      "K": 500,
+      "count": 500,
+      "known_seed_count": 0,
+      "boundary_score": 0.00016164395674094197,
+      "boundary_tie_size": 1,
+      "selected_boundary_ties": 1,
+      "tie_rule": "score descending, original v4/networkID ascending; do not expandK for ties"
+    },
+    {
+      "universe": "v5_pair_agreement_subset",
+      "K": 1000,
+      "count": 1000,
+      "known_seed_count": 0,
+      "boundary_score": 0.0001072672741981786,
+      "boundary_tie_size": 1,
+      "selected_boundary_ties": 1,
+      "tie_rule": "score descending, original v4/networkID ascending; do not expandK for ties"
+    }
+  ],
+  "tie_rule": "Keep original64bit score, descending, then ascending original Gene ID. No rounding-based tie merging.",
+  "v5_rank_scope": "rank refers to12411 pair-agreement subset; original_candidate_rank retained, not equivalent to whole-network TopK.",
+  "provenance_limit": "No direct raw MaizeMine export replay. Pair agreement only against available derived subset.16 conflicts quarantined;10902 uncovered strict mappings remain pending. No ambiguous relationship selected.",
+  "input_hashes": {
+    "all_nodes": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_development_INM_v1\\candidate_ranking_20261125_v1\\results\\kernel_scores_all_network_nodes.csv",
+      "sha256": "55f13e01698f7b554cb2596d73b25c4c23e2e133ee55459e7e6dc9168e7ce4e1"
+    },
+    "candidates": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_development_INM_v1\\candidate_ranking_20261125_v1\\results\\kernel_candidates_all.csv",
+      "sha256": "1f20c7a3a05d4300e6e6a1f150c4589180d74445426c3d7e67d9e4e264ec1d19"
+    },
+    "strict_v5": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_development_INM_v1\\candidate_ranking_20261125_v1\\results\\kernel_candidates_b73v5_strict.csv",
+      "sha256": "a05efb81dffc0272d2a89d948740c773105eca59bdb6196a63e0300546b88e75"
+    },
+    "mapping": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_development_INM_v1\\candidate_ranking_20261125_v1\\results\\kernel_gene_id_mapping_all_nodes.csv",
+      "sha256": "d019c41fe5cdd25978e0e159cca2e804b9e1b3d34d2e907373b8e13e43f9d05b"
+    },
+    "official_bridge": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\B73v4_to_B73v5_official.tsv",
+      "sha256": "7bd5ed2692235b1eec100022c35fdab17075db58515393c6d32ee53824924cee"
+    },
+    "available_MaizeMine_derived_pairs": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\inputs\\flowering_v5_strict_1to1_13546.csv",
+      "sha256": "120dcab952fcfaf09d8a1e3d4a31f4c26cbc33e0988337eca217c63f8b51342a"
+    },
+    "seeds": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_development_INM_v1\\inputs\\62kernel.txt",
+      "sha256": "f25c32079fde3d6b88420eef51685137fa33cf3476e741cb2df0e9c1feaca9c1"
+    }
+  }
+}

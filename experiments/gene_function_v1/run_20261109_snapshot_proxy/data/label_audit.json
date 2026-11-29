@@ -1,0 +1,41 @@
+{
+  "target_tier": "snapshot_proxy",
+  "ontology_version": "releases/2026-07-26",
+  "all_graph_GO_nodes": 7277,
+  "all_graph_GO_pairs": 187842,
+  "all_graph_GO_genes": 30337,
+  "genes_with_GO_and_domain": 25912,
+  "genes_with_neither_GO_nor_domain": 12366,
+  "pannzer_rows": 328689,
+  "pannzer_gene_GO_pairs": 167519,
+  "pannzer_pairs_in_graph": 167519,
+  "label_filters": {
+    "exact_pannzer_pairs": 167151,
+    "possible_pannzer_ancestor_pairs": 6554,
+    "root_obsolete_or_unresolved_pairs": 1927
+  },
+  "eligible_pairs": 10617,
+  "eligible_genes": 5578,
+  "eligible_by_branch": {
+    "BP": {
+      "genes": 2106,
+      "pairs": 2972,
+      "terms": 710
+    },
+    "CC": {
+      "genes": 1352,
+      "pairs": 1924,
+      "terms": 278
+    },
+    "MF": {
+      "genes": 4180,
+      "pairs": 5721,
+      "terms": 646
+    }
+  },
+  "ambiguous_alias_keys": 21218,
+  "graph_evidence_ids": [
+    "EVIDENCE:eeeb144e047b247d"
+  ],
+  "paper_level_references_available": false
+}

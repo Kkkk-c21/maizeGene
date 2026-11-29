@@ -1,0 +1,85 @@
+{
+  "scope": "Internal replay of public INM training labels, with paired feature ablations",
+  "source_commit": "4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb",
+  "workbook_sha256": "82db4a703c0c25bd2901d510dd25928771c7216c133bee9aaad65297ae0f34bf",
+  "seed": 20261112,
+  "outer_train": 55,
+  "outer_validation": 13,
+  "outer_stratified": false,
+  "grid": {
+    "fit_intercept": [
+      true,
+      false
+    ],
+    "solver": [
+      "newton-cg",
+      "lbfgs",
+      "liblinear",
+      "sag",
+      "saga"
+    ],
+    "random_state": [
+      0
+    ],
+    "max_iter": [
+      10000
+    ]
+  },
+  "python": "3.12.7",
+  "scikit_learn": "1.5.1",
+  "numpy": "1.26.4",
+  "openpyxl": "3.1.5",
+  "metrics": {
+    "integrative": {
+      "roc_auc": {
+        "mean": 0.8939880952380953,
+        "sd": 0.09411657555778848
+      },
+      "f1": {
+        "mean": 0.8605393381128676,
+        "sd": 0.07558263419904991
+      },
+      "average_precision": {
+        "mean": 0.8763907155454774,
+        "sd": 0.10997032787631773
+      },
+      "repeats": 20,
+      "repeats_with_convergence_warnings": 0,
+      "repeats_with_selected_fit_at_iteration_limit": 0
+    },
+    "interactome": {
+      "roc_auc": {
+        "mean": 0.7515079365079365,
+        "sd": 0.12531818912702616
+      },
+      "f1": {
+        "mean": 0.7219347400965048,
+        "sd": 0.1350061536031546
+      },
+      "average_precision": {
+        "mean": 0.7619865391442773,
+        "sd": 0.15144283627194866
+      },
+      "repeats": 20,
+      "repeats_with_convergence_warnings": 0,
+      "repeats_with_selected_fit_at_iteration_limit": 0
+    },
+    "expression": {
+      "roc_auc": {
+        "mean": 0.9062301587301587,
+        "sd": 0.10313709073214429
+      },
+      "f1": {
+        "mean": 0.8159833303950951,
+        "sd": 0.12924984997216546
+      },
+      "average_precision": {
+        "mean": 0.8982679909926933,
+        "sd": 0.1127470726430808
+      },
+      "repeats": 20,
+      "repeats_with_convergence_warnings": 0,
+      "repeats_with_selected_fit_at_iteration_limit": 0
+    }
+  }
+}

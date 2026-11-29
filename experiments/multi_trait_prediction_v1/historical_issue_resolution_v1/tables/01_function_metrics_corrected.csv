@@ -1,0 +1,13 @@
+trait,method,Top50_hit,appearances,unique_genes,median_degree,onehop_appearances,onlytwohop_appearances,farther_or_unreachable,positive_function_score_appearances,function_metric_status,function_metric_note
+TBN,LR_L2,False,1083,56,44,427,557,99,NA,NA,"not assessed, old0wasmissingnessbug"
+TBN,LR_L2,True,17,1,1123,17,0,0,NA,NA,"not assessed, old0wasmissingnessbug"
+TBN,SD_author,False,1085,57,44,429,557,99,NA,NA,"not assessed, old0wasmissingnessbug"
+TBN,SD_author,True,15,1,1123,15,0,0,NA,NA,"not assessed, old0wasmissingnessbug"
+kernel,LR_PU,False,1684,62,104,878,734,72,1506,EVALUATED,actual storedfunctional score count
+kernel,LR_PU,True,16,5,14,16,0,0,15,EVALUATED,actual storedfunctional score count
+kernel,N,False,1658,62,107.5,852,734,72,1493,EVALUATED,actual storedfunctional score count
+kernel,N,True,42,3,14,42,0,0,28,EVALUATED,actual storedfunctional score count
+kernel,NF,False,1663,62,104,857,734,72,1484,EVALUATED,actual storedfunctional score count
+kernel,NF,True,37,5,135,37,0,0,37,EVALUATED,actual storedfunctional score count
+kernel,RA_twohop,False,1696,62,104,890,734,72,NA,NA,"not assessed, old0wasmissingnessbug"
+kernel,RA_twohop,True,4,2,1272.5,4,0,0,NA,NA,"not assessed, old0wasmissingnessbug"

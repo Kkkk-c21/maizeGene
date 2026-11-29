@@ -1,0 +1,345 @@
+{
+  "network_nodes": 30966,
+  "components": 51,
+  "coverage": [
+    {
+      "trait": "kernel",
+      "known_positive": 62,
+      "network_covered": 62,
+      "strict_v5_mapped": 60,
+      "isolated_positive": 0,
+      "has_direct_other_positive": 37,
+      "only_twohop_to_other_positive": 23,
+      "farther_than_two_connected": 2,
+      "unreachable_from_all_other_positives": 0,
+      "heldout_positive_appearances": 1700,
+      "fold_onehop": 894,
+      "fold_only_twohop": 734,
+      "fold_farther_connected": 72,
+      "fold_unreachable": 0
+    },
+    {
+      "trait": "TBN",
+      "known_positive": 57,
+      "network_covered": 57,
+      "strict_v5_mapped": 53,
+      "isolated_positive": 0,
+      "has_direct_other_positive": 24,
+      "only_twohop_to_other_positive": 28,
+      "farther_than_two_connected": 4,
+      "unreachable_from_all_other_positives": 1,
+      "heldout_positive_appearances": 1100,
+      "fold_onehop": 444,
+      "fold_only_twohop": 557,
+      "fold_farther_connected": 80,
+      "fold_unreachable": 19
+    }
+  ],
+  "methods": [
+    {
+      "trait": "TBN",
+      "method": "LR_L2",
+      "positive_count": 57,
+      "positive_appearances": 1100,
+      "display_Top50_hits": 17,
+      "expected_Top50_hits": 17.0,
+      "mean_Recall50": 0.015454545454545453,
+      "sd_repeat_Recall50": 0.034320469824421544,
+      "unique_Top50_genes_display": 1,
+      "Top50_gene_IDs": "Zm00001d033859",
+      "median_all_heldout_rank": 9934.5,
+      "zero_degree_positive_appearances": 0,
+      "onehop_hit50": 17,
+      "onlytwohop_hit50": 0,
+      "far_or_unreachable_hit50": 0
+    },
+    {
+      "trait": "TBN",
+      "method": "SD_author",
+      "positive_count": 57,
+      "positive_appearances": 1100,
+      "display_Top50_hits": 15,
+      "expected_Top50_hits": 14.857142857142858,
+      "mean_Recall50": 0.013506493506493506,
+      "sd_repeat_Recall50": 0.03233845521482486,
+      "unique_Top50_genes_display": 1,
+      "Top50_gene_IDs": "Zm00001d033859",
+      "median_all_heldout_rank": 9548.0,
+      "zero_degree_positive_appearances": 0,
+      "onehop_hit50": 15,
+      "onlytwohop_hit50": 0,
+      "far_or_unreachable_hit50": 0
+    },
+    {
+      "trait": "kernel",
+      "method": "LR_PU",
+      "positive_count": 62,
+      "positive_appearances": 1700,
+      "display_Top50_hits": 16,
+      "expected_Top50_hits": 16.0,
+      "mean_Recall50": 0.009411764705882352,
+      "sd_repeat_Recall50": 0.02167370289279237,
+      "unique_Top50_genes_display": 5,
+      "Top50_gene_IDs": "Zm00001d003543|Zm00001d003776|Zm00001d022480|Zm00001d034111|Zm00001d049576",
+      "median_all_heldout_rank": 1986.5,
+      "zero_degree_positive_appearances": 0,
+      "onehop_hit50": 16,
+      "onlytwohop_hit50": 0,
+      "far_or_unreachable_hit50": 0
+    },
+    {
+      "trait": "kernel",
+      "method": "N",
+      "positive_count": 62,
+      "positive_appearances": 1700,
+      "display_Top50_hits": 42,
+      "expected_Top50_hits": 42.0,
+      "mean_Recall50": 0.024705882352941168,
+      "sd_repeat_Recall50": 0.029179115514638743,
+      "unique_Top50_genes_display": 3,
+      "Top50_gene_IDs": "Zm00001d003776|Zm00001d022480|Zm00001d049576",
+      "median_all_heldout_rank": 5242.0,
+      "zero_degree_positive_appearances": 0,
+      "onehop_hit50": 42,
+      "onlytwohop_hit50": 0,
+      "far_or_unreachable_hit50": 0
+    },
+    {
+      "trait": "kernel",
+      "method": "NF",
+      "positive_count": 62,
+      "positive_appearances": 1700,
+      "display_Top50_hits": 37,
+      "expected_Top50_hits": 37.0,
+      "mean_Recall50": 0.021764705882352936,
+      "sd_repeat_Recall50": 0.03706679219044511,
+      "unique_Top50_genes_display": 5,
+      "Top50_gene_IDs": "Zm00001d002098|Zm00001d022480|Zm00001d034111|Zm00001d034253|Zm00001d045089",
+      "median_all_heldout_rank": 3584.5,
+      "zero_degree_positive_appearances": 0,
+      "onehop_hit50": 37,
+      "onlytwohop_hit50": 0,
+      "far_or_unreachable_hit50": 0
+    },
+    {
+      "trait": "kernel",
+      "method": "RA_twohop",
+      "positive_count": 62,
+      "positive_appearances": 1700,
+      "display_Top50_hits": 4,
+      "expected_Top50_hits": 4.0,
+      "mean_Recall50": 0.002352941176470588,
+      "sd_repeat_Recall50": 0.0115850815039372,
+      "unique_Top50_genes_display": 2,
+      "Top50_gene_IDs": "Zm00001d005016|Zm00001d018971",
+      "median_all_heldout_rank": 7280.0,
+      "zero_degree_positive_appearances": 0,
+      "onehop_hit50": 4,
+      "onlytwohop_hit50": 0,
+      "far_or_unreachable_hit50": 0
+    }
+  ],
+  "recovery_concentration": [
+    {
+      "trait": "TBN",
+      "method": "LR_L2",
+      "gene_id_v4": "Zm00001d033859",
+      "Top50_hit_appearances": 17,
+      "test_appearances": 17,
+      "share_of_all_Top50_hits": 1.0
+    },
+    {
+      "trait": "TBN",
+      "method": "SD_author",
+      "gene_id_v4": "Zm00001d033859",
+      "Top50_hit_appearances": 15,
+      "test_appearances": 17,
+      "share_of_all_Top50_hits": 1.0
+    },
+    {
+      "trait": "kernel",
+      "method": "LR_PU",
+      "gene_id_v4": "Zm00001d003543",
+      "Top50_hit_appearances": 1,
+      "test_appearances": 33,
+      "share_of_all_Top50_hits": 0.0625
+    },
+    {
+      "trait": "kernel",
+      "method": "LR_PU",
+      "gene_id_v4": "Zm00001d003776",
+      "Top50_hit_appearances": 9,
+      "test_appearances": 35,
+      "share_of_all_Top50_hits": 0.5625
+    },
+    {
+      "trait": "kernel",
+      "method": "LR_PU",
+      "gene_id_v4": "Zm00001d022480",
+      "Top50_hit_appearances": 4,
+      "test_appearances": 34,
+      "share_of_all_Top50_hits": 0.25
+    },
+    {
+      "trait": "kernel",
+      "method": "LR_PU",
+      "gene_id_v4": "Zm00001d034111",
+      "Top50_hit_appearances": 1,
+      "test_appearances": 22,
+      "share_of_all_Top50_hits": 0.0625
+    },
+    {
+      "trait": "kernel",
+      "method": "LR_PU",
+      "gene_id_v4": "Zm00001d049576",
+      "Top50_hit_appearances": 1,
+      "test_appearances": 22,
+      "share_of_all_Top50_hits": 0.0625
+    },
+    {
+      "trait": "kernel",
+      "method": "N",
+      "gene_id_v4": "Zm00001d003776",
+      "Top50_hit_appearances": 27,
+      "test_appearances": 35,
+      "share_of_all_Top50_hits": 0.6428571428571429
+    },
+    {
+      "trait": "kernel",
+      "method": "N",
+      "gene_id_v4": "Zm00001d022480",
+      "Top50_hit_appearances": 1,
+      "test_appearances": 34,
+      "share_of_all_Top50_hits": 0.023809523809523808
+    },
+    {
+      "trait": "kernel",
+      "method": "N",
+      "gene_id_v4": "Zm00001d049576",
+      "Top50_hit_appearances": 14,
+      "test_appearances": 22,
+      "share_of_all_Top50_hits": 0.3333333333333333
+    },
+    {
+      "trait": "kernel",
+      "method": "NF",
+      "gene_id_v4": "Zm00001d002098",
+      "Top50_hit_appearances": 1,
+      "test_appearances": 26,
+      "share_of_all_Top50_hits": 0.02702702702702703
+    },
+    {
+      "trait": "kernel",
+      "method": "NF",
+      "gene_id_v4": "Zm00001d022480",
+      "Top50_hit_appearances": 10,
+      "test_appearances": 34,
+      "share_of_all_Top50_hits": 0.2702702702702703
+    },
+    {
+      "trait": "kernel",
+      "method": "NF",
+      "gene_id_v4": "Zm00001d034111",
+      "Top50_hit_appearances": 11,
+      "test_appearances": 22,
+      "share_of_all_Top50_hits": 0.2972972972972973
+    },
+    {
+      "trait": "kernel",
+      "method": "NF",
+      "gene_id_v4": "Zm00001d034253",
+      "Top50_hit_appearances": 11,
+      "test_appearances": 23,
+      "share_of_all_Top50_hits": 0.2972972972972973
+    },
+    {
+      "trait": "kernel",
+      "method": "NF",
+      "gene_id_v4": "Zm00001d045089",
+      "Top50_hit_appearances": 4,
+      "test_appearances": 29,
+      "share_of_all_Top50_hits": 0.10810810810810811
+    },
+    {
+      "trait": "kernel",
+      "method": "RA_twohop",
+      "gene_id_v4": "Zm00001d005016",
+      "Top50_hit_appearances": 2,
+      "test_appearances": 27,
+      "share_of_all_Top50_hits": 0.5
+    },
+    {
+      "trait": "kernel",
+      "method": "RA_twohop",
+      "gene_id_v4": "Zm00001d018971",
+      "Top50_hit_appearances": 2,
+      "test_appearances": 23,
+      "share_of_all_Top50_hits": 0.5
+    }
+  ],
+  "TBN_paired": [
+    {
+      "metric": "Recall@20",
+      "mean_LR_minus_SD": 0.004545454545454544,
+      "repeat_sd": 0.019912992141599133,
+      "better_repeats": 5,
+      "worse_repeats": 0,
+      "equal_repeats": 95,
+      "p05": 0.0,
+      "median": 0.0,
+      "p95": 0.004545454545454287,
+      "p_value": "not calculated, repeated splits dependent"
+    },
+    {
+      "metric": "Recall@50",
+      "mean_LR_minus_SD": 0.0019480519480519478,
+      "repeat_sd": 0.012838585106807318,
+      "better_repeats": 3,
+      "worse_repeats": 0,
+      "equal_repeats": 97,
+      "p05": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "p_value": "not calculated, repeated splits dependent"
+    },
+    {
+      "metric": "Recall@100",
+      "mean_LR_minus_SD": 0.002727272727272727,
+      "repeat_sd": 0.015586055272524126,
+      "better_repeats": 3,
+      "worse_repeats": 0,
+      "equal_repeats": 97,
+      "p05": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "p_value": "not calculated, repeated splits dependent"
+    },
+    {
+      "metric": "Recall@500",
+      "mean_LR_minus_SD": 0.02645724984397753,
+      "repeat_sd": 0.05785881782965864,
+      "better_repeats": 27,
+      "worse_repeats": 5,
+      "equal_repeats": 68,
+      "p05": -0.0007177033492822923,
+      "median": 0.0,
+      "p95": 0.1818181818181818,
+      "p_value": "not calculated, repeated splits dependent"
+    },
+    {
+      "metric": "AP_known_positive_retrieval",
+      "mean_LR_minus_SD": 0.0010430845925874027,
+      "repeat_sd": 0.0030701172384938664,
+      "better_repeats": 72,
+      "worse_repeats": 28,
+      "equal_repeats": 0,
+      "p05": -0.00037325248977046493,
+      "median": 0.0001709986383391,
+      "p95": 0.00425275715412788,
+      "p_value": "not calculated, repeated splits dependent"
+    }
+  ],
+  "historical_scores_and_models_rerun": false,
+  "statistical_independent_split_tests": false,
+  "mapping_failures_excluded_from_original_v4_evaluation": 0
+}

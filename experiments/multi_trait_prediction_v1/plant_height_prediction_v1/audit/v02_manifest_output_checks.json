@@ -1,0 +1,32 @@
+[
+  {
+    "file": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\coverage_group_summary.csv",
+    "expected": "b7766d1b14b5eef4fffe8267d6b6d1956004572b91dd0420775ac2d4e6293206",
+    "actual": "b7766d1b14b5eef4fffe8267d6b6d1956004572b91dd0420775ac2d4e6293206",
+    "matches": true
+  },
+  {
+    "file": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\height_novel_candidates_v0_2.csv",
+    "expected": "66d77cd5d0debe298b7c1257a611675fd7416df5dafd5a9d4265274a0c7cf8f6",
+    "actual": "66d77cd5d0debe298b7c1257a611675fd7416df5dafd5a9d4265274a0c7cf8f6",
+    "matches": true
+  },
+  {
+    "file": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\height_predictions_v0_2.csv",
+    "expected": "84675d0289cb0be320d6e848c36e14d0cdc41f95891363fc1e438449d960fc31",
+    "actual": "84675d0289cb0be320d6e848c36e14d0cdc41f95891363fc1e438449d960fc31",
+    "matches": true
+  },
+  {
+    "file": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\modality_score_comparison.csv",
+    "expected": "f339eebffa897df70e5f31a885d1a7f0647fe72cd0abcb2a4f999ab5a48a541f",
+    "actual": "f339eebffa897df70e5f31a885d1a7f0647fe72cd0abcb2a4f999ab5a48a541f",
+    "matches": true
+  },
+  {
+    "file": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\v0_2_model_report.md",
+    "expected": "00f1cc34140f1b1a69cac596e96c5a9f72cc4bfc3d2d6c1a89e069850cbce6c4",
+    "actual": "00f1cc34140f1b1a69cac596e96c5a9f72cc4bfc3d2d6c1a89e069850cbce6c4",
+    "matches": true
+  }
+]

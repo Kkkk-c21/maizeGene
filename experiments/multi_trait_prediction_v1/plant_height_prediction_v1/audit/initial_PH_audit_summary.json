@@ -1,0 +1,61 @@
+{
+  "status": "ADMISSION_AUDIT_COMPLETE_MODEL_EVALUATION_BLOCKED",
+  "historical_v02_status": "exploratory_no_new_independent_test",
+  "historical_prediction_rows": 44303,
+  "historical_coverage_groups": {
+    "domain": 495,
+    "ortholog": 339,
+    "pan": 5397,
+    "domain|ortholog": 1180,
+    "domain|pan": 2206,
+    "ortholog|pan": 4823,
+    "domain|ortholog|pan": 23631,
+    "none": 6232
+  },
+  "historical_model_summary": {
+    "abstained_genes": 6232,
+    "genome_genes": 44303,
+    "insufficient_reference_genes": 0,
+    "novel_scored_genes": 37613,
+    "reference_genes": 44261,
+    "scored_genes": 38071
+  },
+  "historical_train29": 29,
+  "historical_train29_functional_broad": 1,
+  "historical_train29_standardized_mature_PH_functional_confirmed": 0,
+  "raw_corrected_evidence_rows": 4469,
+  "registry_rows": 4479,
+  "unique_mapped_genes": 384,
+  "A_unique_genes": 6,
+  "A_symbols": [
+    "fzt/dcl101",
+    "par1",
+    "br2",
+    "rth1",
+    "GI1",
+    "ZmMADS1"
+  ],
+  "A_in_genome": 6,
+  "A_in_strict_common_space": 5,
+  "A_in_BP": 6,
+  "A_in_InterPro": 5,
+  "A_in_Pfam": 5,
+  "A_direct_PH_GO": 0,
+  "A_card_PH_keyword": 2,
+  "A_standardized_mature_PH_cohort": 0,
+  "original3_functional_strict_common": 2,
+  "confirmed_QTL_intervals_local_fields": 0,
+  "QTL_placeholders": 112,
+  "mapping_status_record_counts": {
+    "UNRESOLVED": 3902,
+    "OFFICIAL_V4_RECIPROCAL_1TO1": 101,
+    "OFFICIAL_ALIAS_EXACT_UNIQUE": 56,
+    "OFFICIAL_V3_UNIQUE_TO_V4_RECIPROCAL_V5": 419,
+    "CURATED_NATIVE_V5_PAR1_NOT_STRICT_V4_MAPPING": 1
+  },
+  "new_models_run": false,
+  "recall_computed": false,
+  "no_sealed_payloads_opened": true,
+  "biological_review": "single assistant review with provenance; not independent biological dual review",
+  "no_exhaustive_literature_claim": true
+}

@@ -1,0 +1,856 @@
+{
+  "scope": "Public-source read-only audit of Han et al. Extended Data Fig.9a. No model training, D-drive writes, sealed labels, or UI.",
+  "sources": {
+    "han2023": {
+      "doi": "10.1038/s41588-022-01262-1",
+      "url": "https://www.nature.com/articles/s41588-022-01262-1",
+      "local_text": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt"
+    },
+    "liu2020_direct_ref43": {
+      "doi": "10.1105/tpc.19.00934",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7203946/",
+      "title": "High-Throughput CRISPR/Cas9 Mutagenesis Streamlines Trait Gene Identification in Maize",
+      "journal": "The Plant Cell 32,1397–1413 (2020)"
+    },
+    "liu2020_indirect_cubic": {
+      "doi": "10.1186/s13059-020-1930-x",
+      "url": "https://link.springer.com/article/10.1186/s13059-020-1930-x",
+      "title": "CUBIC: an atlas of genetic architecture promises directed maize improvement",
+      "relationship": "Explicitly cited by the direct CRISPR paper for its GWAS population and candidate selection; not the literal ref43 of Han."
+    },
+    "cubic_author_gwas_archive": {
+      "doi": "10.6084/m9.figshare.12220367.v1",
+      "url": "https://figshare.com/articles/dataset/GWAS_results/12220367",
+      "discovered_from": "http://maizego.org/Resources.html",
+      "relationship": "Author resource page links archive; contains significant SNPs and QTL results, not a proven Fig9a gene list."
+    },
+    "florid2016": {
+      "doi": "10.1093/nar/gkv1054",
+      "url": "https://academic.oup.com/nar/article/44/D1/D1167/2502597",
+      "title": "FLOR-ID: an interactive database of flowering-time gene networks in Arabidopsis thaliana",
+      "official_content_mirror": "https://oup.silverchair-cdn.com/article-minimal/2502597",
+      "author_institution_record": "https://orbi.uliege.be/handle/2268/186136"
+    },
+    "florid_adapter": {
+      "url": "https://github.com/guillaumelobet/florid_araport",
+      "tree_sha": "e68ef60136169e5deab376dfff107a32209bbe42",
+      "relationship": "FLOR-ID coauthor-owned adapter repository; only a gene-detail proxy and an unimplemented list function, no database export."
+    }
+  },
+  "publication_anchors": [
+    {
+      "file": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt",
+      "line": 131,
+      "text": "FT is an important agronomic trait involved in the adaptation of maize to a wide range of climates worldwide40,41,42. Although many key FT genes in maize have been cloned (Supplementary Table 11), much remains to be learned about the genetic control and molecular mechanisms underlying this trait. To explore the potential regulating networks, we constructed a prediction model based on the integrative map and a machine learning method using known FT genes (functionally cloned FT genes in maize and maize homologs of FT genes cloned in other species) as the training dataset (Methods, Extended Data Fig. 8 and Supplementary Figs. 13 and 14). The model showed high prediction accuracy and different layers of the interaction map had variable prediction power, with area under the curve (AUC) values ranging from 0.67 to 0.93 (Fig. 5a and Supplementary Fig. 14). We predicted that 2,651 genes are associated with FT (Supplementary Table 12), reflecting the highly complex molecular mechanism underling FT in maize. We assessed the SD between each known validated FT gene and all predicted FT genes. The predicted FT genes had significantly lower SD values (to well-known FT genes) compared to those obtained against background genes (Fig. 5b). Compared to background genes, the predicted FT genes were significantly enriched both in the Arabidopsis homology dataset and in a genome-wide association study of single-nucleotide polymorphisms43 associated with FT(Extended Data Fig. 9a)."
+    },
+    {
+      "file": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt",
+      "line": 380,
+      "text": "Liu, H.-J. et al. High-throughput CRISPR/Cas9 mutagenesis streamlines trait gene identification in maize. Plant Cell 32, 1397–1413 (2020)."
+    },
+    {
+      "file": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt",
+      "line": 651,
+      "text": "a, Percentage of predicted flowering time genes supported by other, related evidence for effects on flowering time. Homolog represents genes that are homologs to Arabidopsis FT genes identified in the FLOR-ID flowering time database (http://www.phytosystems.ulg.ac.be/florid/). SNPs-GWAS refers to genes with FT association signals identified in maize by Liu et al.43. Others denotes genes for which there is no known functional evidence for an effect on flowering time. b, Eight molecular pathways were predicted to be associated with flowering time in maize."
+    }
+  ],
+  "direct_citation_resolution": {
+    "status": "VERIFIED",
+    "reference_number": 43,
+    "paper_source_id": "liu2020_direct_ref43",
+    "conclusion": "Both main text and Extended Data Fig9a cite the CRISPR/trait-gene-identification paper directly; it must not be silently replaced by the CUBIC Genome Biology paper.",
+    "indirect_chain": "The CRISPR Methods explicitly cite Liu et al.2020 CUBIC for GWAS/QTL candidates and report 243 flowering-time candidates in one selection group. This does not establish the exact genes Han used for Fig9a.",
+    "author_fig9a_support_genes": "UNRESOLVED: no author-identified complete Fig9a SNPs-GWAS Gene ID list, SNP-to-gene rule, window, trait subset, or genome-version conversion recovered."
+  },
+  "external_gwas_downloads": {
+    "direct_paper_supplement_zip": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_original_supplementary.zip",
+    "zip_inventory": [
+      {
+        "name": "plcell_v32_5_1397_s1/",
+        "bytes": 0
+      },
+      {
+        "name": "plcell_v32_5_1397_s1/TPC2019-00934R1_PeerReview.docx",
+        "bytes": 45736
+      },
+      {
+        "name": "plcell_v32_5_1397_s1/TPC2019-LSB-00934R1_Revision_Checklist.pdf",
+        "bytes": 594202
+      },
+      {
+        "name": "plcell_v32_5_1397_s1/TPC2019-LSB-00934R1_Supplemental_Dataset_1.xlsx",
+        "bytes": 33385
+      },
+      {
+        "name": "plcell_v32_5_1397_s1/TPC2019-LSB-00934R1_Supplemental_Dataset_2.xlsx",
+        "bytes": 15926
+      },
+      {
+        "name": "plcell_v32_5_1397_s1/TPC2019-LSB-00934R1_Supplemental_Dataset_3.xlsx",
+        "bytes": 16583
+      },
+      {
+        "name": "plcell_v32_5_1397_s1/TPC2019-LSB-00934R1_Supplemental_Dataset_4.xlsx",
+        "bytes": 46155
+      },
+      {
+        "name": "plcell_v32_5_1397_s1/TPC2019-LSB-00934R1_Supplemental_Figures_and_Tables.pdf",
+        "bytes": 4262673
+      }
+    ],
+    "published_supplement_contents": "15 supplemental figures, two tables, and four datasets. Dataset1 mutant alleles; Dataset2 barcodes; Dataset3 capture primers; Dataset4 example phenotypes. These are not labeled as the Fig9a full GWAS support gene set.",
+    "indirect_CUBIC_source_data": "Actual original publisher QTL summaries and author-linked Figshare GWAS archive downloaded; 54 DTA/DTT/DTS sGWAS QTL rows and 49 hGWAS QTL rows in the original publisher tables.",
+    "causality_and_membership_limit": "QTL intervals are not causal genes. We did not expand intervals into genes or use all candidates to manufacture a Fig9a support list.",
+    "author_archive_SNP_table_profile": {
+      "physical_records_after_initial_header": 316198,
+      "repeated_header_records": 1,
+      "data_rows_excluding_repeated_header": 316197,
+      "columns": [
+        "Trait",
+        "Marker",
+        "Locus",
+        "Site",
+        "p",
+        "markerR2"
+      ],
+      "traits": {
+        "TL": 42643,
+        "EH": 27971,
+        "LNBE": 27688,
+        "ERN": 25290,
+        "ED": 20901,
+        "DTA": 19830,
+        "DTT": 19259,
+        "TBN": 19211,
+        "PH": 16759,
+        "STI": 10645,
+        "LNAE": 10416,
+        "EL": 10054,
+        "KW": 9652,
+        "AGC": 7777,
+        "TGNPL": 6852,
+        "KL": 6542,
+        "AGPA": 6378,
+        "ELW": 5246,
+        "HGW": 4430,
+        "ATI": 3480,
+        "ELL": 3414,
+        "KNPR": 3108,
+        "TW": 2665,
+        "SAI": 2239,
+        "TNKPE": 2137,
+        "CW": 655,
+        "EW": 349,
+        "GM": 309,
+        "KWPE": 159,
+        "LBT": 138
+      },
+      "gene_column": null,
+      "limitation": "No complete gene-ID support column; cannot use as a Fig9a membership list without an undisclosed SNP-to-gene mapping. This author-linked archive SNP file contains 30 trait labels including DTA and DTT but no DTS label, whereas the paper describes 23 traits: its exact correspondence to Han Fig9a is unconfirmed."
+    }
+  },
+  "florid": {
+    "initial_paper_gene_count": 306,
+    "count_status": "Reported by FLOR-ID database paper; the complete 306-member list was not recovered here.",
+    "original_NAR_supplement_retrieved": true,
+    "original_NAR_zip_path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_original_supplementary.zip",
+    "zip_members": [
+      {
+        "name": "nar-02303-data-e-2015-File005.pdf",
+        "bytes": 94407
+      }
+    ],
+    "supplement_inspection": "Single 6-page S1 PDF describes gene-list construction (UniProt/PubMed queries) and lists literature reviews grouped by process. It is not a 306-gene table; extracted text contains no complete AGI list. First rendered page confirms the methodological/review content.",
+    "supplement_pdf_structure": "Preflight UNAVAILABLE due object-pointer warnings although declared/enumerated/reader counts agree at 6; no trusted local page anchors are asserted.",
+    "historical_Han_version": "UNRESOLVED: Han gives the database URL, not retrieval date, database release, or complete Arabidopsis list.",
+    "Han_maize_homolog_mapping": "UNRESOLVED: no full source Arabidopsis-to-maize mapping, software/cutoff or one-to-many treatment recovered. Table14 only annotates the 20 selected validated genes and cannot substitute for the Fig9a whole-universe mapping.",
+    "website_status": "Old cited /florid/ URL returned404 via HTTP and HTTPS; flor-id.org HTTP404 and HTTPS SSL EOF. Failures retained in retrieval_log.json.",
+    "no_reconstructed_mapping": true
+  },
+  "background": {
+    "status": "UNRESOLVED",
+    "denominator": null,
+    "gene_list_path": null,
+    "description": "Main text compares predicted FT genes to background genes; Fig9a legend names Homolog, SNPs-GWAS and Others. The exact background universe, exclusion rules, gene IDs, denominator, and figure input table were not recovered.",
+    "cannot_equate_to": [
+      "All B73 protein coding genes",
+      "All 15231 prediction rows",
+      "Prediction rows excluding positives",
+      "Random matched subset"
+    ],
+    "repo_tree_scope": {
+      "commit": "4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb",
+      "truncated": false,
+      "blob_count": 105,
+      "code_markdown_count": 45,
+      "complete_tree_path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\author_repo_tree.json"
+    },
+    "repo_observation": "Complete fixed repository tree contains Section0–5 and no named Fig9a/FLOR-ID/GWAS/background plotting input. Locally available source/Markdown search did not disclose Fig9a set construction. Tree absence is not proof that authors never possessed the files.",
+    "no_source_data_link_observed": "Saved publisher HTML relevant links include article supplements, no Fig9a source-data spreadsheet link was recovered."
+  },
+  "original_figure": {
+    "official_url": "https://media.springernature.com/lw685/springer-static/esm/art%3A10.1038%2Fs41588-022-01262-1/MediaObjects/41588_2022_1262_Fig14_ESM.jpg",
+    "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\extended_data9_original.jpg",
+    "bytes": 80583,
+    "sha256": "dc1d3b4f5154337d3faadcafa5fc5f7572927c245fc96a7cd45dcf0795e97699",
+    "validation": "JPEG visually inspected via local image viewer, no UI automation.",
+    "displayed_percentages": [
+      {
+        "category": "Homolog",
+        "Prediction": 2.39,
+        "Background": 1.11
+      },
+      {
+        "category": "SNPs-GWAS",
+        "Prediction": 3.84,
+        "Background": 2.58
+      },
+      {
+        "category": "Others",
+        "Prediction": 93.96,
+        "Background": 96.35
+      }
+    ],
+    "limitation": "Displayed percentages do not identify members, denominators, overlap conventions, or enrichment test. No membership counts or sets were inferred from the rounded percentages."
+  },
+  "xlsx_profiles": [
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_capture_primers.xlsx",
+      "sheet": "Table S5",
+      "raw_shape": [
+        115,
+        4
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "ZmV3",
+        "sgRNA(19bp)",
+        "Primer_F",
+        "Primer_R"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_mutant_alleles.xlsx",
+      "sheet": "individual sgRNA",
+      "raw_shape": [
+        333,
+        9
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "TargetGene",
+        "sgRNA (20bp)",
+        "PAM",
+        "WT",
+        "ALT",
+        "Start",
+        "End",
+        "MutationSize",
+        "MutationType"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_mutant_alleles.xlsx",
+      "sheet": "Paired sgRNA",
+      "raw_shape": [
+        72,
+        8
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "TargetGene",
+        "HEAD-1",
+        "PAM-1",
+        "HEAD-2",
+        "PAM-2",
+        "Start_sgRNA1",
+        "End_sgRNA2",
+        "MutationType"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_hgwas.xlsx",
+      "sheet": "Additional_file_7",
+      "raw_shape": [
+        400,
+        12
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "Trait",
+        "Peak bin",
+        "Chr",
+        "Start",
+        "End",
+        "Interval",
+        "LRT",
+        "PVE (%)",
+        "Gene_counts",
+        "Assigned type",
+        "Possible causal genes from public studies",
+        "Reference"
+      ],
+      "DTA_DTT_DTS_rows": 49,
+      "DTA_DTT_DTS_counts": {
+        "DTA": 20,
+        "DTT": 19,
+        "DTS": 10
+      },
+      "interpretation": "QTL interval/peak records; not a complete gene-level FT support list and not proven Fig9a input."
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_sgwas.xlsx",
+      "sheet": "Additional_file_5",
+      "raw_shape": [
+        393,
+        14
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "Trait",
+        "Peak SNP",
+        "Chr",
+        "Start",
+        "End",
+        " Interval ",
+        "Additive effect",
+        "Normalized additive effecta",
+        "P",
+        "PVE (%)",
+        "Gene_counts",
+        "Assigned Type",
+        "Possible causal genes from other studies",
+        "Reference"
+      ],
+      "DTA_DTT_DTS_rows": 54,
+      "DTA_DTT_DTS_counts": {
+        "DTA": 22,
+        "DTT": 19,
+        "DTS": 13
+      },
+      "interpretation": "QTL interval/peak records; not a complete gene-level FT support list and not proven Fig9a input."
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\figshare_QTL information via hGWAS.xlsx",
+      "sheet": "Sheet1",
+      "raw_shape": [
+        468,
+        12
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "Trait",
+        "Peak bin",
+        "Chr",
+        "Start",
+        "End",
+        "Interval",
+        "LRT",
+        "PVE (%)",
+        "Gene_counts",
+        "Type",
+        "Genes",
+        "Reference"
+      ],
+      "DTA_DTT_DTS_rows": 82,
+      "DTA_DTT_DTS_counts": {
+        "DTT": 31,
+        "DTA": 26,
+        "DTS": 25
+      },
+      "interpretation": "QTL interval/peak records; not a complete gene-level FT support list and not proven Fig9a input."
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\figshare_QTL information via sGWAS.xlsx",
+      "sheet": "Sheet1",
+      "raw_shape": [
+        393,
+        14
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "Trait",
+        "Peak SNP",
+        "Chr",
+        "Start",
+        "End",
+        " Interval ",
+        "Additive effect",
+        "Normalized additive effecta",
+        "P",
+        "PVE (%)",
+        "Gene_counts",
+        "Type",
+        "Genes",
+        "Reference"
+      ],
+      "DTA_DTT_DTS_rows": 54,
+      "DTA_DTT_DTS_counts": {
+        "DTA": 22,
+        "DTT": 19,
+        "DTS": 13
+      },
+      "interpretation": "QTL interval/peak records; not a complete gene-level FT support list and not proven Fig9a input."
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_1.xlsx",
+      "sheet": "small (individual sgRNA)",
+      "raw_shape": [
+        333,
+        9
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "TargetGene",
+        "sgRNA (20bp)",
+        "PAM",
+        "WT",
+        "ALT",
+        "Start",
+        "End",
+        "MutationSize",
+        "MutationType"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_1.xlsx",
+      "sheet": "Large (between sgRNAs)",
+      "raw_shape": [
+        72,
+        8
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "TargetGene",
+        "HEAD-1",
+        "PAM-1",
+        "HEAD-2",
+        "PAM-2",
+        "Start_sgRNA1",
+        "End_sgRNA2",
+        "MutationType"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_2.xlsx",
+      "sheet": "Forward",
+      "raw_shape": [
+        32,
+        4
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "Plate ID",
+        "barcode",
+        "Universal primer",
+        "Amplification primer"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_2.xlsx",
+      "sheet": "Reverse",
+      "raw_shape": [
+        98,
+        4
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "Plate ID",
+        "barcode",
+        "Universal primer",
+        "Amplification primer"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_3.xlsx",
+      "sheet": "Supplemental Data Set 3",
+      "raw_shape": [
+        115,
+        4
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "ZmV3",
+        "sgRNA (19 bp)",
+        "Primer_F",
+        "Primer_R"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_4.xlsx",
+      "sheet": "zmtps14.1_T2_DSP_2018Hainan",
+      "raw_shape": [
+        236,
+        7
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "Line",
+        "Individual",
+        "Allele",
+        "Event",
+        "DTT",
+        "DTS",
+        "DTA"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_4.xlsx",
+      "sheet": "zmsbp22_T1_DSP_2018Yunnan",
+      "raw_shape": [
+        73,
+        7
+      ],
+      "header_excel_row": 1,
+      "columns": [
+        "Line",
+        "Individual",
+        "Allele",
+        "CAS9",
+        "DTT",
+        "DTS",
+        "DTA"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_4.xlsx",
+      "sheet": "zmsbp22_T1_SSP_2018Beijing",
+      "raw_shape": [
+        481,
+        4
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "18CBJZML541",
+        "3",
+        "D1",
+        "71"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_4.xlsx",
+      "sheet": "GRMZM2G331652_T1_DSP_2017Hainan",
+      "raw_shape": [
+        80,
+        8
+      ],
+      "header_excel_row": 1,
+      "columns": [
+        "Line",
+        "Individual",
+        "Allele",
+        "DTT",
+        "DTS",
+        "DTA",
+        "EH",
+        "PH"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_4.xlsx",
+      "sheet": "GRMZM2G331652_T2_Hainan&Jilin",
+      "raw_shape": [
+        154,
+        7
+      ],
+      "header_excel_row": 1,
+      "columns": [
+        "Line",
+        "Individual",
+        "Allele",
+        "DTT",
+        "DTS",
+        "DTA",
+        "LOC"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_4.xlsx",
+      "sheet": "zmbam1d_T3_2locations",
+      "raw_shape": [
+        68,
+        4
+      ],
+      "header_excel_row": 2,
+      "columns": [
+        "M26-Mutant",
+        "+",
+        "23.5",
+        "18YN"
+      ]
+    }
+  ],
+  "pdf_preflights": [
+    {
+      "schema": "pdf_read_preflight/1",
+      "verdict": "UNAVAILABLE",
+      "file": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_NAR_original_S1.pdf",
+      "sha256": "c1dee2ba8aa9ac41b4aed8f4f801941c1b76679868483e7f7f5b1a55720f8db3",
+      "declared_page_count": 6,
+      "enumerated_page_count": 6,
+      "reader_page_count": 6,
+      "warnings": [
+        "pypdf: Ignoring wrong pointing object 8 0 (offset 0)",
+        "pypdf: Ignoring wrong pointing object 10 0 (offset 0)",
+        "pypdf: Ignoring wrong pointing object 12 0 (offset 0)",
+        "pypdf: Ignoring wrong pointing object 14 0 (offset 0)",
+        "pypdf: Ignoring wrong pointing object 17 0 (offset 0)"
+      ],
+      "generated_at": "2026-11-24T08:18:01.805325+00:00",
+      "tool": "pdf_read_preflight/1.0.0"
+    },
+    {
+      "schema": "pdf_read_preflight/1",
+      "verdict": "PASS",
+      "file": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Figures_and_Tables.pdf",
+      "sha256": "ae161920a3bed65b9b45bd097417e80417f66a212b5166ce295443ae25a6c75e",
+      "declared_page_count": 17,
+      "enumerated_page_count": 17,
+      "reader_page_count": 17,
+      "warnings": [],
+      "generated_at": "2026-11-24T08:18:02.244546+00:00",
+      "tool": "pdf_read_preflight/1.0.0"
+    }
+  ],
+  "retrieval_log": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\retrieval_log.json",
+  "files": [
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\author_repo_tree.json",
+      "bytes": 31483,
+      "sha256": "6ff62a7a6148e419f8154c1147bd4adcc9bca2289ff99de3af447dc0f594b1ff"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_capture_primers.xlsx",
+      "bytes": 16554,
+      "sha256": "b8a461affdfe32c02a7338f3b65350a6c727842a8449d8649b6d65b172d4d760"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_mutant_alleles.xlsx",
+      "bytes": 32742,
+      "sha256": "b3771086f56042d167ecf638a9736b17abcd4336487db8d81b04c6eec5c50209"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_original_supplementary.zip",
+      "bytes": 4760680,
+      "sha256": "d3b04b7a545498e665651bac6537b47f81a4c72b9c29b73355995af65ec95cf5"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_oup_minimal.html",
+      "bytes": 506991,
+      "sha256": "c42e95ee1e63e22995201e9395815b6c55cda6643594baec1f3be8f8b4e0a4e0"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_pmc.html",
+      "bytes": 316486,
+      "sha256": "55ec1ff49e653163c815c582bf37cc06971a93bfaeb811e6ec0163095150203b"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_pmc_relevant_links.json",
+      "bytes": 9954,
+      "sha256": "d87653266628f5366c02e51494334dda13601d803a73f08fed5a191870dfa7c1"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_pmc_text.txt",
+      "bytes": 108389,
+      "sha256": "5f420a00d3df0447493e9401ff706b1dda949f1646caf2f10cfcdafd4ab4a357"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_1.xlsx",
+      "bytes": 33385,
+      "sha256": "4311f476a58f50f657b13a5a281291a90abe72ee4d1dba679554c3136b97c4e0"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_2.xlsx",
+      "bytes": 15926,
+      "sha256": "ad14e8f4521f68fc1d0d295b5c89a6450916ed46c8c0c8284a44ffbaa451d8a5"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_3.xlsx",
+      "bytes": 16583,
+      "sha256": "25e182ea19b55dbda42cd4433ed674574e7c5f2a47706f71db97a5b24d5b0107"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Dataset_4.xlsx",
+      "bytes": 46155,
+      "sha256": "bf9319f96a04476fc539f8044a847da1f4b619f19a10b545e6cc0661c36ed302"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_extracted\\TPC2019-LSB-00934R1_Supplemental_Figures_and_Tables.pdf",
+      "bytes": 4262673,
+      "sha256": "ae161920a3bed65b9b45bd097417e80417f66a212b5166ce295443ae25a6c75e"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplement_figures_tables_text.txt",
+      "bytes": 17831,
+      "sha256": "9ddbb010b61ff86a9ec54c44a652c511946004228c1ce3b3228135e8a286b3d4"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\crispr_supplementary.zip",
+      "bytes": 230,
+      "sha256": "3dbee073edfa10bed23f955fbe0345017269ad620b17c2318c93f9e60527a206"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_europepmc_search.json",
+      "bytes": 1170,
+      "sha256": "8765303fbb473b6fa0e539a5a9fb2ee70fd8c6c1c955e5ad7d0c36d9c492b486"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_figshare_gwas_metadata.json",
+      "bytes": 3184,
+      "sha256": "1af2e0c79e286172aa26f8a412f186672bd28ecb7a0bcaac54c1add184a0be10"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_hgwas.xlsx",
+      "bytes": 53353,
+      "sha256": "9aa77fb5947e8158e595830031440019e2460bab15769d237ed31330f535542c"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_hgwas_DTA_DTT_DTS_intervals.csv",
+      "bytes": 5000,
+      "sha256": "790450de4f8b97e46d7fac8bbbf61a3badb89945535202be16fff41c92109629"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_publisher.html",
+      "bytes": 635948,
+      "sha256": "d48b32a00e5fcf52fc49fe586ea0af35326f2bc27c8ec2c6e3413d9ee9961b52"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_sgwas.xlsx",
+      "bytes": 50618,
+      "sha256": "69956ec6fe3747ac921782add95db56ffaacc94fc8bdc86a91399452e34e8dbc"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_sgwas_DTA_DTT_DTS_intervals.csv",
+      "bytes": 5898,
+      "sha256": "86d2951b92e0ac543c3346ad871845f12f2d7a5dff55a2875edeac868a6164a2"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\cubic_sigSNP_svMLM.txt",
+      "bytes": 16799372,
+      "sha256": "4f10f59405dceb19e2571cd1e72231d90d5cc1c66371e68102c370236257fe5e"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\extended_data9_original.jpg",
+      "bytes": 80583,
+      "sha256": "dc1d3b4f5154337d3faadcafa5fc5f7572927c245fc96a7cd45dcf0795e97699"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\extended_data9_original_response",
+      "bytes": 80583,
+      "sha256": "dc1d3b4f5154337d3faadcafa5fc5f7572927c245fc96a7cd45dcf0795e97699"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\figshare_cubic_sigSNP_svMLM.rar",
+      "bytes": 3902184,
+      "sha256": "04318952b4f333f8451c00065dc3392c86e61daf29f45871e0a197148f5080f1"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\figshare_QTL information via hGWAS.xlsx",
+      "bytes": 54580,
+      "sha256": "3e17b2462c5e218fa5304b4a6684d2cf5fb442b52e8d21b853eef94ca40f1bd8"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\figshare_QTL information via sGWAS.xlsx",
+      "bytes": 50888,
+      "sha256": "b47877a092dc22438e03c23a08f8eba2b64d8b82f0f502c6ec664047021a992e"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_araport_main.py.txt",
+      "bytes": 786,
+      "sha256": "2d5756970ad89515909755f0aad439e7fd7f5056cba15ea01206ca8f26ecaf95"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_araport_metadata.yml.txt",
+      "bytes": 1118,
+      "sha256": "107b3ba143078ede70a6f7cca6d4a3adedd662833ec766d9691db402643f4e64"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_araport_tree.json",
+      "bytes": 1357,
+      "sha256": "ca3b6f13708a0e1fd4b39d28da9f9c7cf8fd42c88c909e91a2b7089a5fcb3790"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_author_update_poster.pdf",
+      "bytes": 15636371,
+      "sha256": "fd596fac144d1a2bf0df514d9ef15f24e55708c13b78e2628a81cce8ee1208ff"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_fulltext.xml",
+      "bytes": 50479,
+      "sha256": "13ea691981d1d595815286b5e0f6ad69faa64f29b7ffef3c5c42ca9847c0f009"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_NAR_original_S1.pdf",
+      "bytes": 94407,
+      "sha256": "c1dee2ba8aa9ac41b4aed8f4f801941c1b76679868483e7f7f5b1a55720f8db3"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_NAR_original_S1_text.txt",
+      "bytes": 23020,
+      "sha256": "d51b28b2d27a8f39dc30c238fbe46528107dcc18f31c381335a6e69d37b16c83"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_orbi_record.html",
+      "bytes": 40477,
+      "sha256": "5d7a0d6a9b1afa8bd4dce33959bdb0cb19a07ae1c3e9df1db49687d41321135a"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_original_supplementary.zip",
+      "bytes": 94571,
+      "sha256": "6122bfc591bfa17d328900667022a533efd30aa85f5b55f8017baecfc32b414f"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_oup_minimal.html",
+      "bytes": 125207,
+      "sha256": "59b5944ec9552e21b8681586cf3782c28b02c36a20e676ed829eaba79c9f5564"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_pmc.html",
+      "bytes": 21470,
+      "sha256": "64f234a05f28211792edf62f6da9b5146b8e09ad740cfcc2b5cf62d93f366999"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\florid_S1_firstpage.png",
+      "bytes": 274964,
+      "sha256": "aea0f1ae23d2f450380e281862dbac5b5fe4d3b0995fe4db4a4a8ef1ab91142a"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\maizego_resources.html",
+      "bytes": 35949,
+      "sha256": "9e6776cad214563de7920b3c61741e18500da300f86563595273df1da803884d"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\pdf_preflights.json",
+      "bytes": 1447,
+      "sha256": "b017b0303d09a5d44d219142837b57aba86c4e6f017a751653f02fa6d3983312"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\publisher_article_relevant_links.json",
+      "bytes": 2922,
+      "sha256": "a138c2b45266f3ed7e1150966845f14acdb6850e155a1271d1fce4da8f4ed6f3"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\publisher_article_text.txt",
+      "bytes": 161754,
+      "sha256": "9344a35d12d2da7a81e5ac22eb474185c3f78370de76b4e5325656b30f2a1b11"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\README.md",
+      "bytes": 2623,
+      "sha256": "e26d174e467f3609777f5d729a47ac690b46683e912f4bc7a32525c70c1034b6"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_external\\retrieval_log.json",
+      "bytes": 18025,
+      "sha256": "a1d60c570564ca2bece0f76bfcf2fb38766ba6b652e8186ef81ca10ea1879895"
+    }
+  ],
+  "reproduction_status": "Exact set-based reproduction of Extended Data Fig9a is not currently identifiable from recovered public material.",
+  "needed_from_authors": [
+    "Fig9a per-gene table with Prediction/Background and Homolog/GWAS/Others memberships",
+    "Background gene IDs and inclusion/exclusion rules",
+    "Historical FLOR-ID Arabidopsis export and maize homolog mapping",
+    "Exact Liu2020 GWAS support list and SNP/QTL-to-gene mapping rule",
+    "Fig9a plotting/statistical script and input files"
+  ]
+}

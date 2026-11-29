@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "folds": 92,
+  "traits": 28,
+  "metric_keys": 3680,
+  "positive_rank_records": 7200,
+  "raw_score_examples": 20,
+  "unchanged_semantic_seed_only_control": true,
+  "unchanged_INM_information_only_control": true,
+  "source_and_input_hashes": "PASS",
+  "input_hash_count": 54,
+  "new_embeddings": 0,
+  "code_sha256": {
+    "run_relaxed.py": "0f69dc10ac1991c700716642810e67617d6fd63f95fd9b8e1adaab331203683a",
+    "summarize_verify.py": "f3be7c484f74e0a6490b49dce59ea0e5736a16c56a5bbbe11e284c6d3334bf5e"
+  }
+}

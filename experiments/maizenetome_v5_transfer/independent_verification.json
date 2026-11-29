@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "source_hashes_rechecked": 21,
+  "unique_network_nodes_by_layer_rows": 67408,
+  "unambiguous_pairs_by_layer_rows": 52121,
+  "prior_lowconf_exclusion_reasons": {
+    "many_to_many": 926,
+    "one_to_many": 1157,
+    "many_to_one": 371,
+    "one_to_one": 12
+  },
+  "qph7_slim_example_related_hits": 140,
+  "qph7_screenshot_candidate_direct_reference_hits": 12,
+  "qph7_screenshot_candidate_direct_reference_ids": [
+    "Zm00001d002119",
+    "Zm00001d010948",
+    "Zm00001d012738",
+    "Zm00001d023810",
+    "Zm00001d026426",
+    "Zm00001d028840",
+    "Zm00001d033859",
+    "Zm00001d035476",
+    "Zm00001d042843",
+    "Zm00001d043489",
+    "Zm00001d045507",
+    "Zm00001d047673"
+  ],
+  "s3_published_ranks_at_most_30_pct_n": {
+    "Co-expression_Network": 16,
+    "Co-translation_Network": 26,
+    "Integrative_Omics_High_confidence": 17,
+    "Integrative_Omics_Low_confidence": 17,
+    "Interactome_High_confidence": 20,
+    "Interactome_Low_confidence": 24,
+    "Slim_Co-expression_Network": 25,
+    "Slim_Integrative_Omics_High_confidence": 20,
+    "Slim_Integrative_Omics_Low_confidence": 22
+  },
+  "s3_denominator_per_layer": 55,
+  "interface_cases_checked": 3
+}

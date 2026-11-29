@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "folds": 32,
+  "traits": 7,
+  "strict_A2_available": false,
+  "masked_S2_available": true,
+  "all_candidate_arrays_verified": true,
+  "masked_S2_scores_independently_recomputed_from_masked_chunks": true,
+  "INM_and_RRF_existing_cache_verified": true,
+  "model_reencoding": false,
+  "network_recomputed": false,
+  "D_files_modified": false,
+  "s2_max_abs_error": 0.0
+}

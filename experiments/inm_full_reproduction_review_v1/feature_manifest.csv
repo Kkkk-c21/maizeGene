@@ -1,0 +1,125 @@
+﻿feature,type,source,train_missing,candidate_missing,historical_prediction_used,R1_used
+Zm00001d028818,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d049543,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d003477,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d028905,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d019283,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d042453,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d033931,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d011876,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d024857,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d015366,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d033859,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d046599,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d047761,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d047522,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d003190,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d043175,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d013402,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d027656,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d033799,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d013259,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d007951,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d052781,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d034038,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d013465,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d041882,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d047632,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d051685,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d048703,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d048083,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d015618,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d005675,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d052316,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d020364,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d048373,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d018535,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d017241,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d050649,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d024778,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d016915,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d026231,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d016708,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d037894,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d045735,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d039135,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d034635,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d017526,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d043047,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d049020,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d003913,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d033680,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d041671,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d006212,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d037565,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d007949,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d029074,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d048474,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d008826,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d028216,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d039589,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d011301,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d023420,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d020971,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d031662,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d042212,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d049059,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d038806,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d000176,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+Zm00001d010752,distance,Interactome; Section0/data/edge-proteome-highconf.txt; Section1/code/NetInfo.r,0,0,54 chosen anchor columns per round,outer-train gene anchors only
+eccentricity,topology,Interactome; Section1/data/nodeinfo-proteome-highconf.txt,0,0,every round,every round
+closeness,topology,Interactome; Section1/data/nodeinfo-proteome-highconf.txt,0,0,every round,every round
+degree,topology,Interactome; Section1/data/nodeinfo-proteome-highconf.txt,0,0,every round,every round
+eigen_centrality,topology,Interactome; Section1/data/nodeinfo-proteome-highconf.txt,0,0,every round,every round
+trans-30-Embryo(15DAP),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-32-Endosperm(15DAP),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-23-1cmear,transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-27-1cmtassel,transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-31-Embryo(20DAP),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-33-Endosperm(20DAP),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-21-2mmear,transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-26-2mmtassel,transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-22-5mmear,transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-01-Root(6DAS),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-04-Seedling(6DAS),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-29-Kernel(6DAP),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-10-Leaf(14DAS),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-03-Root(14DAS),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-05-Seedling(14DAS),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-18-Stem(14DAS),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-15-Ear-leaf,transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-08-First_Leaf-N(V3),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-25-Inflorescence,transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-20-Internode(V6),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-19-Stem(V6),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-28-Tassel(V12),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-06-Topmost_Leaf-N(V3),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-02-Primary_Root(V1),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-16-SAM(V1),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-09-Third_Leaf(V3),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-17-SAM(V3),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-12-Tip_of_Stage_2_leaf-L(V5),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-11-Tip_of_Stage_2_Leaf-N(V5),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-14-Base_of_Stage_2_leaf-L(V5),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+trans-13-Base_of_Stage_2_Leaf-N(V5),transcriptome,Section0/data/slim-transcriptome.tpm; TPM original scale,0,0,every round,every round
+ribo-22-5mmear,translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-08-First_Leaf-N(V3),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-25-Inflorescence,translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-04-Seedling(6DAS),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-30-Embryo(15DAP),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-31-Embryo(20DAP),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-32-Endosperm(15DAP),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-33-Endosperm(20DAP),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-01-Root(6DAS),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-27-1cmtassel,translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-07-Topmost_Leaf-L(V3),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-02-Primary_Root(V1),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-16-SAM(V1),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-09-Third_Leaf(V3),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-17-SAM(V3),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-29-Kernel(6DAP),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-03-Root(14DAS),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-05-Seedling(14DAS),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-18-Stem(14DAS),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-24-Ear(V12),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round
+ribo-28-Tassel(V12),translatome,Section0/data/translatome.tpm; TPM original scale,0,0,every round,every round

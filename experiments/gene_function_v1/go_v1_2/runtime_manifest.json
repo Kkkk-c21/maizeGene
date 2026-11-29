@@ -1,0 +1,29 @@
+{
+  "environment": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "pandas": "3.0.3",
+    "scipy": "1.16.0",
+    "joblib": "1.4.2",
+    "pyarrow": "16.1.0"
+  },
+  "git_base": "af5fe5a",
+  "logs_sha256": {
+    "development_cv.log": "13dc1e2c7594a63847bfeddde6637b33a51e85b1d31b64d3c258721d079304be",
+    "feature_build.log": "f896bae921e341a8375b699bb356ff0c2f9d1a5a75c68aab73145017818b565c",
+    "feature_build_verified.log": "05f47dd185a11adcc1b534125a86a80026e8c9192c11847c6502ddcf72b661e8",
+    "final_fit.log": "b8866a4307c45624f5b9e16a0c8665167c39944f5c90af4609148858ce796f07",
+    "genome_prediction.log": "a0135ddbc2bdd1d0515fb86e42ff8950bcd8f6d38545e0c465803c11506e280d"
+  },
+  "run_order": [
+    "build_features.py",
+    "evaluate_models.py and train_models.py",
+    "predict_genome.py",
+    "test_models.py",
+    "summarize_results.py",
+    "validate_predictions.py",
+    "freeze_predictions.py",
+    "external source audit"
+  ],
+  "freeze_sha256": "e0c84539a07ca2770a86bd8f2faa256bf21e880e85fe1704371144718ddb2067"
+}

@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "explicit_label_or_association_removed": 1028192
+  },
+  "unsafe_historical_parent_vectors_used": false,
+  "new_embeddings": 0,
+  "slice_note": "S7 unchanged mean. S11 uses original true contextual E0 core plus separately cached source slots as in the historical V2 E6 representation; no claim of newly contextualizing added evidence.",
+  "direct_target_screen": "registered endpoint names/family assertions for test genes, known PMID source exclusion and explicit-label removal; uncertain indirect leakage may remain",
+  "network_changes": "N weighted mean by sum of weights; SD sum of weighted distance1 + .01 distance2; self distance0 excluded",
+  "auxiliary_weights": {
+    "functional": 1.0,
+    "strong_genetic": 0.8,
+    "GWAS_QTL_candidate": 0.4
+  },
+  "seed_dedup": "max weight per gene after test-gene and known-source exclusion"
+}

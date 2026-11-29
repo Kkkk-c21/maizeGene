@@ -1,0 +1,4037 @@
+{
+  "audit_date": "2026-11-24",
+  "scope": {
+    "roots": [
+      "D:\\cyq\\maizeGene",
+      "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\github_audit"
+    ],
+    "metadata_files": 2230,
+    "text_files_content_scanned_under25MiB": 911,
+    "text_content_size_bound_bytes": 26214400,
+    "larger_text_files_not_in_primary_scan": 26,
+    "additional_exact_term_rg_scan": "Exact FLOR-ID/phytosystems/reference43 DOI/title search additionally covered .py/.pl/.r/.md/.json/.csv/.txt/.tsv/.html including larger files, with maximum8matches shown per file. Infrastructure and protected path exclusions were maintained.",
+    "workbooks_header_inspected": 15,
+    "archives_directory_inspected": 5,
+    "protected_regex": "sealed|final[_-]?test|test[_-]?labels",
+    "protected_content_reads": 0,
+    "metadata_errors": [],
+    "limitation": "Infrastructure .git/.venv/node_modules/.pytest_cache/__pycache__ excluded. Binary DB/model/embedding/parquet payloads not read; workbook content beyond first5rows not generally scanned except specifically profiled author Table11/12/14. No claim of exhaustive absence inside unparsed payloads."
+  },
+  "evidence_status": {
+    "complete_author_FLOR_ID_Arabidopsis_gene_roster": "NOT_LOCATED in searched nonsealed text and inspected headers",
+    "complete_author_maize_homolog_roster_for_Figure9a": "NOT_LOCATED; Table14 provides only a selected20gene validation panel, not complete Figure9a evidence",
+    "complete_author_Liu2020_FT_GWAS_gene_roster": "NOT_LOCATED; bibliographic source identified; local GWAS Atlas snapshot has0matching source rows",
+    "author_background_definition_and_gene_ID_set": "NOT_CONFIRMED; caption refers to background but neither exact ID universe nor filtering rule located",
+    "author_Figure9a_input_table_and_plotting_script": "NOT_LOCATED; Section5 Draw_picture.py implements ROC/PR only",
+    "Table12": "VERIFIED2651unique original-v4 gene IDs; Id/Function only, no homolog/GWAS/background flags or rank",
+    "percentage_mutual_exclusivity": "CONTRADICTED under shared-denominator disjoint-partition and nearest0.01percent assumptions; actual overlap requires source lists and denominators"
+  },
+  "primary_local_evidence": [
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt",
+      "line": 133,
+      "text": "a, Distribution of the AUC values (n = 20) for different layers of the network map, obtained using machine learning to predict FT-related genes. The middle dot represents the mean value and the width of the left and right lines represents the s.d. b, Distribution of SD values for predicted FT genes and background genes to well-known FT genes. c, Validated FT genes (including well-known genes and those newly validated in this study) and their interacting genes could be classified into eight pathways. d,e, Validation of the function of Zm00001d021291 by CRISPR–Cas9-mediated gene editing. d, Two knockout alleles were obtained and tested. e, Mutants in Zm00001d021291 delay FT compared to WT plants. f–h, Validation of the function of Zm00001d006918 by CRISPR–Cas9-mediated gene editing. f, Schematic diagram of the gene model and mutations identified in two alleles. g, The Zm00001d006918-2 mutant shows delayed FT (in DTA) compared to the WT line. Scale bar, 5 cm. h, Two mutant alleles in Zm00001d006918 significantly delayed FT compared to WT plants. e,h, P values were calculated by one-sided, equal variance Student’s t-test. The box middle line represents the median, the box edges represent the 25th and 75th percentiles and the whiskers represent values that do not exceed more than 1.5 times the interquartile range; further outliers were marked individually. n indicates the total number of plants examined. JL: Gongzhuling, Jilin, China; YN: Xishuangbanna, Yunnan, China; HN: Sanya, Hainan, China. C, spring; X, summer; D, winter."
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt",
+      "line": 380,
+      "text": "Liu, H.-J. et al. High-throughput CRISPR/Cas9 mutagenesis streamlines trait gene identification in maize. Plant Cell 32, 1397–1413 (2020)."
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt",
+      "line": 650,
+      "text": "Extended Data Fig. 9 Predicted pathway associated with Flowering time in maize."
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article_text.txt",
+      "line": 651,
+      "text": "a, Percentage of predicted flowering time genes supported by other, related evidence for effects on flowering time. Homolog represents genes that are homologs to Arabidopsis FT genes identified in the FLOR-ID flowering time database (http://www.phytosystems.ulg.ac.be/florid/). SNPs-GWAS refers to genes with FT association signals identified in maize by Liu et al.43. Others denotes genes for which there is no known functional evidence for an effect on flowering time. b, Eight molecular pathways were predicted to be associated with flowering time in maize."
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\publisher_article.html",
+      "line": 463,
+      "text": "<meta name=\"citation_reference\" content=\"citation_journal_title=Plant Cell; citation_title=High-throughput CRISPR/Cas9 mutagenesis streamlines trait gene identification in maize; citation_author=H-J Liu; citation_volume=32; citation_publication_date=2020; citation_pages=1397-1413; citation_doi=10.1105/tpc.19.00934; citation_id=CR43\"/>"
+    }
+  ],
+  "reference43": {
+    "title": "High-throughput CRISPR/Cas9 mutagenesis streamlines trait gene identification in maize",
+    "authors": "Liu H.-J. et al.",
+    "year": 2020,
+    "doi": "10.1105/tpc.19.00934",
+    "stable_url": "https://doi.org/10.1105/tpc.19.00934",
+    "pmid": "32102844",
+    "source": "publisher_article.html line463 and bibliographic index; original GWAS supplementary gene list not available in scoped local assets"
+  },
+  "author_partial_Table14": {
+    "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+    "rows": 20,
+    "columns": [
+      "Gene",
+      "Cloned or homology",
+      "Pathway",
+      "Type",
+      "Function/gene symbol",
+      "Arabidopsis ortholog",
+      "Evidence"
+    ],
+    "cloned_or_homology_counts": {
+      "Cloned in maize": 2,
+      "Homology": 11,
+      "Without cloned or homology information": 7
+    },
+    "type_counts": {
+      "Positive": 5,
+      "Prediction": 15
+    },
+    "FLOR_ID_linked_rows_count": 9,
+    "FLOR_ID_linked_rows_in_Table12_count": 5,
+    "Liu2020_reference_rows": [
+      {
+        "gene": "Zm00001d042319",
+        "type": "Prediction",
+        "evidence": "Liu, H. et al. High-Throughput CRISPR/Cas9 Mutagenesis Streamlines Trait Gene Identification in Maize. The Plant Cell (2020) doi:10.1105/tpc.19.00934."
+      }
+    ]
+  },
+  "Table14_record_anchors": [
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 2,
+      "gene": "Zm00001d028905",
+      "classification": "Cloned in maize",
+      "type": "Positive",
+      "Arabidopsis_ortholog": "PHYB  (AT2G18790) PHYD  (AT4G16250)",
+      "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G18790 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT4G16250"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 3,
+      "gene": "Zm00001d042319",
+      "classification": "Cloned in maize",
+      "type": "Prediction",
+      "Arabidopsis_ortholog": "\\",
+      "evidence": "Liu, H. et al. High-Throughput CRISPR/Cas9 Mutagenesis Streamlines Trait Gene Identification in Maize. The Plant Cell (2020) doi:10.1105/tpc.19.00934."
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 4,
+      "gene": "Zm00001d006212",
+      "classification": "Homology",
+      "type": "Positive",
+      "Arabidopsis_ortholog": "APRR9  (AT2G46790) APRR5  (AT5G24470)",
+      "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G46790 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G24470"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 5,
+      "gene": "Zm00001d017241",
+      "classification": "Homology",
+      "type": "Positive",
+      "Arabidopsis_ortholog": "APRR1  (AT5G61380)",
+      "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G61380"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 7,
+      "gene": "Zm00001d049543",
+      "classification": "Homology",
+      "type": "Positive",
+      "Arabidopsis_ortholog": "LHY  (AT1G01060) CCA1  (AT2G46830)",
+      "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT1G01060 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G46830"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 8,
+      "gene": "Zm00001d006198",
+      "classification": "Homology",
+      "type": "Prediction",
+      "Arabidopsis_ortholog": "BBX18  (AT2G21320) BBX19  (AT4G38960)",
+      "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT4G38960"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 9,
+      "gene": "Zm00001d006918",
+      "classification": "Homology",
+      "type": "Prediction",
+      "Arabidopsis_ortholog": "HAM1  (AT5G64610) HAM2  (AT5G09740)",
+      "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G64610 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G09740"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 11,
+      "gene": "Zm00001d021291",
+      "classification": "Homology",
+      "type": "Prediction",
+      "Arabidopsis_ortholog": "APRR9  (AT2G46790) APRR5  (AT5G24470)",
+      "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G46790 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G24470"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 12,
+      "gene": "Zm00001d028173",
+      "classification": "Homology",
+      "type": "Prediction",
+      "Arabidopsis_ortholog": "FRL2  (AT1G31814) FRL1  (AT5G16320) FRL5  (AT5G27230)",
+      "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT1G31814 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G16320 \\\\\\"
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "csv_record_position_including_header": 14,
+      "gene": "Zm00001d043682",
+      "classification": "Homology",
+      "type": "Prediction",
+      "Arabidopsis_ortholog": "MSI4  (AT2G19520) MSI5  (AT4G29730)",
+      "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G19520"
+    }
+  ],
+  "candidate_resource_profiles": [
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_11.csv",
+      "rows": 68,
+      "columns": [
+        "ID",
+        "Type",
+        "Gene symbol",
+        "Description",
+        "reference"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_12.csv",
+      "rows": 2651,
+      "columns": [
+        "Id",
+        "Function"
+      ]
+    },
+    {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\full_prediction_publication\\supplementary_table_14.csv",
+      "rows": 20,
+      "columns": [
+        "Gene",
+        "Cloned or homology",
+        "Pathway",
+        "Type",
+        "Function/gene symbol",
+        "Arabidopsis ortholog",
+        "Evidence"
+      ],
+      "cloned_or_homology_counts": {
+        "Cloned in maize": 2,
+        "Homology": 11,
+        "Without cloned or homology information": 7
+      },
+      "type_counts": {
+        "Positive": 5,
+        "Prediction": 15
+      },
+      "rows_with_FLOR_ID_links": [
+        {
+          "gene": "Zm00001d028905",
+          "arabidopsis_ortholog": "PHYB  (AT2G18790) PHYD  (AT4G16250)",
+          "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G18790 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT4G16250",
+          "type": "Positive",
+          "in_Table12": false
+        },
+        {
+          "gene": "Zm00001d006212",
+          "arabidopsis_ortholog": "APRR9  (AT2G46790) APRR5  (AT5G24470)",
+          "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G46790 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G24470",
+          "type": "Positive",
+          "in_Table12": false
+        },
+        {
+          "gene": "Zm00001d017241",
+          "arabidopsis_ortholog": "APRR1  (AT5G61380)",
+          "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G61380",
+          "type": "Positive",
+          "in_Table12": false
+        },
+        {
+          "gene": "Zm00001d049543",
+          "arabidopsis_ortholog": "LHY  (AT1G01060) CCA1  (AT2G46830)",
+          "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT1G01060 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G46830",
+          "type": "Positive",
+          "in_Table12": false
+        },
+        {
+          "gene": "Zm00001d006198",
+          "arabidopsis_ortholog": "BBX18  (AT2G21320) BBX19  (AT4G38960)",
+          "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT4G38960",
+          "type": "Prediction",
+          "in_Table12": true
+        },
+        {
+          "gene": "Zm00001d006918",
+          "arabidopsis_ortholog": "HAM1  (AT5G64610) HAM2  (AT5G09740)",
+          "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G64610 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G09740",
+          "type": "Prediction",
+          "in_Table12": true
+        },
+        {
+          "gene": "Zm00001d021291",
+          "arabidopsis_ortholog": "APRR9  (AT2G46790) APRR5  (AT5G24470)",
+          "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G46790 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G24470",
+          "type": "Prediction",
+          "in_Table12": true
+        },
+        {
+          "gene": "Zm00001d028173",
+          "arabidopsis_ortholog": "FRL2  (AT1G31814) FRL1  (AT5G16320) FRL5  (AT5G27230)",
+          "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT1G31814 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G16320 \\\\\\",
+          "type": "Prediction",
+          "in_Table12": true
+        },
+        {
+          "gene": "Zm00001d043682",
+          "arabidopsis_ortholog": "MSI4  (AT2G19520) MSI5  (AT4G29730)",
+          "evidence": "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G19520",
+          "type": "Prediction",
+          "in_Table12": true
+        }
+      ],
+      "FLOR_ID_linked_rows_count": 9,
+      "FLOR_ID_linked_rows_in_Table12_count": 5,
+      "Liu2020_reference_rows": [
+        {
+          "gene": "Zm00001d042319",
+          "type": "Prediction",
+          "evidence": "Liu, H. et al. High-Throughput CRISPR/Cas9 Mutagenesis Streamlines Trait Gene Identification in Maize. The Plant Cell (2020) doi:10.1105/tpc.19.00934."
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\edges_gene_ortholog.csv",
+      "columns": [
+        "start_id",
+        "end_id",
+        "type",
+        "homology_type",
+        "target_perc_id",
+        "evidence_id",
+        "source_id",
+        "dataset_release_id"
+      ],
+      "first_two_rows": [
+        {
+          "start_id": "Zm00001eb274190",
+          "end_id": "BGIOSGA020710",
+          "type": "ORTHOLOG_OF",
+          "homology_type": "ortholog_one2many",
+          "target_perc_id": "95.7101",
+          "evidence_id": "EVIDENCE:compara_rice_1",
+          "source_id": "ensembl_compara",
+          "dataset_release_id": "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+        },
+        {
+          "start_id": "Zm00001eb389930",
+          "end_id": "BGIOSGA020710",
+          "type": "ORTHOLOG_OF",
+          "homology_type": "ortholog_one2many",
+          "target_perc_id": "95.5621",
+          "evidence_id": "EVIDENCE:compara_rice_1",
+          "source_id": "ensembl_compara",
+          "dataset_release_id": "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+        }
+      ],
+      "role": "general_Ensembl_Compara_orthology_not_author_FLOR_ID_roster"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\nodes_ortholog.csv",
+      "columns": [
+        "id",
+        "label",
+        "gene_id",
+        "symbol",
+        "species",
+        "taxon_id",
+        "source_id",
+        "dataset_release_id"
+      ],
+      "first_two_rows": [
+        {
+          "id": "BGIOSGA020710",
+          "label": "Gene",
+          "gene_id": "BGIOSGA020710",
+          "symbol": "",
+          "species": "Oryza sativa",
+          "taxon_id": "4530",
+          "source_id": "ensembl_compara",
+          "dataset_release_id": "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+        },
+        {
+          "id": "BGIOSGA021611",
+          "label": "Gene",
+          "gene_id": "BGIOSGA021611",
+          "symbol": "",
+          "species": "Oryza sativa",
+          "taxon_id": "4530",
+          "source_id": "ensembl_compara",
+          "dataset_release_id": "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+        }
+      ],
+      "role": "general_Ensembl_Compara_orthology_not_author_FLOR_ID_roster"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\neo4j\\import\\edges_gene_ortholog.csv",
+      "columns": [
+        "start_id",
+        "end_id",
+        "type",
+        "homology_type",
+        "target_perc_id",
+        "evidence_id",
+        "source_id",
+        "dataset_release_id"
+      ],
+      "first_two_rows": [
+        {
+          "start_id": "Zm00001eb274190",
+          "end_id": "BGIOSGA020710",
+          "type": "ORTHOLOG_OF",
+          "homology_type": "ortholog_one2many",
+          "target_perc_id": "95.7101",
+          "evidence_id": "EVIDENCE:compara_rice_1",
+          "source_id": "ensembl_compara",
+          "dataset_release_id": "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+        },
+        {
+          "start_id": "Zm00001eb389930",
+          "end_id": "BGIOSGA020710",
+          "type": "ORTHOLOG_OF",
+          "homology_type": "ortholog_one2many",
+          "target_perc_id": "95.5621",
+          "evidence_id": "EVIDENCE:compara_rice_1",
+          "source_id": "ensembl_compara",
+          "dataset_release_id": "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+        }
+      ],
+      "role": "general_Ensembl_Compara_orthology_not_author_FLOR_ID_roster"
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\neo4j\\import\\nodes_ortholog.csv",
+      "columns": [
+        "id",
+        "label",
+        "gene_id",
+        "symbol",
+        "species",
+        "taxon_id",
+        "source_id",
+        "dataset_release_id"
+      ],
+      "first_two_rows": [
+        {
+          "id": "BGIOSGA020710",
+          "label": "Gene",
+          "gene_id": "BGIOSGA020710",
+          "symbol": "",
+          "species": "Oryza sativa",
+          "taxon_id": "4530",
+          "source_id": "ensembl_compara",
+          "dataset_release_id": "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+        },
+        {
+          "id": "BGIOSGA021611",
+          "label": "Gene",
+          "gene_id": "BGIOSGA021611",
+          "symbol": "",
+          "species": "Oryza sativa",
+          "taxon_id": "4530",
+          "source_id": "ensembl_compara",
+          "dataset_release_id": "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719"
+        }
+      ],
+      "role": "general_Ensembl_Compara_orthology_not_author_FLOR_ID_roster"
+    }
+  ],
+  "local_GWAS_Atlas_reference43_check": {
+    "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\inputs\\gwas_association_result_for_maize.txt.gz",
+    "columns": [
+      "#GaP_id",
+      "Chr",
+      "Pos",
+      "Ref ver",
+      "StudyId",
+      "Environment",
+      "Sampling spot",
+      "Sampling year",
+      "Sampling condition",
+      "Species/Population",
+      "Sample size",
+      "Tissue",
+      "Trait",
+      "Trait accession",
+      "Penotype type",
+      "Genotype technology",
+      "GWAS model",
+      "Reported location",
+      "Effect allele",
+      "Effect allele frequence",
+      "P-value",
+      "R2(%)",
+      "Reported gene(S)",
+      "Gene symbol",
+      "QTL",
+      "PMID",
+      "Journal",
+      "Title",
+      "First author",
+      "Corresponding author",
+      "Published time"
+    ],
+    "matching_rows_count": 0,
+    "matching_rows": [],
+    "interpretation": "Only identifies entries in local GWAS Atlas snapshot; not automatically the original author Figure9a evidence set."
+  },
+  "author_plotting_code": {
+    "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\github_audit\\4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb\\Section5\\code\\Draw_picture.py",
+    "functions": [
+      {
+        "name": "tun_recall_precision",
+        "line": 27,
+        "end_line": 44
+      },
+      {
+        "name": "tune_ROC_curve",
+        "line": 45,
+        "end_line": 137
+      },
+      {
+        "name": "tune_PR_curve",
+        "line": 139,
+        "end_line": 232
+      }
+    ],
+    "entrypoint_lines": "233-237 reads train.xlsx and calls tune_ROC_curve; no Figure9a membership/background input",
+    "readme_path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\github_audit\\4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb\\Section5\\readme.md",
+    "readme_lines": "29-30 explicitly describe ROC-AUC and PR curves",
+    "canonical_source_url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/4b8a0c13ca4c8ef1e59aa44883781b995d1fdbfb/Section5/code/Draw_picture.py"
+  },
+  "percentage_analysis": {
+    "transcription_provenance": "Percentages supplied in parent task; this worker did not independently OCR/verify figure pixels. Arithmetic results conditional on those values and group assignments.",
+    "groups": [
+      {
+        "group": "Predicted",
+        "input_percentages": {
+          "Homolog": "2.39",
+          "SNPs_GWAS": "3.84",
+          "Others": "93.96"
+        },
+        "sum_percent": "100.19",
+        "excess_over100_percentage_points": "0.19",
+        "maximum_three_term_nearest_0p01_rounding_error_percentage_points": "0.015",
+        "mutually_exclusive_same_denominator_partition_compatible_with_rounding": false,
+        "conditional_H_intersect_G_percentage_points": "0.19",
+        "conditional_H_union_G_percentage": "6.04",
+        "conditional_assumptions": [
+          "all percentages share one universe",
+          "Others is exactly complement of union(Homolog,GWAS)",
+          "display values correctly transcribed",
+          "nearest0.01percent rounding"
+        ],
+        "overlap_percentage_point_interval_under_rounding": [
+          "0.175",
+          "0.205"
+        ],
+        "Table12_denominator_rounding_check": [
+          {
+            "category": "Homolog",
+            "assumed_N": 2651,
+            "hit_count_interval_lower_inclusive": "63.22635",
+            "hit_count_interval_upper_exclusive": "63.49145",
+            "compatible_integer_hit_counts": []
+          },
+          {
+            "category": "SNPs_GWAS",
+            "assumed_N": 2651,
+            "hit_count_interval_lower_inclusive": "101.66585",
+            "hit_count_interval_upper_exclusive": "101.93095",
+            "compatible_integer_hit_counts": []
+          },
+          {
+            "category": "Others",
+            "assumed_N": 2651,
+            "hit_count_interval_lower_inclusive": "2490.74705",
+            "hit_count_interval_upper_exclusive": "2491.01215",
+            "compatible_integer_hit_counts": [
+              2491
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Background",
+        "input_percentages": {
+          "Homolog": "1.11",
+          "SNPs_GWAS": "2.58",
+          "Others": "96.35"
+        },
+        "sum_percent": "100.04",
+        "excess_over100_percentage_points": "0.04",
+        "maximum_three_term_nearest_0p01_rounding_error_percentage_points": "0.015",
+        "mutually_exclusive_same_denominator_partition_compatible_with_rounding": false,
+        "conditional_H_intersect_G_percentage_points": "0.04",
+        "conditional_H_union_G_percentage": "3.65",
+        "conditional_assumptions": [
+          "all percentages share one universe",
+          "Others is exactly complement of union(Homolog,GWAS)",
+          "display values correctly transcribed",
+          "nearest0.01percent rounding"
+        ],
+        "overlap_percentage_point_interval_under_rounding": [
+          "0.025",
+          "0.055"
+        ]
+      }
+    ],
+    "warning": "Do not round reconstructed counts from percentages or substitute2651asFigure9a denominator without the author effective universe. In particular2.39%and3.84%have no integer hit count compatible with N2651under nearest0.01%rounding. No pvalue or enrichment estimate computed."
+  },
+  "non_author_substitutions_rejected": [
+    {
+      "resource": "Ensembl Compara v5 ortholog edge/node CSVs",
+      "reason": "Actual columns describe generic multi-species homology; noFLOR-ID snapshot or original-author evidence class. Reusing these would be a new analysis, not exact reproduction."
+    },
+    {
+      "resource": "local GWAS Atlas and flowering_gwas_evidence.csv",
+      "reason": "Actual fields are Atlas study/SNP/trait/candidate annotations; reference43absent from raw Atlas. Generic flowering associations do not identify exactLiu2020selection."
+    },
+    {
+      "resource": "local literature PICARA2012 record PMID23144785 DOI10.1371/journal.pone.0046596",
+      "reason": "406Arabidopsisgenes/61maizeorthologs statement belongs to a different2012study, not originalFigure9aFLOR-ID list. The cached record is an abstract-level text statement, not a downloaded roster."
+    },
+    {
+      "resource": "Table14selected20genes and its9FLOR-ID-linkedrows",
+      "reason": "This panel mixes5Positive/15Prediction; only5of9FLOR-ID-linkedgenes occur inTable12. It cannot supply complete numerator/background lists."
+    },
+    {
+      "resource": "current15231candidategenes,15476PPInodes,or44303B73v5universe",
+      "reason": "Plausiblealternativebackgrounds are not proven authorFigure9a denominator; no set was substituted."
+    }
+  ],
+  "required_to_finish_exact_reproduction": [
+    "FLOR-ID version/date and exportedArabidopsisFTgeneIDroster",
+    "original maize-to-Arabidopsis homology mapping and thresholds/version",
+    "Liu2020exactFTGWASlocus/gene assignment roster withIDsystem",
+    "author background IDlist and effective universe/filter rules",
+    "Figure9a gene-level combined evidence table, overlap handling and plotting script"
+  ],
+  "supporting_audit_files": [
+    "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_local_scan.json",
+    "C:\\Users\\21186\\Documents\\Codex\\2026-11-22\\excel-github-https-github-com-hanlinqian\\work\\figure9a_selected_profiles.json"
+  ],
+  "xlsx_header_profiles": [
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\inm_train.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "intergrative-attributes-train",
+          "max_row": 69,
+          "max_column": 126,
+          "first5rows_first20columns": [
+            [
+              "label",
+              "00gene",
+              "Zm00001d028818",
+              "Zm00001d049543",
+              "Zm00001d003477",
+              "Zm00001d028905",
+              "Zm00001d019283",
+              "Zm00001d042453",
+              "Zm00001d033931",
+              "Zm00001d011876",
+              "Zm00001d024857",
+              "Zm00001d015366",
+              "Zm00001d033859",
+              "Zm00001d046599",
+              "Zm00001d047761",
+              "Zm00001d047522",
+              "Zm00001d003190",
+              "Zm00001d043175",
+              "Zm00001d013402",
+              "Zm00001d027656"
+            ],
+            [
+              "0",
+              "Zm00001d028818",
+              "0",
+              "3",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "1",
+              "4",
+              "1",
+              "4",
+              "4"
+            ],
+            [
+              "1",
+              "Zm00001d049543",
+              "3",
+              "0",
+              "4",
+              "4",
+              "4",
+              "2",
+              "2",
+              "4",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "4",
+              "4",
+              "3",
+              "3"
+            ],
+            [
+              "1",
+              "Zm00001d003477",
+              "4",
+              "4",
+              "0",
+              "4",
+              "4",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4"
+            ],
+            [
+              "1",
+              "Zm00001d028905",
+              "3",
+              "4",
+              "4",
+              "0",
+              "4",
+              "4",
+              "2",
+              "4",
+              "3",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "5",
+              "4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\inputs\\train.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "intergrative-attributes-train",
+          "max_row": 69,
+          "max_column": 126,
+          "first5rows_first20columns": [
+            [
+              "label",
+              "00gene",
+              "Zm00001d028818",
+              "Zm00001d049543",
+              "Zm00001d003477",
+              "Zm00001d028905",
+              "Zm00001d019283",
+              "Zm00001d042453",
+              "Zm00001d033931",
+              "Zm00001d011876",
+              "Zm00001d024857",
+              "Zm00001d015366",
+              "Zm00001d033859",
+              "Zm00001d046599",
+              "Zm00001d047761",
+              "Zm00001d047522",
+              "Zm00001d003190",
+              "Zm00001d043175",
+              "Zm00001d013402",
+              "Zm00001d027656"
+            ],
+            [
+              "0",
+              "Zm00001d028818",
+              "0",
+              "3",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "1",
+              "4",
+              "1",
+              "4",
+              "4"
+            ],
+            [
+              "1",
+              "Zm00001d049543",
+              "3",
+              "0",
+              "4",
+              "4",
+              "4",
+              "2",
+              "2",
+              "4",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "4",
+              "4",
+              "3",
+              "3"
+            ],
+            [
+              "1",
+              "Zm00001d003477",
+              "4",
+              "4",
+              "0",
+              "4",
+              "4",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4"
+            ],
+            [
+              "1",
+              "Zm00001d028905",
+              "3",
+              "4",
+              "4",
+              "0",
+              "4",
+              "4",
+              "2",
+              "4",
+              "3",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "5",
+              "4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\publication\\41588_2022_1262_MOESM3_ESM.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "Supplementary Table 1",
+          "max_row": 35,
+          "max_column": 9,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 1. Summary of raw data collected in our study.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Sample",
+              "#Raw reads of total RNAs-rep1",
+              "#Raw reads of total RNAs-rep2",
+              "#Clean reads of circ RNAs-rep1",
+              "#Clean reads of circ RNAs-rep2",
+              "#Raw reads of small RNAs-rep1",
+              "#Raw reads of small RNAs-rep2",
+              "#Clean reads of Ribo-Seq-rep1",
+              "#Clean reads of Ribo-Seq-rep2"
+            ],
+            [
+              "01-Root(6DAS)",
+              "99472674",
+              "93451857",
+              null,
+              null,
+              null,
+              null,
+              "3918528",
+              "14560288"
+            ],
+            [
+              "02-Primary Root(V1)",
+              "102449821",
+              "96759272",
+              "25675819",
+              "21583374",
+              "68051415",
+              "65293219",
+              "8832000",
+              "5004883"
+            ],
+            [
+              "03-Root(14DAS)",
+              "26045499",
+              "23714008",
+              null,
+              null,
+              null,
+              null,
+              "5287284",
+              "4897552"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 2",
+          "max_row": 22,
+          "max_column": 2,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 2. Tissue information of PPI mating libraries",
+              null
+            ],
+            [
+              "Sample",
+              "PPIs Library"
+            ],
+            [
+              "Primary Root (6 DAS)",
+              "Library 1"
+            ],
+            [
+              "Primary Root (V1)  ",
+              null
+            ],
+            [
+              "First Leaf - L(V3)",
+              "Library 2"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 3",
+          "max_row": 367871,
+          "max_column": 13,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 3. Detailed information of PPIs detected across different libraries.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "Tissues",
+              "IM",
+              "SAM",
+              "IM",
+              "EAR",
+              "Embryo",
+              "Root",
+              "Endosperm",
+              "Anthers",
+              "Leaf",
+              "Anthers",
+              "SAM"
+            ],
+            [
+              "Gene1",
+              "Gene2",
+              "First5Lib",
+              "Fourth4Lib",
+              "Second5Lib",
+              "Third6Lib",
+              "Second8Lib",
+              "Third1Lib",
+              "Third3Lib",
+              "Third7Lib",
+              "Fifth2Lib",
+              "Fifth7Lib",
+              "Sixth4Lib"
+            ],
+            [
+              "Zm00001d039370",
+              "Zm00001d017837",
+              "0",
+              "0",
+              "70",
+              "32",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "Zm00001d042505",
+              "Zm00001d047396",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "19",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 4",
+          "max_row": 116,
+          "max_column": 7,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 4. PPIs validated by BiFC.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "NO.",
+              "AD GeneID",
+              "BD GeneID",
+              "select_lib",
+              "#Lib",
+              "#Mating",
+              "Interaction (BiFC)"
+            ],
+            [
+              "1",
+              "Zm00001d049320",
+              "Zm00001d010294",
+              "lib5",
+              "1",
+              "10",
+              "No"
+            ],
+            [
+              "2",
+              "Zm00001d047282",
+              "Zm00001d010294",
+              "lib5",
+              "1",
+              "11",
+              "Yes"
+            ],
+            [
+              "3",
+              "Zm00001d018849",
+              "Zm00001d015269",
+              "lib5",
+              "1",
+              "1",
+              "No"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 5",
+          "max_row": 65226,
+          "max_column": 3,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 5. Domains detected in PPIs.",
+              null,
+              null
+            ],
+            [
+              "Domain1",
+              "Domain1",
+              "Mating"
+            ],
+            [
+              "Aldehyde dehydrogenase family",
+              "Core histone H2A/H2B/H3/H4",
+              "1972"
+            ],
+            [
+              "Helix-loop-helix DNA-binding domain",
+              "Protein kinase domain",
+              "1321"
+            ],
+            [
+              "Helix-loop-helix DNA-binding domain",
+              "Expansin C-terminal domain",
+              "1252"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 6",
+          "max_row": 8,
+          "max_column": 11,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 6. Summary of edges and modules detected in the multi-omics functional map.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "3D",
+              "Co-expression",
+              "Slim co-expression",
+              "Co-translation",
+              "Interactome",
+              null,
+              "Integrative omics",
+              null,
+              "Slim Integrative omics",
+              null
+            ],
+            [
+              "Confidence",
+              "-",
+              "-",
+              "-",
+              "-",
+              "High",
+              "Low",
+              "High",
+              "Low",
+              "High",
+              "Low"
+            ],
+            [
+              "Node numbers",
+              "13142",
+              "33389",
+              "18607",
+              "17835",
+              "15476",
+              "18304",
+              "35338",
+              "37116",
+              "27875",
+              "30966"
+            ],
+            [
+              "Edge numbers",
+              "14788",
+              "14248262",
+              "1862532",
+              "1355426",
+              "56243",
+              "367868",
+              "14793658",
+              "15088758",
+              "2849794",
+              "3157473"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 7",
+          "max_row": 7,
+          "max_column": 4,
+          "first5rows_first20columns": [
+            [
+              "Supplemental data table 7. Validation rate by BiFC of different PPI datasets.",
+              null,
+              null,
+              null
+            ],
+            [
+              "Type",
+              "No. of positives",
+              "No. of tests",
+              "Positive Rate"
+            ],
+            [
+              "Low confidence PPIs in our study",
+              "59",
+              "114",
+              "0.52"
+            ],
+            [
+              "High confidence PPIs in our study",
+              "16",
+              "24",
+              "0.67"
+            ],
+            [
+              "Predicted high-confidence PPIs of maize (PPIM)",
+              "13",
+              "20",
+              "0.65"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 8",
+          "max_row": 65,
+          "max_column": 4,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 8. Detailed information of functional genes involved in kernel development.",
+              null,
+              null,
+              null
+            ],
+            [
+              "V4_ID",
+              "Gene symbol",
+              "Description",
+              "Reference"
+            ],
+            [
+              "Zm00001d001838",
+              "ZMAFL4",
+              "B3 domain-containing transcription factor LEC2",
+              "Grimault, A. et al. Role of B3 domain transcription factors of the AFL family in maize kernel filling. Plant Science 236, 116–125 (2015)."
+            ],
+            [
+              "Zm00001d002098",
+              "EMP12",
+              "Pentatricopeptide repeat-containing protein mitochondrial",
+              "Sun, F. et al. The mitochondrial pentatricopeptide repeat protein EMP12 is involved in the splicing of three nad2 introns and seed development in maize. J Exp Bot 70, 963–972 (2019)."
+            ],
+            [
+              "Zm00001d002517",
+              "ZM-INVINH1",
+              "OSJNBa0013K16.21 protein; OSJNBb0016D16.4 protein; protein",
+              "Zhao, H., Greiner, S., Scheffzek, K., Rausch, T. & Wang, G. A 6&amp;1-FEH Encodes an Enzyme for Fructan Degradation and Interact with Invertase Inhibitor Protein in Maize (Zea mays L.). International "
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 9",
+          "max_row": 25,
+          "max_column": 2,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 9. Genes involved in Starch synthesis related pathway.",
+              null
+            ],
+            [
+              "Gene ID",
+              "Gene symbol"
+            ],
+            [
+              "Zm00001d000002",
+              "SSIII"
+            ],
+            [
+              "Zm00001d002654",
+              "NKD1"
+            ],
+            [
+              "Zm00001d003677",
+              "O11"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 10",
+          "max_row": 38,
+          "max_column": 2,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 10. Genes involved in Meristem developmental related pathway.",
+              null
+            ],
+            [
+              "Gene ID",
+              "Gene symbol"
+            ],
+            [
+              "Zm00001d033859",
+              "KN1"
+            ],
+            [
+              "Zm00001d042989",
+              "BA1"
+            ],
+            [
+              "Zm00001d045427",
+              "BAF1"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 11",
+          "max_row": 70,
+          "max_column": 5,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 11. Detailed information of well-known FT genes.",
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "ID",
+              "Type",
+              "Gene symbol",
+              "Description",
+              "reference"
+            ],
+            [
+              "Zm00001d042212",
+              "Positive",
+              "LDP1",
+              "single copy leaf cDNA, csu838, similar to Arabidopsis luminidependens protein which regulates floral induction",
+              "van Nocker, S., Muszynski, M., Briggs, K. & Amasino, R. M. Characterization of a gene from Zea mays related to the Arabidopsis flowering-time gene LUMINIDEPENDENS. Plant Mol Biol 44, 107–122 (2000)."
+            ],
+            [
+              "Zm00001d049543",
+              "Positive",
+              "CCA1",
+              "myb transcription factor - clock gene",
+              "Wang, X. et al. Robust expression and association of ZmCCA1 with circadian rhythms in maize. Plant Cell Rep 30, 1261–1272 (2011)."
+            ],
+            [
+              "Zm00001d045735",
+              "Positive",
+              "CONZ1",
+              "homologous to photoperiod genes constans (co) from Arabiodopsis and heading date 1 (hd1) in rice.",
+              "Miller, T. A., Muslin, E. H. & Dorweiler, J. E. A maize CONSTANS-like gene, conz1, exhibits distinct diurnal expression patterns in varied photoperiods. Planta 227, 1377–1388 (2008)."
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 12",
+          "max_row": 2653,
+          "max_column": 2,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 12. Information of predicted FT genes.",
+              null
+            ],
+            [
+              "Id",
+              "Function"
+            ],
+            [
+              "Zm00001d043682",
+              " WD-repeat protein RBAP2"
+            ],
+            [
+              "Zm00001d024430",
+              "Putative leucine-rich repeat receptor-like protein kinase family protein  "
+            ],
+            [
+              "Zm00001d018515",
+              "AT-hook motif nuclear-localized protein 9"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 13",
+          "max_row": 153,
+          "max_column": 12,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 13. Detailed summary of field phenotypic tests for the mutants and wild counterparts of predicted FT genes",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Genotype",
+              "Trait",
+              "Location",
+              "WT_individuals",
+              "MU_individuals",
+              "WT_mean",
+              "WT_SD",
+              "MU_mean",
+              "MU_SD",
+              "Pvalue",
+              "Mutants type",
+              "Gene"
+            ],
+            [
+              "Zm00001d017241",
+              "DTA",
+              "18.JL.X",
+              "234",
+              "15",
+              "96.47863",
+              "2.99527",
+              "88.4",
+              "3.397478",
+              "1.978712e-20",
+              "Crispr",
+              "Zm00001d017241"
+            ],
+            [
+              "Zm00001d017241",
+              "DTA",
+              "19.HN.D",
+              "37",
+              "37",
+              "68.21622",
+              "3.019705",
+              "66.78378",
+              "2.52911",
+              "0.01506758",
+              "Crispr",
+              "Zm00001d017241"
+            ],
+            [
+              "Zm00001d006198",
+              "DTA",
+              "20.HNHL.D",
+              "13",
+              "42",
+              "66.76923",
+              "2.650593",
+              "64.02381",
+              "2.300457",
+              "0.0003212791",
+              "EMS",
+              "Zm00001d006198"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 14",
+          "max_row": 22,
+          "max_column": 7,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 14. Detailed information of 20 validated FT-genes",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Gene",
+              "Cloned or homology",
+              "Pathway",
+              "Type",
+              "Function/gene symbol",
+              "Arabidopsis ortholog",
+              "Evidence"
+            ],
+            [
+              "Zm00001d028905",
+              "Cloned in maize",
+              "Light transduction",
+              "Positive",
+              "PHYB1",
+              "PHYB  (AT2G18790) PHYD  (AT4G16250)",
+              "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G18790 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT4G16250"
+            ],
+            [
+              "Zm00001d042319",
+              "Cloned in maize",
+              "Integrator",
+              "Prediction",
+              "Squamosa promoter-binding-like protein 6",
+              "\\",
+              "Liu, H. et al. High-Throughput CRISPR/Cas9 Mutagenesis Streamlines Trait Gene Identification in Maize. The Plant Cell (2020) doi:10.1105/tpc.19.00934."
+            ],
+            [
+              "Zm00001d006212",
+              "Homology",
+              "Circadian clock",
+              "Positive",
+              "ZmPRR95b",
+              "APRR9  (AT2G46790) APRR5  (AT5G24470)",
+              "http://www.phytosystems.ulg.ac.be/florid/details?gene=AT2G46790 http://www.phytosystems.ulg.ac.be/florid/details?gene=AT5G24470"
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 15",
+          "max_row": 25,
+          "max_column": 5,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 15. Detailed information of the primers/sequences used in PCR amplification, sequencing and mapping in RLL-Y2H assay.",
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Forward primer name",
+              "Forward primer sequence",
+              "Reverse primer name",
+              "Reverse primer sequence",
+              null
+            ],
+            [
+              "AD-barcode1",
+              "GCGCTCTGTGTGCAGCcatacgacgtaccagattacg",
+              "BD-barcode1",
+              "GCGCTCTGTGTGCAGCcatcatggaggagcagaagct",
+              null
+            ],
+            [
+              "AD-barcode2",
+              "TCATGAGTCGACACTAcatacgacgtaccagattacg",
+              "BD-barcode2",
+              "TCATGAGTCGACACTAcatcatggaggagcagaagct",
+              null
+            ],
+            [
+              "AD-barcode3",
+              "TATCTATCGTATACGCcatacgacgtaccagattacg",
+              "BD-barcode3",
+              "TATCTATCGTATACGCcatcatggaggagcagaagct",
+              null
+            ]
+          ]
+        },
+        {
+          "name": "Supplementary Table 16",
+          "max_row": 10,
+          "max_column": 2,
+          "first5rows_first20columns": [
+            [
+              "Supplementary Table 16. Primer sequences in CRISPR knockout experiments.",
+              null
+            ],
+            [
+              "Position",
+              "Primers"
+            ],
+            [
+              "Zm00001d006918-2F",
+              "TCGGTAAGGTACGAAAGCCC"
+            ],
+            [
+              "Zm00001d006918-2R",
+              "AGGCAGGGAGGTTCCTTACA"
+            ],
+            [
+              "Zm00001d042319-1F",
+              "ATCCATCTGTGGTGGGTTCG"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\full_prediction_20261123\\results\\predresult.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "Sheet1",
+          "max_row": 15232,
+          "max_column": 7,
+          "first5rows_first20columns": [
+            [
+              null,
+              "nnpredresult",
+              "baggingpredresult",
+              "lrpredresult",
+              "svmpredresult",
+              "xgbpredresult",
+              "Gene"
+            ],
+            [
+              "0",
+              "0.5676953696529405",
+              "0.6183333333333334",
+              "0.9671082489670436",
+              "0.8707878773355351",
+              "0.8207078754901886",
+              "Zm00001d000001"
+            ],
+            [
+              "1",
+              "0.2834365349335671",
+              "0.6566666666666666",
+              "0.4422311836496644",
+              "0.4133764112445495",
+              "0.8008701205253601",
+              "Zm00001d000002"
+            ],
+            [
+              "2",
+              "0.230432778127215",
+              "0.592",
+              "0.6165461485068577",
+              "0.5640345714971304",
+              "0.5972590535879135",
+              "Zm00001d000004"
+            ],
+            [
+              "3",
+              "0.9999001264572144",
+              "0.9010000000000001",
+              "0.8814798839037314",
+              "0.6131525112945302",
+              "0.9034809678792953",
+              "Zm00001d000005"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\flowering_reproduction\\inputs\\train.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "intergrative-attributes-train",
+          "max_row": 69,
+          "max_column": 126,
+          "first5rows_first20columns": [
+            [
+              "label",
+              "00gene",
+              "Zm00001d028818",
+              "Zm00001d049543",
+              "Zm00001d003477",
+              "Zm00001d028905",
+              "Zm00001d019283",
+              "Zm00001d042453",
+              "Zm00001d033931",
+              "Zm00001d011876",
+              "Zm00001d024857",
+              "Zm00001d015366",
+              "Zm00001d033859",
+              "Zm00001d046599",
+              "Zm00001d047761",
+              "Zm00001d047522",
+              "Zm00001d003190",
+              "Zm00001d043175",
+              "Zm00001d013402",
+              "Zm00001d027656"
+            ],
+            [
+              "0",
+              "Zm00001d028818",
+              "0",
+              "3",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "1",
+              "4",
+              "1",
+              "4",
+              "4"
+            ],
+            [
+              "1",
+              "Zm00001d049543",
+              "3",
+              "0",
+              "4",
+              "4",
+              "4",
+              "2",
+              "2",
+              "4",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "4",
+              "4",
+              "3",
+              "3"
+            ],
+            [
+              "1",
+              "Zm00001d003477",
+              "4",
+              "4",
+              "0",
+              "4",
+              "4",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4"
+            ],
+            [
+              "1",
+              "Zm00001d028905",
+              "3",
+              "4",
+              "4",
+              "0",
+              "4",
+              "4",
+              "2",
+              "4",
+              "3",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "5",
+              "4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\玉米相关候选_首轮筛选.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "筛选摘要",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [
+              "玉米全基因功能字典知识图谱：待复核文献首轮分流"
+            ],
+            [
+              "输入文件",
+              "待复核文献_全库初筛_v1.csv（从用户上传的ZIP读取）"
+            ],
+            [
+              "记录总数",
+              "61596"
+            ],
+            [
+              "核心候选",
+              "1884"
+            ],
+            [
+              "辅助相关候选",
+              "7857"
+            ]
+          ]
+        },
+        {
+          "name": "核心候选",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [
+              "doi",
+              "title",
+              "abstract",
+              "pmid",
+              "year",
+              "source",
+              "record_id",
+              "retrieved_at",
+              "source_record_key",
+              "cleaning_flags",
+              "source_row",
+              "screen_decision",
+              "screen_reason_code",
+              "screen_reason",
+              "screen_evidence",
+              "review_method",
+              "rule_version",
+              "独立筛选结论",
+              "相关性类别",
+              "置信度"
+            ],
+            [
+              "10.64898/2026.09.23.753879",
+              "Multimodal single cell analysis reveals a link between flowering and leaf initiation",
+              "Zea mays (maize) flowering time is genetically determined and a critical yield determinant. Yet mechanistic understanding of maize flowering remains poor. Indeterminate1 ( Id1 ), a zinc-finger transcr",
+              null,
+              "2026",
+              "PPR",
+              "PPR1327379",
+              "2026-10-26",
+              "PPR:PPR1327379",
+              "missing_pmid",
+              "77",
+              "待复核",
+              "P_MENTION_ONLY",
+              "摘要出现玉米，但规则未能确认其是研究对象；可能只是背景、列举、对照或比较信息。",
+              "Zea mays (maize) flowering time is genetically determined and a critical yield determinant. Yet mechanistic understanding of maize flowering remains poor. Indeterminate1 ( Id1 ), a zinc-finger transcr",
+              "自动规则初筛",
+              "maize_metadata_triage_v1.0",
+              "保留—核心候选",
+              "玉米相关功能/分子实验",
+              "中高"
+            ],
+            [
+              "10.3389/fpls.2025.1707474",
+              "Genome-wide identification and functional characterization of the KWL gene family in three Oryza species.",
+              "Introduction The Kiwellin (KWL) gene family, although previously implicated in plant stress responses, remains poorly characterized in rice. This study aims to perform a comprehensive genome-wide anal",
+              "41346819",
+              "2025",
+              "MED",
+              "41346819",
+              "2026-10-26",
+              "MED:41346819",
+              "title_format_tags_removed",
+              "394",
+              "待复核",
+              "P_MENTION_ONLY",
+              "摘要出现玉米，但规则未能确认其是研究对象；可能只是背景、列举、对照或比较信息。",
+              "… Results A total of 33 KWL genes were identified (9 in Os, 12 in Osi, and 12 in Or). Phylogenetic analysis revealed that KWL proteins were highly conserved within rice species but distinct from their",
+              "自动规则初筛",
+              "maize_metadata_triage_v1.0",
+              "保留—核心候选",
+              "玉米相关功能/分子实验",
+              "中高"
+            ],
+            [
+              "10.1016/j.plantsci.2026.113184",
+              "Negative regulation of ZmBBX24 gene under combined light and drought stress modulates drought tolerance in Arabidopsis.",
+              "Maize (Zea mays L.), as one of the world's three major staple crops, is a vital food and cash crop highly susceptible to drought stress. This study systematically analysed the expression characteristi",
+              "42082112",
+              "2026",
+              "MED",
+              "42082112",
+              "2026-10-26",
+              "MED:42082112",
+              null,
+              "422",
+              "待复核",
+              "P_MENTION_ONLY",
+              "摘要出现玉米，但规则未能确认其是研究对象；可能只是背景、列举、对照或比较信息。",
+              "Maize (Zea mays L.), as one of the world's three major staple crops, is a vital food and cash crop highly susceptible to drought stress. This study systematically analysed the expression characteristi",
+              "自动规则初筛",
+              "maize_metadata_triage_v1.0",
+              "保留—核心候选",
+              "玉米基因符号/ID",
+              "高"
+            ],
+            [
+              "10.1038/s41477-026-02386-6",
+              "Atypical E2F transcription factors couple Polycomb Repressive Complex 2 to endosperm cell division and differentiation.",
+              "Flowering plant endosperm and mammalian placenta represent convergent evolutionary products sharing conserved developmental programmes, embryonic nutrient transport and genomic imprinting. Polycomb Re",
+              "42642620",
+              "2026",
+              "MED",
+              "42642620",
+              "2026-10-26",
+              "MED:42642620",
+              null,
+              "441",
+              "待复核",
+              "P_MENTION_ONLY",
+              "摘要出现玉米，但规则未能确认其是研究对象；可能只是背景、列举、对照或比较信息。",
+              "…2 (PRC2)-mediated H3K27me3 silencing restricts precocious tissue overproliferation in both lineages, yet the underlying molecular mechanism remains undefined. Here we show that mutations in ancestral",
+              "自动规则初筛",
+              "maize_metadata_triage_v1.0",
+              "保留—核心候选",
+              "玉米基因符号/ID",
+              "高"
+            ]
+          ]
+        },
+        {
+          "name": "辅助相关候选",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [
+              "doi",
+              "title",
+              "abstract",
+              "pmid",
+              "year",
+              "source",
+              "record_id",
+              "retrieved_at",
+              "source_record_key",
+              "cleaning_flags",
+              "source_row",
+              "screen_decision",
+              "screen_reason_code",
+              "screen_reason",
+              "screen_evidence",
+              "review_method",
+              "rule_version",
+              "独立筛选结论",
+              "相关性类别",
+              "置信度"
+            ],
+            [
+              "10.3389/fpls.2026.1817677",
+              "Local adjustment of exodermis to nutrient deficiency in crop species.",
+              "Introduction Translating insights from Arabidopsis to crops to support the breeding programs remains a major challenge in plant science, particularly for root traits controlling nutrient transport. He",
+              "42548668",
+              "2026",
+              "MED",
+              "42548668",
+              "2026-10-26",
+              "MED:42548668",
+              null,
+              "9",
+              "待复核",
+              "P_MENTION_ONLY",
+              "摘要出现玉米，但规则未能确认其是研究对象；可能只是背景、列举、对照或比较信息。",
+              "…ited similar but weaker responses. In split-root systems, most species showed localized enhancement of exodermal differentiation in roots directly exposed to N deficiency, including lateral roots. In",
+              "自动规则初筛",
+              "maize_metadata_triage_v1.0",
+              "保留—辅助候选",
+              "广义作物/跨作物背景",
+              "中"
+            ],
+            [
+              "10.64898/2026.10.13.758781",
+              "Root exudates enhance the ecological fitness of a non-native PGPR and reshape rhizosphere microbiome assembly",
+              "Root exudates play critical roles in rhizosphere microbiome assembly. Nevertheless, the molecular mechanisms by which plant growth-promoting rhizobacteria (PGPR) perceive these signals, adapt to the r",
+              null,
+              "2026",
+              "PPR",
+              "PPR1342458",
+              "2026-10-26",
+              "PPR:PPR1342458",
+              "missing_pmid",
+              "52",
+              "待复核",
+              "P_MENTION_ONLY",
+              "摘要出现玉米，但规则未能确认其是研究对象；可能只是背景、列举、对照或比较信息。",
+              "…ular mechanisms by which plant growth-promoting rhizobacteria (PGPR) perceive these signals, adapt to the rhizosphere, and influence native microbial communities remain poorly understood. Here, using",
+              "自动规则初筛",
+              "maize_metadata_triage_v1.0",
+              "保留—辅助候选",
+              "多物种比较/跨作物研究",
+              "中"
+            ],
+            [
+              "10.1007/s00299-026-04005-2",
+              "Evolutionary divergence and regulatory landscapes of benzoxazinoid metabolism in monocot crops.",
+              "Throughout their evolutionary trajectory, plants have orchestrated a sophisticated repertoire of defense mechanisms to counteract pathogenic threats. Central to this chemical arsenal in monocotyledono",
+              "42803836",
+              "2026",
+              "MED",
+              "42803836",
+              "2026-10-26",
+              "MED:42803836",
+              null,
+              "78",
+              "待复核",
+              "P_MENTION_ONLY",
+              "摘要出现玉米，但规则未能确认其是研究对象；可能只是背景、列举、对照或比较信息。",
+              "… benzoxazinoid (BX) metabolic pathway, a quintessential secondary metabolic route that dictates plant resilience. While the biosynthetic blueprint of BXs has been extensively mapped in models such as",
+              "自动规则初筛",
+              "maize_metadata_triage_v1.0",
+              "保留—辅助候选",
+              "多物种比较/跨作物研究",
+              "中"
+            ],
+            [
+              "10.3389/fpls.2026.1941259",
+              "Comparative genomics and stress-responsive expression of the IMP gene family in Sorghum bicolor .",
+              "Inositol monophosphatase (IMP) is a key enzyme in the inositol signaling pathway and ascorbic acid (AsA) biosynthesis, playing crucial roles in plant growth, development, and abiotic stress responses.",
+              "42787373",
+              "2026",
+              "MED",
+              "42787373",
+              "2026-10-26",
+              "MED:42787373",
+              "title_format_tags_removed",
+              "167",
+              "待复核",
+              "P_MENTION_ONLY",
+              "摘要出现玉米，但规则未能确认其是研究对象；可能只是背景、列举、对照或比较信息。",
+              "… sorghum has been lacking. In this study, we identified eight IMP genes ( SbIMP-1-SbIMP-8 ) in the sorghum genome. Phylogenetic analysis classified them into six subfamilies, consistent with rice and",
+              "自动规则初筛",
+              "maize_metadata_triage_v1.0",
+              "保留—辅助候选",
+              "跨物种比较且提及玉米",
+              "中"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\玉米文献_全库初筛_v1_完整结果\\筛选统计与252条语义复核.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "全库统计",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "玉米文献全库初筛 v1",
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "结果",
+              "记录数",
+              "占全库",
+              "处理方式",
+              "含义"
+            ]
+          ]
+        },
+        {
+          "name": "判定口径",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "筛选规则及证据来源",
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "原因代码",
+              "记录数",
+              "类别",
+              "判定依据/限制"
+            ]
+          ]
+        },
+        {
+          "name": "语义复核明细",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [
+              "源记录序号",
+              "判定",
+              "原因代码",
+              "来源记录键",
+              "题名",
+              "语义判定理由",
+              "判定证据",
+              "DOI",
+              "复核方法"
+            ],
+            [
+              "2276",
+              "保留",
+              "S_AUDIT_REVIEW",
+              "MED:41660890",
+              "Research Advances in Zein-Based Nanoparticles: Fabrication, Structural Design, Characterization, and Functions.",
+              "综述明确以玉米来源zein为纳米粒材料，属于玉米蛋白加工应用。",
+              "Research Advances in Zein-Based Nanoparticles: Fabrication, Structural Design, Characterization, and Functions.",
+              "10.1021/acs.jafc.5c14769",
+              "AI语义复核（现有题名/摘要）"
+            ],
+            [
+              "2360",
+              "保留",
+              "S_AUDIT_REVIEW",
+              "MED:40963243",
+              "Orthogonal array optimisation of aerobic co-composting of abamectin mycelial dregs, excess sludge, and maize straw.",
+              "题名明确将玉米秸秆作为好氧共堆肥原料。",
+              "Orthogonal array optimisation of aerobic co-composting of abamectin mycelial dregs, excess sludge, and maize straw.",
+              "10.1080/09593330.2025.2557581",
+              "AI语义复核（现有题名/摘要）"
+            ],
+            [
+              "2470",
+              "保留",
+              "S_PILOT_REVIEW",
+              "MED:41475720",
+              "Pulsed electric field-driven electrokinetic removal of starch granule-channel proteins for enhanced starch modification.",
+              "标题未直接写玉米，但摘要将玉米作为实验材料、研究作物、比较对象、原料、饲料或明确应用场景，保留为候选。",
+              "Pulsed electric field-driven electrokinetic removal of starch granule-channel proteins for enhanced starch modification.",
+              "10.1016/j.carbpol.2025.124744",
+              "AI语义复核（现有题名/摘要）"
+            ],
+            [
+              "4518",
+              "保留",
+              "S_AUDIT_REVIEW",
+              "MED:42654853",
+              "Identification of the HAK/KUP/KT Potassium Transporter Gene Family in Sweet Potato and Functional Characterization of IbHAK5A.",
+              "主要研究甘薯，但构建了包含ZmHAK5的HAK基因系统树，保留玉米同源序列比较关联。",
+              "…al properties, chromosome distribution, gene structure, synteny, and promoter cis -elements. Notably, five IbHAK5 genes ( IbHAK5A - IbHAK5E ) clustered on the HAK gene tree with AtHAK5 , OsHAK5 , and",
+              "10.3390/plants15162451",
+              "AI语义复核（现有题名/摘要）"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\02_抽样与复核\\02_当前复核工作簿\\玉米功能文献小批测试_v1_20篇_中文翻译版.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "说明与汇总",
+          "max_row": 30,
+          "max_column": 10,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "玉米功能文献筛选规则 v1：20篇小批测试（中文翻译版）",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "先在“人工复核”页阅读中文题名和中文摘要并填写人工标签；英文原文保留在“英文原文”页，完成后再打开“自动对照”页比较。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "name": "人工复核",
+          "max_row": 26,
+          "max_column": 10,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "20篇小批测试：人工复核（中文翻译版）",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "题名和摘要已翻译为中文；英文原文保留在“英文原文”页。请在F列选择标签，不确定时选择U并在G列写明缺口。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "name": "自动对照",
+          "max_row": 26,
+          "max_column": 11,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "20篇小批测试：自动建议对照（中文翻译版）",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "本页在人工复核完成后使用。旧电脑预标是历史关键词规则；AI逐篇复核建议仍不是独立人工真值。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "name": "英文原文",
+          "max_row": 26,
+          "max_column": 7,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "20篇小批测试：英文原文",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "本页保留数据源中的英文题名和英文摘要，供核对中文翻译；原记录缺摘要或摘要截断的情况保持原样。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\02_抽样与复核\\03_历史复核版本\\玉米功能文献小批测试_v1_20篇.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "说明与汇总",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "玉米功能文献筛选规则 v1：20篇小批测试",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "先在“人工复核”页只看题名和摘要并填写人工标签；完成后再打开“自动对照”页比较。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "name": "人工复核",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [],
+            [
+              "20篇小批测试：人工复核"
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "请先不要打开“自动对照”。逐篇阅读题名和摘要，在F列选择标签；不确定时选择U并在G列写明缺口。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            []
+          ]
+        },
+        {
+          "name": "自动对照",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [],
+            [
+              "20篇小批测试：自动建议对照"
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "本页在人工复核完成后使用。旧电脑预标是历史关键词规则；AI逐篇复核建议仍不是独立人工真值。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\02_抽样与复核\\03_历史复核版本\\玉米文献30篇_学校全文复核版.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "逐篇判断",
+          "max_row": 36,
+          "max_column": 12,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "玉米全基因功能字典：30篇文献逐篇初筛",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "30篇标题摘要初筛；8篇联网核查，其中2篇补读学校可访问原文，2026-10-27。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0221、S0117的AI建议已据全文更新。F列人工标签及联网核查页P列用户意见保持原样。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "name": "判读说明",
+          "max_row": 30,
+          "max_column": 2,
+          "first5rows_first20columns": [
+            [
+              null,
+              null
+            ],
+            [
+              "如何核对文献相关性",
+              null
+            ],
+            [
+              null,
+              null
+            ],
+            [
+              "判断要点",
+              "执行规则"
+            ],
+            [
+              "先确认研究对象",
+              "基因来自玉米、伴生微生物还是害虫？玉米只作为饲料、比较或培养材料时，不自动纳入。"
+            ]
+          ]
+        },
+        {
+          "name": "原始记录",
+          "max_row": 31,
+          "max_column": 26,
+          "first5rows_first20columns": [
+            [
+              "sample_id",
+              "sampling_bucket",
+              "year_bucket",
+              "abstract_present",
+              "source_record_key",
+              "doi",
+              "title",
+              "abstract",
+              "pmid",
+              "year",
+              "source",
+              "record_id",
+              "retrieved_at",
+              "primary_label",
+              "secondary_labels",
+              "maize_gene_or_locus",
+              "evidence_type",
+              "evidence_sentence_or_note",
+              "decision_reason",
+              "reviewer"
+            ],
+            [
+              "S0313",
+              "title_maize_with_gene_terms",
+              "2010_2019",
+              "no",
+              "PAT:EP2242850",
+              null,
+              "MAIZE PLANTS CHARACTERISED BY QUANTITATIVE TRAIT LOCI (QTL)",
+              null,
+              null,
+              "2010",
+              "PAT",
+              "EP2242850",
+              "2026-10-27T00:00:00.000Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0221",
+              "title_maize_with_gene_terms",
+              "2020_plus",
+              "yes",
+              "AGR:IND607866977",
+              "10.1002/cche.10390",
+              "Protein quality and quantity of quality protein maize (QPM) and non‐QPM hybrids under optimal and low nitrogen conditions",
+              "BACKGROUND AND OBJECTIVES: Quality protein maize (QPM) nutritional quality involves high total protein content but reduced zein accumulation in maize endosperm, leading to increased non‐zein proteins,",
+              null,
+              "2021",
+              "AGR",
+              "IND607866977",
+              "2026-10-27T00:00:00.000Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0137",
+              "no_explicit_maize_without_gene_terms",
+              "2000_2009",
+              "yes",
+              "MED:18931285",
+              "10.1128/aem.01373-08",
+              "Specific binding of Bacillus thuringiensis Cry2A insecticidal proteins to a common site in the midgut of Helicoverpa species.",
+              "For a long time, it has been assumed that the mode of action of Cry2A toxins was unique and different from that of other three-domain Cry toxins due to their apparent nonspecific and unsaturable bindi",
+              "18931285",
+              "2008",
+              "MED",
+              "18931285",
+              "2026-10-27T00:00:00.000Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0244",
+              "abstract_maize_with_gene_terms",
+              "1990_1999",
+              "yes",
+              "MED:1828354",
+              "10.1139/o91-005",
+              "Effect of low temperature stress on the expression of sucrose synthetase in spring and winter wheat plants. Development of a monoclonal antibody against wheat germ sucrose synthetase.",
+              "A monoclonal antibody against wheat germ sucrose synthetase is developed and characterized. Its use in studying the effect of cold acclimation on the expression of sucrose synthetase in winter and spr",
+              "1828354",
+              "1991",
+              "MED",
+              "1828354",
+              "2026-10-27T00:00:00.000Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "name": "联网核查8篇",
+          "max_row": 14,
+          "max_column": 17,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "8篇待核实文献：联网核查结果",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "8篇中5篇已有明确分层建议，3篇保留U。新增读到S0221、S0117全文；P列保留你此前意见。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\02_抽样与复核\\03_历史复核版本\\玉米文献30篇_联网核查版.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "逐篇判断",
+          "max_row": 36,
+          "max_column": 12,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "玉米全基因功能字典：30篇文献逐篇初筛",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "30篇标题摘要初筛；其中8篇补充联网核查，2026-10-27。详见“联网核查8篇”。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "先看处理建议与中文理由。需补原文或你判断的事项，已列在“联网核查8篇”G列。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "name": "判读说明",
+          "max_row": 30,
+          "max_column": 2,
+          "first5rows_first20columns": [
+            [
+              null,
+              null
+            ],
+            [
+              "如何核对文献相关性",
+              null
+            ],
+            [
+              null,
+              null
+            ],
+            [
+              "判断要点",
+              "执行规则"
+            ],
+            [
+              "先确认研究对象",
+              "基因来自玉米、伴生微生物还是害虫？玉米只作为饲料、比较或培养材料时，不自动纳入。"
+            ]
+          ]
+        },
+        {
+          "name": "原始记录",
+          "max_row": 31,
+          "max_column": 26,
+          "first5rows_first20columns": [
+            [
+              "sample_id",
+              "sampling_bucket",
+              "year_bucket",
+              "abstract_present",
+              "source_record_key",
+              "doi",
+              "title",
+              "abstract",
+              "pmid",
+              "year",
+              "source",
+              "record_id",
+              "retrieved_at",
+              "primary_label",
+              "secondary_labels",
+              "maize_gene_or_locus",
+              "evidence_type",
+              "evidence_sentence_or_note",
+              "decision_reason",
+              "reviewer"
+            ],
+            [
+              "S0313",
+              "title_maize_with_gene_terms",
+              "2010_2019",
+              "no",
+              "PAT:EP2242850",
+              "",
+              "MAIZE PLANTS CHARACTERISED BY QUANTITATIVE TRAIT LOCI (QTL)",
+              "",
+              "",
+              "2010",
+              "PAT",
+              "EP2242850",
+              "2026-10-27T00:00:00.000Z",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "S0221",
+              "title_maize_with_gene_terms",
+              "2020_plus",
+              "yes",
+              "AGR:IND607866977",
+              "10.1002/cche.10390",
+              "Protein quality and quantity of quality protein maize (QPM) and non‐QPM hybrids under optimal and low nitrogen conditions",
+              "BACKGROUND AND OBJECTIVES: Quality protein maize (QPM) nutritional quality involves high total protein content but reduced zein accumulation in maize endosperm, leading to increased non‐zein proteins,",
+              "",
+              "2021",
+              "AGR",
+              "IND607866977",
+              "2026-10-27T00:00:00.000Z",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "S0137",
+              "no_explicit_maize_without_gene_terms",
+              "2000_2009",
+              "yes",
+              "MED:18931285",
+              "10.1128/aem.01373-08",
+              "Specific binding of Bacillus thuringiensis Cry2A insecticidal proteins to a common site in the midgut of Helicoverpa species.",
+              "For a long time, it has been assumed that the mode of action of Cry2A toxins was unique and different from that of other three-domain Cry toxins due to their apparent nonspecific and unsaturable bindi",
+              "18931285",
+              "2008",
+              "MED",
+              "18931285",
+              "2026-10-27T00:00:00.000Z",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "S0244",
+              "abstract_maize_with_gene_terms",
+              "1990_1999",
+              "yes",
+              "MED:1828354",
+              "10.1139/o91-005",
+              "Effect of low temperature stress on the expression of sucrose synthetase in spring and winter wheat plants. Development of a monoclonal antibody against wheat germ sucrose synthetase.",
+              "A monoclonal antibody against wheat germ sucrose synthetase is developed and characterized. Its use in studying the effect of cold acclimation on the expression of sucrose synthetase in winter and spr",
+              "1828354",
+              "1991",
+              "MED",
+              "1828354",
+              "2026-10-27T00:00:00.000Z",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "联网核查8篇",
+          "max_row": 14,
+          "max_column": 17,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "8篇待核实文献：联网核查结果",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "3篇已有明确分层建议；5篇保留U并列出具体缺口。P列供你填写意见。原始CSV与人工标签保留。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\02_抽样与复核\\03_历史复核版本\\玉米文献36篇_S0450-v5映射版.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "36篇复核汇总",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [],
+            [
+              "玉米文献：36篇复核汇总"
+            ],
+            [
+              "已填人工标签",
+              "36",
+              null,
+              "待核实U",
+              "3",
+              null,
+              "原始样本数",
+              "500",
+              null,
+              "未复核样本",
+              "464"
+            ],
+            [
+              "2026-10-28整理。保留用户填写；会话答复另列。此批为AI辅助人工复核，不用于估计全库相关率或模型准确率。"
+            ],
+            [
+              "先看F列人工标签。G列保留原意见，H列补会话结论；下方46行起列判读口径。下一步看“S0450证据示范”。"
+            ]
+          ]
+        },
+        {
+          "name": "S0450证据示范",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [],
+            [
+              "S0450：从一篇论文拆成3条证据"
+            ],
+            [
+              "主标签A；补充B/C。先看B–E列的具体关系，再核对G–J列实验内容。"
+            ],
+            [
+              "v5候选来自MaizeGDB pcr3条目的共线性关联；补充图未独立核图，3条证据仍待复核。"
+            ],
+            [
+              "你现在只需在F列写“认可”“待讨论”或具体疑问。此处核对的是证据表达，不要求补出整条分子机制。"
+            ]
+          ]
+        },
+        {
+          "name": "原始样本记录",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [
+              "sample_id",
+              "sampling_bucket",
+              "year_bucket",
+              "abstract_present",
+              "source_record_key",
+              "doi",
+              "title",
+              "abstract",
+              "pmid",
+              "year",
+              "source",
+              "record_id",
+              "retrieved_at",
+              "primary_label",
+              "secondary_labels",
+              "maize_gene_or_locus",
+              "evidence_type",
+              "evidence_sentence_or_note",
+              "decision_reason",
+              "reviewer"
+            ],
+            [
+              "S0313",
+              "title_maize_with_gene_terms",
+              "2010_2019",
+              "no",
+              "PAT:EP2242850",
+              null,
+              "MAIZE PLANTS CHARACTERISED BY QUANTITATIVE TRAIT LOCI (QTL)",
+              null,
+              null,
+              "2010",
+              "PAT",
+              "EP2242850",
+              "2026-10-27",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0221",
+              "title_maize_with_gene_terms",
+              "2020_plus",
+              "yes",
+              "AGR:IND607866977",
+              "10.1002/cche.10390",
+              "Protein quality and quantity of quality protein maize (QPM) and non‐QPM hybrids under optimal and low nitrogen conditions",
+              "BACKGROUND AND OBJECTIVES: Quality protein maize (QPM) nutritional quality involves high total protein content but reduced zein accumulation in maize endosperm, leading to increased non‐zein proteins,",
+              null,
+              "2021",
+              "AGR",
+              "IND607866977",
+              "2026-10-27",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0137",
+              "no_explicit_maize_without_gene_terms",
+              "2000_2009",
+              "yes",
+              "MED:18931285",
+              "10.1128/aem.01373-08",
+              "Specific binding of Bacillus thuringiensis Cry2A insecticidal proteins to a common site in the midgut of Helicoverpa species.",
+              "For a long time, it has been assumed that the mode of action of Cry2A toxins was unique and different from that of other three-domain Cry toxins due to their apparent nonspecific and unsaturable bindi",
+              "18931285",
+              "2008",
+              "MED",
+              "18931285",
+              "2026-10-27",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0244",
+              "abstract_maize_with_gene_terms",
+              "1990_1999",
+              "yes",
+              "MED:1828354",
+              "10.1139/o91-005",
+              "Effect of low temperature stress on the expression of sucrose synthetase in spring and winter wheat plants. Development of a monoclonal antibody against wheat germ sucrose synthetase.",
+              "A monoclonal antibody against wheat germ sucrose synthetase is developed and characterized. Its use in studying the effect of cold acclimation on the expression of sucrose synthetase in winter and spr",
+              "1828354",
+              "1991",
+              "MED",
+              "1828354",
+              "2026-10-27",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\02_抽样与复核\\03_历史复核版本\\玉米文献36篇_复核汇总与证据示范.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "36篇复核汇总",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [],
+            [
+              "玉米文献：36篇复核汇总"
+            ],
+            [
+              "已填人工标签",
+              "36",
+              null,
+              "待核实U",
+              "3",
+              null,
+              "原始样本数",
+              "500",
+              null,
+              "未复核样本",
+              "464"
+            ],
+            [
+              "2026-10-28整理。保留用户填写；会话答复另列。此批为AI辅助人工复核，不用于估计全库相关率或模型准确率。"
+            ],
+            [
+              "先看F列人工标签。G列保留原意见，H列补会话结论；下方46行起列判读口径。下一步看“S0450证据示范”。"
+            ]
+          ]
+        },
+        {
+          "name": "S0450证据示范",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [],
+            [
+              "S0450：从一篇论文拆成3条证据"
+            ],
+            [
+              "主标签A；补充B/C。先看B–E列的具体关系，再核对G–J列实验内容。"
+            ],
+            [
+              "3条记录来自同一论文。AI据正文整理，补充图未独立核图，基因v5编号未核实；均保留待复核状态。"
+            ],
+            [
+              "你现在只需在F列写“认可”“待讨论”或具体疑问。此处核对的是证据表达，不要求补出整条分子机制。"
+            ]
+          ]
+        },
+        {
+          "name": "原始样本记录",
+          "max_row": null,
+          "max_column": null,
+          "first5rows_first20columns": [
+            [
+              "sample_id",
+              "sampling_bucket",
+              "year_bucket",
+              "abstract_present",
+              "source_record_key",
+              "doi",
+              "title",
+              "abstract",
+              "pmid",
+              "year",
+              "source",
+              "record_id",
+              "retrieved_at",
+              "primary_label",
+              "secondary_labels",
+              "maize_gene_or_locus",
+              "evidence_type",
+              "evidence_sentence_or_note",
+              "decision_reason",
+              "reviewer"
+            ],
+            [
+              "S0313",
+              "title_maize_with_gene_terms",
+              "2010_2019",
+              "no",
+              "PAT:EP2242850",
+              null,
+              "MAIZE PLANTS CHARACTERISED BY QUANTITATIVE TRAIT LOCI (QTL)",
+              null,
+              null,
+              "2010",
+              "PAT",
+              "EP2242850",
+              "2026-10-27",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0221",
+              "title_maize_with_gene_terms",
+              "2020_plus",
+              "yes",
+              "AGR:IND607866977",
+              "10.1002/cche.10390",
+              "Protein quality and quantity of quality protein maize (QPM) and non‐QPM hybrids under optimal and low nitrogen conditions",
+              "BACKGROUND AND OBJECTIVES: Quality protein maize (QPM) nutritional quality involves high total protein content but reduced zein accumulation in maize endosperm, leading to increased non‐zein proteins,",
+              null,
+              "2021",
+              "AGR",
+              "IND607866977",
+              "2026-10-27",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0137",
+              "no_explicit_maize_without_gene_terms",
+              "2000_2009",
+              "yes",
+              "MED:18931285",
+              "10.1128/aem.01373-08",
+              "Specific binding of Bacillus thuringiensis Cry2A insecticidal proteins to a common site in the midgut of Helicoverpa species.",
+              "For a long time, it has been assumed that the mode of action of Cry2A toxins was unique and different from that of other three-domain Cry toxins due to their apparent nonspecific and unsaturable bindi",
+              "18931285",
+              "2008",
+              "MED",
+              "18931285",
+              "2026-10-27",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "S0244",
+              "abstract_maize_with_gene_terms",
+              "1990_1999",
+              "yes",
+              "MED:1828354",
+              "10.1139/o91-005",
+              "Effect of low temperature stress on the expression of sucrose synthetase in spring and winter wheat plants. Development of a monoclonal antibody against wheat germ sucrose synthetase.",
+              "A monoclonal antibody against wheat germ sucrose synthetase is developed and characterized. Its use in studying the effect of cold acclimation on the expression of sucrose synthetase in winter and spr",
+              "1828354",
+              "1991",
+              "MED",
+              "1828354",
+              "2026-10-27",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\02_抽样与复核\\03_历史复核版本\\玉米文献6篇_功能实验优先候选.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "候选判读",
+          "max_row": 12,
+          "max_column": 15,
+          "first5rows_first20columns": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "玉米基因功能文献：6篇优先候选",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "本批先看前2篇，重点判断是否真的有具体基因的实验验证。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2026-10-28：从剩余470篇定向挑选，未重复前30篇。是候选补充批次，不能用本批比例推算全库相关率。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "请在F列填写人工标签，意见写G列。AI建议不是人工真值；阅读范围与尚未完成的核查已逐篇列出。",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "name": "原始记录",
+          "max_row": 7,
+          "max_column": 21,
+          "first5rows_first20columns": [
+            [
+              "sample_id",
+              "sampling_bucket",
+              "year_bucket",
+              "abstract_present",
+              "source_record_key",
+              "doi",
+              "title",
+              "abstract",
+              "pmid",
+              "year",
+              "source",
+              "record_id",
+              "retrieved_at",
+              "primary_label",
+              "secondary_labels",
+              "maize_gene_or_locus",
+              "evidence_type",
+              "evidence_sentence_or_note",
+              "decision_reason",
+              "reviewer"
+            ],
+            [
+              "S0151",
+              "title_maize_with_gene_terms",
+              "2020_plus",
+              "yes",
+              "MED:33206180",
+              "10.1093/jxb/eraa544",
+              "Maize transcription factor ZmBES1/BZR1-5 positively regulates kernel size.",
+              "The BES1/BZR1 transcription factors regulate the expression of genes responsive to brassinosteroids and play pivotal roles in plant development, but their role in regulating kernel development in maiz",
+              "33206180",
+              "2021",
+              "MED",
+              "33206180",
+              "2026-10-27",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "S0450",
+              "title_maize_with_gene_terms",
+              "2010_2019",
+              "yes",
+              "MED:31169939",
+              "10.1111/tpj.14432",
+              "An allele of ZmPORB2 encoding a protochlorophyllide oxidoreductase promotes tocopherol accumulation in both leaves and kernels of maize.",
+              "Phytol is one of the key precursors for tocopherol synthesis in plants, however, the underlying mechanisms concerning the accumulation of tocopherol remain poorly understood. In this study, qVE5, a ma",
+              "31169939",
+              "2019",
+              "MED",
+              "31169939",
+              "2026-10-27",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "S0343",
+              "title_maize_with_gene_terms",
+              "before_1990",
+              "yes",
+              "MED:2751305",
+              "10.1016/0003-9861(89)90221-x",
+              "Recombinant anaerobic maize aldolase: overexpression, characterization, and metabolic implications.",
+              "Complementary DNA sequence of anaerobically induced cytoplasmic maize aldolase was expressed under control of the tac promoter sequence in Escherichia coli using the pKK223-3 plasmid as a vehicle. Lev",
+              "2751305",
+              "1989",
+              "MED",
+              "2751305",
+              "2026-10-27",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "S0392",
+              "title_maize_with_gene_terms",
+              "2000_2009",
+              "yes",
+              "MED:17208960",
+              "10.1104/pp.106.091454",
+              "Abscisic acid and stress signals induce Viviparous1 expression in seed and vegetative tissues of maize.",
+              "Viviparous1 (Vp1) encodes a B3 domain-containing transcription factor that is a key regulator of seed maturation in maize (Zea mays). However, the mechanisms of Vp1 regulation are not well understood.",
+              "17208960",
+              "2007",
+              "MED",
+              "17208960",
+              "2026-10-27",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\reference\\INM_Section5\\train.xlsx",
+      "scope": "sheet names, dimensions and first5physical rows only",
+      "sheets": [
+        {
+          "name": "intergrative-attributes-train",
+          "max_row": 69,
+          "max_column": 126,
+          "first5rows_first20columns": [
+            [
+              "label",
+              "00gene",
+              "Zm00001d028818",
+              "Zm00001d049543",
+              "Zm00001d003477",
+              "Zm00001d028905",
+              "Zm00001d019283",
+              "Zm00001d042453",
+              "Zm00001d033931",
+              "Zm00001d011876",
+              "Zm00001d024857",
+              "Zm00001d015366",
+              "Zm00001d033859",
+              "Zm00001d046599",
+              "Zm00001d047761",
+              "Zm00001d047522",
+              "Zm00001d003190",
+              "Zm00001d043175",
+              "Zm00001d013402",
+              "Zm00001d027656"
+            ],
+            [
+              "0",
+              "Zm00001d028818",
+              "0",
+              "3",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "1",
+              "4",
+              "1",
+              "4",
+              "4"
+            ],
+            [
+              "1",
+              "Zm00001d049543",
+              "3",
+              "0",
+              "4",
+              "4",
+              "4",
+              "2",
+              "2",
+              "4",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "4",
+              "4",
+              "3",
+              "3"
+            ],
+            [
+              "1",
+              "Zm00001d003477",
+              "4",
+              "4",
+              "0",
+              "4",
+              "4",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4"
+            ],
+            [
+              "1",
+              "Zm00001d028905",
+              "3",
+              "4",
+              "4",
+              "0",
+              "4",
+              "4",
+              "2",
+              "4",
+              "3",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "4",
+              "5",
+              "4"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "archive_name_profiles": [
+    {
+      "path": "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full.zip",
+      "scope": "central-directory names only; no archive payload opened",
+      "member_count": 6,
+      "relevant_name_members": [],
+      "first20_member_names": [
+        "embeddinggemma-300m-qat-Q8_0.gguf",
+        "example_use.py",
+        "maize_gene_emb.npy",
+        "maize_gene_ids.txt",
+        "manifest.json",
+        "README.md"
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\feature_enrichment_v0_6\\data\\raw\\poretsky.cys",
+      "scope": "central-directory names only; no archive payload opened",
+      "member_count": 108,
+      "relevant_name_members": [],
+      "first20_member_names": [
+        "CytoscapeSession-2024_02_27-12_15/3.0.0.version",
+        "CytoscapeSession-2024_02_27-12_15/networks/1201138-pan.ppi.csv.xgmml",
+        "CytoscapeSession-2024_02_27-12_15/networks/87-core.merged.new.cone.csv.xgmml",
+        "CytoscapeSession-2024_02_27-12_15/networks/2576016-B73.ppi.csv.xgmml",
+        "CytoscapeSession-2024_02_27-12_15/views/878384-8916359-pan.merged.cone.csv.xgmml",
+        "CytoscapeSession-2024_02_27-12_15/views/2576084-9346972-B73.ppi.csv.xgmml",
+        "CytoscapeSession-2024_02_27-12_15/views/3290052-9077634-core.ppi.csv.xgmml",
+        "CytoscapeSession-2024_02_27-12_15/views/772171-9695273-core.merged.cone.csv.xgmml",
+        "CytoscapeSession-2024_02_27-12_15/views/1201206-9755927-pan.ppi.csv.xgmml",
+        "CytoscapeSession-2024_02_27-12_15/tables/87-core.merged.new.cone.csv/HIDDEN-org.cytoscape.model.CyNetwork-87+hidden+network.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/878384-pan.merged.cone.csv/org.baderlab.autoannotate.annotationSet-org.cytoscape.model.CyNetwork-org.baderlab.autoannotate.annotationSet.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/1201206-pan.ppi.csv/HIDDEN-org.cytoscape.model.CyNode-1201206+hidden+node.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/3290052-core.ppi.csv/LOCAL_ATTRS-org.cytoscape.model.CyNode-core.ppi.csv+default+node.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/2576057-2576057/HIDDEN-org.cytoscape.model.CyNetwork-2576057+hidden+network.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/2576057-2576057/LOCAL_ATTRS-org.cytoscape.model.CyNetwork-2576057+default+network.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/2576057-2576057/HIDDEN-org.cytoscape.model.CyNode-2576057+hidden+node.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/1201206-pan.ppi.csv/HIDDEN-org.cytoscape.model.CyNetwork-1201206+hidden+network.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/2576084-B73.ppi.csv/org.baderlab.autoannotate.annotationSet-org.cytoscape.model.CyNetwork-org.baderlab.autoannotate.annotationSet.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/2576057-2576057/LOCAL_ATTRS-org.cytoscape.model.CyEdge-2576057+default+edge.cytable",
+        "CytoscapeSession-2024_02_27-12_15/tables/1201179-1201179/HIDDEN-org.cytoscape.model.CyNetwork-1201179+hidden+network.cytable"
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据.zip",
+      "scope": "central-directory names only; no archive payload opened",
+      "member_count": 15,
+      "relevant_name_members": [],
+      "first20_member_names": [
+        "01_数据/",
+        "01_数据/01_原始数据/",
+        "01_数据/01_原始数据/maize_papers.csv",
+        "01_数据/02_清洗数据/",
+        "01_数据/02_清洗数据/maize_papers_cleaned_v1.csv",
+        "01_数据/02_清洗数据/maize_papers_cleaned_v1_report.json",
+        "01_数据/02_清洗数据/玉米文献_全库初筛_v1_完整结果/",
+        "01_数据/02_清洗数据/玉米文献_全库初筛_v1_完整结果/待复核文献_全库初筛_v1.csv",
+        "01_数据/02_清洗数据/玉米文献_全库初筛_v1_完整结果/待复核文献_全库初筛_v1.zip",
+        "01_数据/02_清洗数据/玉米文献_全库初筛_v1_完整结果/排除清单_含理由_v1.csv",
+        "01_数据/02_清洗数据/玉米文献_全库初筛_v1_完整结果/玉米相关文献_全库初筛_v1.csv",
+        "01_数据/02_清洗数据/玉米文献_全库初筛_v1_完整结果/筛选统计与252条语义复核.xlsx",
+        "01_数据/02_清洗数据/玉米文献_全库初筛_v1_完整结果/筛选说明.md",
+        "01_数据/02_清洗数据/玉米文献_全库初筛_v1_完整结果.zip",
+        "01_数据/02_清洗数据/玉米相关候选_首轮筛选.xlsx"
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\玉米文献_全库初筛_v1_完整结果.zip",
+      "scope": "central-directory names only; no archive payload opened",
+      "member_count": 5,
+      "relevant_name_members": [],
+      "first20_member_names": [
+        "玉米相关文献_全库初筛_v1.csv",
+        "待复核文献_全库初筛_v1.csv",
+        "排除清单_含理由_v1.csv",
+        "筛选统计与252条语义复核.xlsx",
+        "筛选说明.md"
+      ]
+    },
+    {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\玉米文献_全库初筛_v1_完整结果\\待复核文献_全库初筛_v1.zip",
+      "scope": "central-directory names only; no archive payload opened",
+      "member_count": 1,
+      "relevant_name_members": [],
+      "first20_member_names": [
+        "待复核文献_全库初筛_v1.csv"
+      ]
+    }
+  ],
+  "actions": "Read-only; no training; no D-drive writes; no fabricated or completed author rosters; no sealed paths opened."
+}

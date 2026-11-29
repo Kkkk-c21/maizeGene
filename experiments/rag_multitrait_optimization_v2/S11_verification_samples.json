@@ -1,0 +1,170 @@
+[
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "aleurone_layer_organization",
+    "fold": "semantic_only_01",
+    "index": 0,
+    "test": [
+      "Zm00001eb020000"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "aleurone_layer_organization",
+    "fold": "semantic_only_01",
+    "index": 1,
+    "test": [
+      "Zm00001eb020000"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "anther_dehiscence",
+    "fold": "semantic_only_01",
+    "index": 2,
+    "test": [
+      "Zm00001eb001570"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "anther_dehiscence",
+    "fold": "semantic_only_01",
+    "index": 3,
+    "test": [
+      "Zm00001eb001570"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "anther_development",
+    "fold": "semantic_only_01",
+    "index": 4,
+    "test": [
+      "Zm00001eb332170"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "anther_development",
+    "fold": "semantic_only_01",
+    "index": 5,
+    "test": [
+      "Zm00001eb332170"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "anthesis_silking_interval",
+    "fold": "semantic_only_01",
+    "index": 6,
+    "test": [
+      "Zm00001eb062750"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "anthesis_silking_interval",
+    "fold": "semantic_only_01",
+    "index": 7,
+    "test": [
+      "Zm00001eb062750"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "cold_tolerance",
+    "fold": "loo_01",
+    "index": 8,
+    "test": [
+      "Zm00001eb352920"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "strict",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "cold_tolerance",
+    "fold": "loo_02",
+    "index": 9,
+    "test": [
+      "Zm00001eb397190"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "cold_tolerance",
+    "fold": "loo_01",
+    "index": 10,
+    "test": [
+      "Zm00001eb352920"
+    ],
+    "original_n": 1
+  },
+  {
+    "cohort": "v03_source_grouped_exploratory",
+    "mode": "full",
+    "space": "frozen_full",
+    "stage": "chunk",
+    "method": "S11",
+    "trait": "cold_tolerance",
+    "fold": "loo_02",
+    "index": 11,
+    "test": [
+      "Zm00001eb397190"
+    ],
+    "original_n": 1
+  }
+]

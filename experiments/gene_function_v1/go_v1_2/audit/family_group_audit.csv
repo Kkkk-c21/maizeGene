@@ -1,0 +1,5 @@
+scheme,genome_components,development_components,development_singletons,largest_genome_component,largest_development_component,largest_development_share,fold_gene_counts,status
+gene,44303,4462,4462,1,1,0.00022411474675033618,1116|1116|1115|1115,run
+pan,43255,4423,4393,9,9,0.0020170327207530256,1116|1116|1115|1115,run
+ortholog,37486,4033,3693,27,13,0.00291349170775437,1116|1116|1115|1115,run
+joint,36745,4012,3660,27,13,0.00291349170775437,1116|1116|1115|1115,run

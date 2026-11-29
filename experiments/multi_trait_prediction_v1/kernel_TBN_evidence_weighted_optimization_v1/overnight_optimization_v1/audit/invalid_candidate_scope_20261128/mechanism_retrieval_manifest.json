@@ -1,0 +1,50 @@
+{
+  "model": "EmbeddingGemma-300m Q8_0",
+  "gene_vector_source": "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full\\maize_gene_emb.npy",
+  "gene_vector_sha256": "af2cd616677db9397e004f72cde3e3e0b9378496a857731dd6eda820ba8dfe4f",
+  "gene_vector_text_limit": "original vector source text unavailable; this analysis reuses existing compatible 44,303 gene vectors and does not claim reconstructed A0 text",
+  "candidate_space": "25,229 strictly reciprocal v4-v5 mapped RAG-INM common genes",
+  "splits": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\GO_functional_ranking_full_v1\\config\\fixed_splits_with_mapping.json",
+  "queries": {
+    "kernel": [
+      "maize kernel development and seed development",
+      "maize kernel embryo development embryogenesis and cell differentiation",
+      "maize seed endosperm development cellularization and cell fate differentiation",
+      "maize developing kernel regulation of cell division and proliferation",
+      "maize endosperm transfer cells nutrient sugar amino acid transport to developing seed"
+    ],
+    "TBN": [
+      "maize tassel branch number",
+      "maize tassel inflorescence meristem maintenance and stem cell proliferation",
+      "maize tassel branch meristem initiation and axillary meristem formation",
+      "maize inflorescence branch meristem determinacy and spikelet pair meristem identity",
+      "maize tassel branching regulation by auxin biosynthesis transport and hormone signaling"
+    ]
+  },
+  "M2_rule": "fixed 0.75 direct-query percentile + 0.25 mean mechanism-query percentile; ranks normalized within 25,229 candidate set before fold-specific training exclusion and reranking",
+  "M3_rule": "equal mean of independent mechanism-query rank percentiles, no trait query contribution",
+  "tie_rule": "expected-hit tie groups; no gene-ID breaking for selection",
+  "evidence_limit": "old static gene vectors may encode target knowledge; this is conditional known-knowledge retrieval/developmental evaluation, not independent unknown-function prediction",
+  "inputs": {
+    "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full\\maize_gene_emb.npy": {
+      "sha256": "af2cd616677db9397e004f72cde3e3e0b9378496a857731dd6eda820ba8dfe4f",
+      "bytes": 136098944
+    },
+    "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full\\maize_gene_ids.txt": {
+      "sha256": "b17031fc6159433304433e425b469e1988e59991f297ef8563e6c1eb8a33d3b9",
+      "bytes": 708848
+    },
+    "D:\\cyq\\maizeGene\\experiments\\rag_gene_ranking_v1\\rag_gene_ranking_v2\\results\\RAG_A0_A1_INM_common25229_identity_only.csv": {
+      "sha256": "f6d1e9468b0613f97136eda95abdc034df4cf5658139e5b59e9667330c9f32d0",
+      "bytes": 4239343
+    },
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\GO_functional_ranking_full_v1\\config\\fixed_splits_with_mapping.json": {
+      "sha256": "cb0cd238b3408aef6398bdabf322fbc12dd3678e61d18a95fb3593b09d40c75d",
+      "bytes": 650144
+    },
+    "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\kernel_TBN_evidence_weighted_optimization_v1\\ranking_optimization_v1\\config\\predeclared_protocol.json": {
+      "sha256": "a7c14f2ba5d259d3dd22bb1632701e6986dafb01af5cb106582ba6aa0dffe2e2",
+      "bytes": 4283
+    }
+  }
+}

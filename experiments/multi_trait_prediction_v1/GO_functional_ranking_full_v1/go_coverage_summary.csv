@@ -1,0 +1,5 @@
+branch,gene_universe,genes_with_valid_annotation,genes_without_branch,unique_propagated_terms,propagated_gene_term_pairs,terminal_gene_term_pairs,GO_E_fixed_eligible_terms,OBO_version,annotation_release,qualifier_field,per_annotation_GO_evidence_code,raw_input_gene_coverage_total
+BP,44303,23544,20759,4662,512785,56995,3045,releases/2026-07-26,source-reported20260719 v5 graph,ABSENT_UPSTREAM_NOT_COMPLETELY_AUDITABLE,NA; core evidence_code is source label not EXP/IEA,30337
+MF,44303,25497,18806,2700,304277,56976,1436,releases/2026-07-26,source-reported20260719 v5 graph,ABSENT_UPSTREAM_NOT_COMPLETELY_AUDITABLE,NA; core evidence_code is source label not EXP/IEA,30337
+CC,44303,25161,19142,925,271956,48290,606,releases/2026-07-26,source-reported20260719 v5 graph,ABSENT_UPSTREAM_NOT_COMPLETELY_AUDITABLE,NA; core evidence_code is source label not EXP/IEA,30337
+ANY_BP_MF_CC,44303,30324,13979,8287,1089018,162261,NA_NOT_A_COMBINED_BRANCH_TEST,releases/2026-07-26,source-reported20260719 v5 graph,ABSENT_UPSTREAM_NOT_COMPLETELY_AUDITABLE,NA; core evidence_code is source label not EXP/IEA,30337

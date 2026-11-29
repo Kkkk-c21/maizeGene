@@ -1,0 +1,310 @@
+{
+  "assembly": "Zm-B73-REFERENCE-NAM-5.0",
+  "annotation_release": "Zm00001eb.1",
+  "graph_release": "Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1_full_downloads_20260719",
+  "created_utc": "2026-11-08T17:33:26.548577+00:00",
+  "inputs": {
+    "graph_manifest": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\manifest.json",
+      "bytes": 15976,
+      "sha256": "f8897fc0613ffd219a2043ae4ca0a3a956d061861ab624c75a4c3f49ddde7eab"
+    },
+    "provenance": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\provenance\\graph.manifest.json",
+      "bytes": 1798,
+      "sha256": "b7bdc95a9d63d2f1696da602ed70cd9a6fa7426c3f0b900bccc3bd6140b53c92"
+    },
+    "pan_provenance": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\provenance\\download_tables\\manifest.json",
+      "bytes": 1657,
+      "sha256": "8f34f7124cf25eb53bba4294764a2a796c9a5a97989dc42b0141abd394ebbdcc"
+    },
+    "genes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv",
+      "bytes": 15532737,
+      "sha256": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3"
+    },
+    "transcripts": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_transcript.csv",
+      "bytes": 8922351,
+      "sha256": "3f96902cdd5311522f6108413789fe99f04b451c1890c177657f86c697217f32"
+    },
+    "xref_nodes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene_model_xref.csv",
+      "bytes": 9546216,
+      "sha256": "8cbb6ea46a2e491e8c9bfbb5e24ce899784dd0a8b9acfe605d2b67f61f875e6e"
+    },
+    "xref_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_xref.csv",
+      "bytes": 12072760,
+      "sha256": "4df21cb655f6f370cfce9acc5bc992fa0cc1d4faccdbd817671ae0e3fe5c27e0"
+    },
+    "go_nodes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_go.csv",
+      "bytes": 948771,
+      "sha256": "f8f0f6020b32b64c3e893d985d48caa23264b7ca18011dbf12562863873c5b0b"
+    },
+    "go_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_go.csv",
+      "bytes": 25734420,
+      "sha256": "6dbfd4373561b447019d07f0277822b38e3bb35a0451a0fe37f6b1650db0cc05"
+    },
+    "go_aggregate": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\provenance\\maizegdb\\Zm-B73-REFERENCE-NAM-5.0-GMs-GOTerms.csv.gz",
+      "bytes": 3556105,
+      "sha256": "8cb667c5113ede927655b2f24dd7c92e4ec031007b698191ae562b1aaee2fad9"
+    },
+    "pannzer": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\go\\B73_v5_GO.out",
+      "bytes": 30634708,
+      "sha256": "5c809f069d26ed8cc2b5d4ecace0a95dc89c343d3e7824be8b9c739771727db4"
+    },
+    "evidence": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_evidence.csv",
+      "bytes": 1338,
+      "sha256": "1f49518a80519ae65ec8f884c3063d06c78d8d6fd658c6f2aca03a578c37c9ce"
+    },
+    "ortho_evidence": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\evidence\\nodes_evidence.source.csv",
+      "bytes": 75812940,
+      "sha256": "596ba132019f7c627ca40a86d8ac51f53708aaaea6e543bbfe8695ae384f7a9a"
+    },
+    "domain_nodes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_protein_domain.csv",
+      "bytes": 614604,
+      "sha256": "8696e8f5ccb3b5a62b4d10e547c346d8ce128b36ce8756168e7089517a2e18bd"
+    },
+    "domain_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_domain.csv",
+      "bytes": 11445733,
+      "sha256": "d21191fe0b20328dc341b9f220fb086f595c678469ee462699939e7de374e5b9"
+    },
+    "ortho_nodes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\nodes_ortholog.csv",
+      "bytes": 46225017,
+      "sha256": "9303e43bc99efa5bd934a34441c275048b6223f32d0b5a347880e030c4ab4f2c"
+    },
+    "ortho_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\ortholog\\edges_gene_ortholog.csv",
+      "bytes": 90645428,
+      "sha256": "4a021f4323c64746745c92ecd47ef9868546001a8d167f7e863c7476f458dea9"
+    },
+    "pan_nodes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_pan_gene.csv",
+      "bytes": 4551241,
+      "sha256": "627d559616724342f634540d0f63fdd41eaf9a9cbafff1d92854492597d60bb9"
+    },
+    "pan_edges": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_pan_gene.csv",
+      "bytes": 5300447,
+      "sha256": "ea2d43da487afe8dc6a3e7ccbb750bab6fb6d852efd2d61aaa773f3a55e2bcd2"
+    },
+    "pan_members": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\pan_gene\\pan_genes.jsonl",
+      "bytes": 92491979,
+      "sha256": "82a48e701d217c62402f800533a695e3a1135972fee2428c10ecb391e2a06d9b"
+    },
+    "trait_gene_trait_labels.csv": {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_trait_labels.csv",
+      "bytes": 7980234,
+      "sha256": "dd189378803c24556b5fdd0495744fb46097a0bb2807d8a9f952d0bac83358a2"
+    },
+    "trait_gene_trait_evidence.csv": {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_trait_evidence.csv",
+      "bytes": 17852702,
+      "sha256": "16d71af0fdc38d2970bcbbb318916b867805bcc5153229075cded684d1028802"
+    },
+    "trait_gene_id_mapping.csv": {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_id_mapping.csv",
+      "bytes": 777245,
+      "sha256": "8dca47e6ad885a178bcec87dd499cbadf596d0c1bfab5a0e19509775a637cc1b"
+    },
+    "trait_trait_sample_statistics.csv": {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\trait_sample_statistics.csv",
+      "bytes": 27418,
+      "sha256": "451bc42b9c0d021ffdcda12d3f063c899d4adae4161d11891a5884899aa74060"
+    },
+    "trait_gene_features.parquet": {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_features.parquet",
+      "bytes": 134722,
+      "sha256": "2abafe57e9578d301c4538ffdcfcc42e1113d3bfd70e33e7603be751c3acf5a7"
+    },
+    "trait_quality_report.md": {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\quality_report.md",
+      "bytes": 7038,
+      "sha256": "48bc323738cbaa8f5b08025f7b57f0abb7d71f03d13470cf13b608de8f3a5144"
+    },
+    "ontology": {
+      "path": "D:\\cyq\\1\\plant-kg-audit-baseline-20260812\\PlantKG-data\\ontology\\go-basic.obo",
+      "bytes": 32227785,
+      "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc"
+    },
+    "roadmap": {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-09\\referenced-chatgpt-conversation-this-is-an-2\\outputs\\玉米全基因组基因功能关联预测与未知功能基因发现_项目执行与交接路线_v1.2.docx",
+      "bytes": 48640,
+      "sha256": "4fdfa2cef6a3fdae5bfa9b9fff2e8f699c503173d6cf92027bb1892a3ba848d2"
+    }
+  },
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.0",
+    "pandas": "3.0.3",
+    "pyarrow": "16.1.0",
+    "joblib": "1.4.2",
+    "threadpoolctl": "3.5.0"
+  },
+  "trait_audit": {
+    "label_counts": {
+      "unlabeled": 7378,
+      "positive_relation": 2
+    },
+    "positive_status": [
+      {
+        "trait_normalized": "株高",
+        "review_status": "新增规则候选；未人工复核",
+        "label": "positive_relation"
+      },
+      {
+        "trait_normalized": "株高",
+        "review_status": "新增规则候选；未人工复核",
+        "label": "positive_relation"
+      }
+    ],
+    "identity_parquet_rows": 5000,
+    "identity_parquet_columns": [
+      "gene_id",
+      "symbol",
+      "aliases",
+      "feature_source",
+      "reference_scope",
+      "reference_version",
+      "embedding",
+      "GO",
+      "ProteinDomain",
+      "KEGG",
+      "Expression",
+      "embedding_missing",
+      "GO_missing",
+      "ProteinDomain_missing",
+      "KEGG_missing",
+      "Expression_missing",
+      "model_feature_available"
+    ],
+    "trait_training": false,
+    "gene_trait_evidence.csv": {
+      "rows": 7380,
+      "columns": [
+        "paper_id",
+        "source_row",
+        "doi",
+        "pmid",
+        "title",
+        "gene_mention",
+        "gene_id",
+        "trait_original",
+        "trait_normalized",
+        "method",
+        "finding",
+        "effect_direction",
+        "evidence_type",
+        "supporting_text",
+        "source_text_type",
+        "review_status",
+        "candidate_note",
+        "manual_gene_identity",
+        "manual_gene_trait_relation",
+        "manual_trait",
+        "manual_decision",
+        "manual_note",
+        "review_source_type",
+        "integration_status",
+        "integration_note",
+        "evidence_type_status",
+        "evidence_record_id",
+        "auto_source_check",
+        "abstract",
+        "auto_gene_id",
+        "auto_mapping_status",
+        "auto_mapping_candidates",
+        "auto_mapping_source",
+        "auto_reference_scope",
+        "auto_relation_scope",
+        "auto_evidence_type",
+        "auto_source_type",
+        "auto_assertion_strength",
+        "auto_effect_direction",
+        "auto_quality_group",
+        "auto_quality_reason",
+        "auto_trait_normalized",
+        "duplicate_of",
+        "auto_usable_candidate",
+        "strict_training_positive",
+        "auto_rule_version",
+        "candidate_source",
+        "rule_version",
+        "original_classification",
+        "source_verified",
+        "manual_notes",
+        "original_gene_members",
+        "trait_domain",
+        "legacy_gene_id",
+        "relation_evidence_type",
+        "evidence_type_basis",
+        "supplemental_method",
+        "supplemental_finding",
+        "supplemental_effect_direction",
+        "direction_basis",
+        "direction_scope",
+        "study_context",
+        "species",
+        "experimental_host",
+        "heterologous_host_flag",
+        "supplemental_quality_group",
+        "quality_basis",
+        "relation_scope",
+        "condition_text",
+        "resolved_gene_id",
+        "mapping_status",
+        "mapping_method",
+        "mapping_source",
+        "mapping_candidates",
+        "reference_scope",
+        "mapping_reference_verified",
+        "prior_overlap_ids"
+      ]
+    },
+    "gene_id_mapping.csv": {
+      "rows": 4201,
+      "columns": [
+        "gene_mention",
+        "resolved_gene_id",
+        "mapping_status",
+        "mapping_method",
+        "mapping_source",
+        "mapping_candidates",
+        "reference_scope",
+        "mapping_reference_verified",
+        "legacy_gene_ids",
+        "evidence_ids",
+        "legacy_mapping_note"
+      ]
+    },
+    "trait_sample_statistics.csv": {
+      "rows": 559,
+      "columns": [
+        "trait_normalized",
+        "records",
+        "papers",
+        "reference_verified_genes",
+        "syntax_or_verified_ID_genes",
+        "strict_positive_relations",
+        "strict_positive_genes",
+        "strict_positive_papers",
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  }
+}

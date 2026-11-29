@@ -1,0 +1,4 @@
+resource,path,status,definition,not_claimed
+completeINM_forproposedN,D:\cyq\maizeGene\experiments\multi_trait_prediction_v1\kernel_development_INM_v1\candidate_ranking_20261125_v1\cache\full_binary_undirected_no_selfloops.npz,AVAILABLE_NOT_REBUILT,same30966 lowconf fullgraph as kernel/TBN; old nodeorder usedforcoverage only,not equivalentto historicalSection5 fiveclassifier features
+historicalSection5trainingmatrix,D:\cyq\maizeGene\experiments\multi_trait_prediction_v1\flowering_reproduction\inputs\train.xlsx,REUSED_LABEL_CROSSCHECK_ONLY,68 IDs/labels matchauthorroster andTable11,notfiveclassifier rerun or newN output
+originalfive_model_delivery,D:\cyq\maizeGene\experiments\multi_trait_prediction_v1\flowering_reproduction\full_prediction_20261123\results,EXISTING_NOT_REEXECUTED,previousLR/SVM/NN/Bagging/XGBoost and auxiliaryoutputs separateversion,notthisexperimentA2orN or100round evaluation

@@ -1,0 +1,4 @@
+method,heldout_in_nontrivial_ties,heldout_tied_across_Top20,heldout_tied_across_Top50,expected_Top20_hits,lexical_Top20_hits,expected_Top50_hits,lexical_Top50_hits
+LR_PU,295,0,0,0,0,16,16
+N,1004,1,0,0.5,1,42,42
+NF,553,0,0,0,0,37,37

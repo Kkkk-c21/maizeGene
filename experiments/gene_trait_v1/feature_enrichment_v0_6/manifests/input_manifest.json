@@ -1,0 +1,126 @@
+{
+  "version": "feature_enrichment_v0_6",
+  "external_sources": {
+    "expression_tpm.gz": {
+      "path": "data/raw/expression_tpm.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE160nnn/GSE160288/suppl/GSE160288_totalRNA-TPM.txt.gz",
+      "release": "GSE160288",
+      "license": "GEO public record; explicit matrix reuse license not declared",
+      "retrieved_utc": "2026-11-11T15:17:04.243525+00:00",
+      "retrieval_time_basis": "mtime of the archived download",
+      "bytes": 1627442,
+      "sha256": "f7218753f89d2242518af875341bbb9a6219b034dcc5e1ce90854a2d7b56af92"
+    },
+    "geo_family.soft.gz": {
+      "path": "data/raw/geo_family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE160nnn/GSE160288/soft/GSE160288_family.soft.gz",
+      "release": "GSE160288",
+      "license": "GEO public metadata",
+      "retrieved_utc": "2026-11-11T15:17:01.473984+00:00",
+      "retrieval_time_basis": "mtime of the archived download",
+      "bytes": 11131,
+      "sha256": "7d63492b0e8a5caf49c93fccc4bac66dc5b2691f50dfc0f8d70f1290aae0954d"
+    },
+    "ppi_y2h.gz": {
+      "path": "data/raw/ppi_y2h.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE160nnn/GSE160288/suppl/GSE160288_PPIs.txt.gz",
+      "release": "GSE160288",
+      "license": "GEO public record; explicit edge table reuse license not declared",
+      "retrieved_utc": "2026-11-11T15:17:04.205167+00:00",
+      "retrieval_time_basis": "mtime of the archived download",
+      "bytes": 2229411,
+      "sha256": "a5f9b92972c601ed7e55116d7f9a1baadceee749fe94214131754395be225925"
+    },
+    "figshare.json": {
+      "path": "data/raw/figshare.json",
+      "url": "https://api.figshare.com/v2/articles/25301212",
+      "release": "Figshare article 25301212 v1",
+      "license": "CC BY 4.0",
+      "retrieved_utc": "2026-11-11T15:17:02.591077+00:00",
+      "retrieval_time_basis": "mtime of the archived download",
+      "bytes": 5707,
+      "sha256": "243d7bd57a8d4faba16b060e1e87ecc6c7d23db530bfa903b5486d66a52a2d91"
+    },
+    "poretsky.cys": {
+      "path": "data/raw/poretsky.cys",
+      "url": "https://ndownloader.figshare.com/files/44717668",
+      "release": "Figshare v1 file 44717668",
+      "license": "CC BY 4.0",
+      "retrieved_utc": "2026-11-11T15:19:27.775235+00:00",
+      "retrieval_time_basis": "mtime of the archived download",
+      "bytes": 36356775,
+      "sha256": "18ca68c7ee164b8c3e747b8c564e99ee3bfb193b6980e2b8d191ecd1cfd1bb75",
+      "publisher_md5": "b7d8c914123abb12348ff9704ba845f2"
+    },
+    "qteller_list.html": {
+      "path": "data/raw/qteller_list.html",
+      "url": "https://datacommons.cyverse.org/browse/iplant/home/maizegdb/maizegdb/MaizeGDB_qTeller_FPKM/B73v5_qTeller_FPKM",
+      "release": "B73 v5 qTeller collection landing page",
+      "license": "Public landing page only",
+      "retrieved_utc": "2026-11-11T15:18:52.716156+00:00",
+      "retrieval_time_basis": "mtime of the archived download",
+      "bytes": 7036,
+      "sha256": "133628b2aefa2eee31e961b8c80a782e3201ca26779843f85bcdd7489ef768b8"
+    },
+    "walley_fpkm.gz": {
+      "path": "data/raw/walley_fpkm.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE50nnn/GSE50191/suppl/GSE50191_FPKM.tsv.gz",
+      "release": "GSE50191",
+      "license": "GEO public record; explicit matrix reuse license not declared",
+      "retrieved_utc": "2026-11-11T15:44:24.076393+00:00",
+      "retrieval_time_basis": "mtime of the archived download",
+      "bytes": 10621131,
+      "sha256": "aed5910b16bbc64a668ad5d894ab8f1406975548f9ecd260a9a8342ab9fd90a8"
+    },
+    "walley_family.soft.gz": {
+      "path": "data/raw/walley_family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE50nnn/GSE50191/soft/GSE50191_family.soft.gz",
+      "release": "GSE50191",
+      "license": "GEO public metadata",
+      "retrieved_utc": "2026-11-11T15:44:20.896599+00:00",
+      "retrieval_time_basis": "mtime of the archived download",
+      "bytes": 5652,
+      "sha256": "afa68bacc3ae57de0d457f6504297dfa670b36324e6795afc6c30b5fb73f4eee"
+    },
+    "walley_runinfo.csv": {
+      "path": "data/raw/walley_runinfo.csv",
+      "url": "https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=SRP029238",
+      "release": "SRP029238",
+      "license": "NCBI public run metadata",
+      "retrieved_utc": "2026-11-11T15:46:06.035964+00:00",
+      "retrieval_time_basis": "mtime of the archived download",
+      "bytes": 31527,
+      "sha256": "1d10cac72ebfe12e779a0d09c26d42cd68563b9a0d77b54a8e4706ffbc45fb34"
+    }
+  },
+  "local_input_sha256": {
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\B73v3_to_B73v4_official.tsv": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca",
+    "D:\\cyq\\maizeGene\\data\\maizegdb\\supplementary\\xref\\B73v4_to_B73v5_official.tsv": "7bd5ed2692235b1eec100022c35fdab17075db58515393c6d32ee53824924cee",
+    "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet": "b4b424f2f4ec2d5a13bb0afbbb0b551cecc1d245e4a3bcc00f0fb336eda2cee3",
+    "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_features.parquet": "2abafe57e9578d301c4538ffdcfcc42e1113d3bfd70e33e7603be751c3acf5a7",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\feature_audit\\expression_feature_audit.md": "f8bdc31ceb7665a6aa2cce562af398c61e20271b28793069c86e5d530ab23eb5",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_gene_mapping_audit.csv": "711edba07f745ad292151d1d14c379e401b62a61482ef0a57b9079374638fc72",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\flowering_gwas_evidence.csv": "d1c91e287ae19da11b414a807c8f9c5a31d74d767834c691919a488b66846dcf",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_source_manifest.json": "7913dda6e1d058d0f1f4ef39ed90c8c50c9b05f2a6018e4fe26c526842f2e8f0",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_seed_genes.csv": "2e8c83a2f6869a6eb56a0895a7b32280d95a529c53f25cee9f1729e8b0243166",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\height_trait_evidence.csv": "32fc5c309a7a0e882c1d2dd5cea4fb498996f92961fb52acaae929b0b0531fe3",
+    "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\flowering_readiness_v0_1\\flowering_seed_review.csv": "3a29f52b694d51544039051ecca454cd907b8cba9981fbf59b0a250149304635",
+    "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\papers_master.csv": "50b21f2ea29a2625f9c496ee395664e84dce1260d200e47dfb92f65ae6283820"
+  },
+  "source_checks": {
+    "native_qteller_web_directory": "HTML only",
+    "native_qteller_dav": "read timeout",
+    "string": "official channels reviewed; derived B73 file obtained from authors",
+    "walley_ebi_baseline_attempt": "EBI matrix 404 and design 400; original GEO and SRA acquired",
+    "eqtl": "discovery only; no admitted row-level data",
+    "eqtl_primary_lead": "https://doi.org/10.1186/s12864-021-07577-3"
+  },
+  "runtime": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "pandas": "3.0.3",
+    "pyarrow": "16.1.0",
+    "scipy": "1.16.0"
+  }
+}

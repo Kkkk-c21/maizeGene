@@ -1,0 +1,174 @@
+{
+  "project": "D:\\cyq\\maizeGene",
+  "audit_version": "flowering_readiness_v0_1",
+  "python": "3.12.7",
+  "pyarrow": "16.1.0",
+  "inputs": {
+    "b73_v5_genes": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\core\\nodes_gene.csv",
+      "bytes": 15532737,
+      "sha256": "e8b51b515aa1fb560444f356616350163a9ccce4a888c468cf949bb645d598f3"
+    },
+    "cross_reference": {
+      "path": "D:\\cyq\\maizeGene\\data\\maizegdb\\relationships\\edges_gene_xref.csv",
+      "bytes": 12072760,
+      "sha256": "4df21cb655f6f370cfce9acc5bc992fa0cc1d4faccdbd817671ae0e3fe5c27e0"
+    },
+    "features": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_function_v1\\run_20261109_snapshot_proxy\\data\\features.parquet",
+      "bytes": 2254981,
+      "sha256": "b4b424f2f4ec2d5a13bb0afbbb0b551cecc1d245e4a3bcc00f0fb336eda2cee3"
+    },
+    "historical_roster": {
+      "path": "inm_roster.txt",
+      "bytes": 1156,
+      "sha256": "49287d342347c92b6b76de2eb6f74eb1a60d370cc2b679f4eb11440b7324cb9e"
+    },
+    "historical_training_workbook": {
+      "path": "inm_train.xlsx",
+      "bytes": 86207,
+      "sha256": "82db4a703c0c25bd2901d510dd25928771c7216c133bee9aaad65297ae0f34bf"
+    },
+    "paper_review": {
+      "path": "paper_review.json",
+      "bytes": 8366,
+      "sha256": "9d5de92e469006d2778011e3e867b51438ce9fa92771270b8e102445e9501f2d"
+    },
+    "atlas_audit": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_gene_mapping_audit.csv",
+      "bytes": 32439743,
+      "sha256": "711edba07f745ad292151d1d14c379e401b62a61482ef0a57b9079374638fc72"
+    },
+    "atlas_source_manifest": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_source_manifest.json",
+      "bytes": 10966,
+      "sha256": "7913dda6e1d058d0f1f4ef39ed90c8c50c9b05f2a6018e4fe26c526842f2e8f0"
+    },
+    "atlas_evidence_levels": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\external_gwas_audit\\gwas_evidence_levels.csv",
+      "bytes": 23344967,
+      "sha256": "e87665f1207b77c53f7b2a16292e64c75ac789c814ea968613751cde9a3f5443"
+    },
+    "literature_labels": {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_trait_labels.csv",
+      "bytes": 7980234,
+      "sha256": "dd189378803c24556b5fdd0495744fb46097a0bb2807d8a9f952d0bac83358a2"
+    },
+    "literature_evidence": {
+      "path": "D:\\cyq\\maizeGene\\maize_literature\\01_数据\\02_清洗数据\\delivery_v1_0\\gene_trait_evidence.csv",
+      "bytes": 17852702,
+      "sha256": "16d71af0fdc38d2970bcbbb318916b867805bcc5153229075cded684d1028802"
+    },
+    "literature_audit": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\trait_evidence_tiers.csv",
+      "bytes": 6461236,
+      "sha256": "16651bc8db4163cad21f0538efa9433c380ff817441fb60308786e26673332de"
+    },
+    "trait_readiness": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\trait_model_readiness.csv",
+      "bytes": 184240,
+      "sha256": "ed17e69dc8360ca23a1cae3503e033c2d7f79dca9ae5fe5396da105287278b5d"
+    },
+    "height_split": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_1\\split_manifest.csv",
+      "bytes": 2418,
+      "sha256": "bb59ad29f77ca9c803c1084802e4dbefe7e77eac0bb1fd076cd06add6c22e88f"
+    },
+    "height_ranker": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker.py",
+      "bytes": 10117,
+      "sha256": "e92802bdb6c79464a84e133dadbb501c9a93a5d29862af57819ed1d8e29a1833"
+    },
+    "height_config": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\ranker_config.json",
+      "bytes": 724,
+      "sha256": "a665ccc2c3371be938cd577bd9141da956015da0bb84dade898985d11a5a1df3"
+    },
+    "height_manifest": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\height_ranker_v0_2\\v0_2_run_manifest.json",
+      "bytes": 7309,
+      "sha256": "2364168a59d6724bf5031d0301107b20050a5e6b1517c9d3cc777ae8966af3c5"
+    },
+    "trait_registry": {
+      "path": "D:\\cyq\\maizeGene\\experiments\\gene_trait_v1\\multi_trait_v0_3\\ranking_registry.json",
+      "bytes": 196,
+      "sha256": "1ea4cf7268aba99748a166874b50949c2cd4189e30acbd17975fe957c560f454"
+    },
+    "roadmap_v1_2": {
+      "path": "C:\\Users\\21186\\Documents\\Codex\\2026-11-09\\referenced-chatgpt-conversation-this-is-an-2\\outputs\\玉米全基因组基因功能关联预测与未知功能基因发现_项目执行与交接路线_v1.2.docx",
+      "bytes": 48640,
+      "sha256": "4fdfa2cef6a3fdae5bfa9b9fff2e8f699c503173d6cf92027bb1892a3ba848d2"
+    }
+  },
+  "source_identifiers": {
+    "INM_roster_url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/INM/Section5/data/traingene-34pos%2B34neg.txt",
+    "INM_roster_git_blob_sha1": "464aa9442ea474aab0d5bc6d8075042707def602",
+    "INM_workbook_url": "https://github.com/hanlinqian/IntegrativeNetworkMap/blob/INM/Section5/data/train.xlsx",
+    "INM_release_DOI": "10.5281/zenodo.7263543"
+  },
+  "audited_height_ranker_config": {
+    "model_version": "MaizeGene-Trait Similarity Ranker v0.2",
+    "k_neighbors": 5,
+    "score_decimal_places": 12,
+    "modalities": [
+      "domain",
+      "ortholog",
+      "pan"
+    ],
+    "reference_policy": "all_frozen_feature_genes_except_training_and_previous_validation_or_revealed_holdout_ids",
+    "percentile_transform": "empirical_mid_cdf_(count_lower_plus_half_count_equal)_div_n",
+    "minimum_reference_size": 2,
+    "minimum_distinct_reference_values": 2,
+    "fusion_policy": "equal_mean_of_modal_percentiles_within_exact_coverage_group",
+    "rank_scope": "within_exact_coverage_group",
+    "tie_policy": "score_descending_gene_id_ascending_with_tie_interval",
+    "release_policy": "exploratory_stratified_ranking_no_pooled_rank"
+  },
+  "algorithm": [
+    "Strict functional evidence is maize single-gene perturbation with an observed flowering or floral-transition endpoint; each original endpoint and context remains distinct.",
+    "Exact DTA50_DAP requires explicit days after sowing/planting to the onset of pollen shed in half the plot, verified per source. DTA without the protocol does not pass.",
+    "GWAS is admitted as association evidence only. Distinct positions do not establish LD independence. Missing signed effects remain unknown.",
+    "Historical controls remain unlabeled. Historical INM positives and other disclosed evidence are not independent validation.",
+    "No model scoring, inference, or training was run. No GO prediction outputs were used."
+  ],
+  "observed_statistics": {
+    "inm_positive_rows": 34,
+    "inm_positive_unique_mapping": 31,
+    "inm_unique_v5_genes": 31,
+    "inm_positive_unresolved": [
+      "Zm00001d049543",
+      "Zm00001d023420",
+      "Zm00001d047761"
+    ],
+    "inm_control_unique_v5_genes": 30,
+    "gwas_rows": 35,
+    "gwas_priority_genes": 30,
+    "gwas_papers": 4,
+    "gwas_studies": 8,
+    "distinct_v4_markers": 30,
+    "distinct_v5_markers": 30,
+    "repeated_markers": 4,
+    "verified_independent_loci": null,
+    "rows_with_study_specific_ld_intervals": 0,
+    "gwas_genes_p_le_5e_8": 8,
+    "historical_positive_gwas_overlap": [],
+    "historical_ambiguous_positive_candidate_gwas_overlap": [],
+    "historical_control_gwas_overlap": [],
+    "gwas_rows_with_original_phenology_locus_match": 2,
+    "gwas_pmids_in_height_split_group": [
+      "24089449",
+      "25714370",
+      "27876803",
+      "29754325"
+    ],
+    "literature_evidence_keyword_rows": 570,
+    "literature_label_keyword_rows": 570,
+    "literature_audit_keyword_rows": 570,
+    "literature_reviewed_direct_anchors": 0,
+    "strict_functional_genes_all_endpoints": 10,
+    "strict_functional_original_papers": 10,
+    "strict_functional_historical_genes": 9,
+    "strict_DTA50_DAP_genes": 0,
+    "strict_independent_validation_genes": 0
+  }
+}

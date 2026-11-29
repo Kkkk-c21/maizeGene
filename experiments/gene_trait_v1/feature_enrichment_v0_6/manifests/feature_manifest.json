@@ -1,0 +1,189 @@
+{
+  "n_b73_v5_genes": 44303,
+  "gene_order": "data/metadata/b73_gene_order.csv",
+  "expression": {
+    "source_data_lines": 48366,
+    "malformed_source_lines": 1,
+    "source_gene_rows": 48365,
+    "unique_original_ids": 48365,
+    "samples": 26,
+    "mapped_genes_with_values": 26072,
+    "collision_targets": 0,
+    "observed_zeros": 173500,
+    "mapped_sample_missing": 0,
+    "tpm_nonmissing_values": 677872,
+    "mapping_status": {
+      "v4_v5_reciprocal": 26072,
+      "unmapped_original_id": 12226,
+      "unmapped_v4": 4953,
+      "ambiguous_v4_to_v5": 3612,
+      "nonreciprocal_v4_to_v5": 1501,
+      "ambiguous_v3_to_v4": 1
+    }
+  },
+  "walley_expression": {
+    "sample_columns": 68,
+    "geo_libraries": 68,
+    "verified_group_columns": 8,
+    "verified_individual_column_links": 0,
+    "source_gene_rows": 109715,
+    "mapped_genes": 23633,
+    "collision_targets": 0,
+    "max_group_libraries": 3,
+    "explicit_zero_cells_selected_groups": 37677,
+    "mapping_status": {
+      "unmapped_original_id": 70747,
+      "v3_v4_v5_reciprocal": 23634,
+      "ambiguous_v3_to_v4": 9035,
+      "nonreciprocal_v3_to_v4": 2545,
+      "ambiguous_v4_to_v5": 1631,
+      "unmapped_v4": 2123
+    }
+  },
+  "ppi": {
+    "experimental_y2h": {
+      "original_rows": 365234,
+      "unmapped_rows": 116978,
+      "self_rows": 0,
+      "duplicate_rows_collapsed": 11,
+      "unique_unordered_edges": 248245,
+      "observed_endpoints": 18943,
+      "graph_edges": 248245,
+      "graph_covered_genes": 18943,
+      "largest_component": 18941,
+      "components_including_isolated": 25362,
+      "degree_p99_connected": 315.5799999999981,
+      "max_degree": 3972,
+      "max_degree_gene_ids": [
+        "Zm00001eb045780"
+      ]
+    },
+    "predicted_string": {
+      "original_rows": 334982,
+      "unmapped_rows": 0,
+      "self_rows": 0,
+      "duplicate_rows_collapsed": 0,
+      "unique_unordered_edges": 334982,
+      "observed_endpoints": 13318,
+      "archive_member": "CytoscapeSession-2024_02_27-12_15/tables/2576016-B73.ppi.csv/SHARED_ATTRS-org.cytoscape.model.CyEdge-2576016+shared+edge.cytable",
+      "archive_membership_table": "CytoscapeSession-2024_02_27-12_15/tables/2576084-B73.ppi.csv/LOCAL_ATTRS-org.cytoscape.model.CyEdge-B73.ppi.csv+default+edge.cytable",
+      "shared_table_other_network_rows_excluded": 87556,
+      "graph_edges": 334973,
+      "graph_covered_genes": 13318,
+      "largest_component": 13143,
+      "components_including_isolated": 31020,
+      "degree_p99_connected": 500.0,
+      "max_degree": 1923,
+      "max_degree_gene_ids": [
+        "Zm00001eb220020"
+      ]
+    },
+    "shared_gene_pairs": 655,
+    "shared_covered_genes": 8666
+  },
+  "coexpression": {
+    "n_strata": 26,
+    "max_reported_libraries_per_stratum": 1,
+    "eligible_strata": 0,
+    "constructed_edges": 0,
+    "model_feature_allowed": false,
+    "walley_max_group_libraries": 3
+  },
+  "gwas": {
+    "PPTO:0000126": {
+      "records": 4196,
+      "genes": 316,
+      "p_values": 4105,
+      "v5_coordinate_records": 4189,
+      "doi_records": 4177,
+      "priority_rows": 121,
+      "studies": 53,
+      "confirmed_ld_records": 0,
+      "effect_size_records": 0,
+      "overlap_flags": {
+        "overlaps_height_seed_gene": 30,
+        "overlaps_height_seed_source_row": 30,
+        "overlaps_height_seed_study": 108,
+        "overlaps_height_seed_pmid": 108,
+        "matches_height_seed_population_text": 109,
+        "overlaps_height_seed_v5_position": 30
+      }
+    },
+    "PPTO:0000155": {
+      "records": 4392,
+      "genes": 83,
+      "p_values": 3531,
+      "v5_coordinate_records": 4386,
+      "doi_records": 4364,
+      "priority_rows": 35,
+      "studies": 30,
+      "confirmed_ld_records": 0,
+      "effect_size_records": 0,
+      "overlap_flags": {
+        "overlaps_height_seed_study": 82,
+        "overlaps_height_seed_pmid": 82,
+        "matches_height_seed_population_text": 85,
+        "overlaps_height_seed_gene": 1
+      }
+    }
+  },
+  "original_coverage": {
+    "domain": 27512,
+    "ortholog": 29973,
+    "pan": 36057
+  },
+  "sources_and_gates": [
+    {
+      "id": "GSE160288_expression",
+      "path": "data/expression/geo_gene_features.parquet",
+      "publication": "10.1038/s41588-022-01262-1",
+      "group": "Han_2022_B73_IntegrativeNetworkMap",
+      "height": "conditional_development_only",
+      "historical_flowering": "exclude_entire_source",
+      "training_column_patterns": [
+        "log1p_tpm_*"
+      ]
+    },
+    {
+      "id": "GSE160288_Y2H",
+      "path": "data/ppi/geo_y2h_adjacency.npz",
+      "publication": "10.1038/s41588-022-01262-1",
+      "group": "Han_2022_B73_IntegrativeNetworkMap",
+      "height": "conditional_development_only",
+      "historical_flowering": "exclude_entire_source"
+    },
+    {
+      "id": "GSE50191_expression",
+      "path": "data/expression/walley_gene_features.parquet",
+      "publication": "10.1126/science.aag1125",
+      "group": "Walley_2016_B73_developmental_atlas",
+      "all_traits": "conditional_development_only_group_medians",
+      "training_column_patterns": [
+        "log1p_fpkm_median_*"
+      ]
+    },
+    {
+      "id": "Poretsky_B73_STRING",
+      "path": "data/ppi/poretsky_b73_adjacency.npz",
+      "publication": "10.1093/g3journal/jkae059",
+      "group": "Poretsky_2024_STRING_B73",
+      "all_traits": "research_only_unresolved_channels"
+    },
+    {
+      "id": "target_gwas",
+      "path": "data/gwas/target_trait_association_evidence.csv",
+      "all_traits": "never_train_directly"
+    },
+    {
+      "id": "availability",
+      "path": "data/metadata/gene_modality_availability.parquet",
+      "all_traits": "audit_only"
+    }
+  ],
+  "null_policy": {
+    "expression": "unreported/null; zero only when source numeric zero; gene mapping state separate",
+    "network": "no mapped edge does not imply confirmed noninteraction",
+    "gwas": "unavailable effect or LD stays null"
+  },
+  "predictor_trained": false
+}

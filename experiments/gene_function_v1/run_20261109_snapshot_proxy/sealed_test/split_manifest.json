@@ -1,0 +1,40 @@
+{
+  "seed": 20261109,
+  "target_tier": "snapshot_proxy",
+  "unit": "B73 v5 gene_id",
+  "requested_gene_counts": {
+    "test": 1116,
+    "validation": 893,
+    "train": 3569
+  },
+  "gene_counts": {
+    "train": 3569,
+    "validation": 893,
+    "test": 1116
+  },
+  "shares": {
+    "train": 0.6398350663320187,
+    "validation": 0.1600932233775547,
+    "test": 0.20007171029042667
+  },
+  "gene_id_hashes": {
+    "splits/train_gene_ids.csv": "cd5825bb231db1a72318c653041240254ab1e3cc51065e79c2e9436c472669cd",
+    "splits/validation_gene_ids.csv": "f55162bf475576e8eb898ffe1eb1bb0e798ec4357070081ace41cd11c4f35f9a",
+    "splits/test_gene_ids.csv": "d46ae036d3ad1f2c564183944daf822efb988731080b576eb5f3ba9a670e70c5"
+  },
+  "gene_intersections": 0,
+  "duplicate_gene_GO_pairs_across_splits": 0,
+  "shared_evidence_refs": {
+    "train_validation": [
+      "EVIDENCE:eeeb144e047b247d"
+    ],
+    "train_test": [
+      "EVIDENCE:eeeb144e047b247d"
+    ],
+    "validation_test": [
+      "EVIDENCE:eeeb144e047b247d"
+    ]
+  },
+  "PMID_and_paper_overlap": "unmeasurable; all rows point to one aggregate release and lack paper IDs",
+  "data_manifest_sha256": "d8e74e285f7a2361ef1fddab889bbe8e5cf7d4490b5c8e3634b8cb4e1225fb3d"
+}

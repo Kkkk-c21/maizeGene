@@ -1,0 +1,72 @@
+[
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\gene_chunk_recipes.jsonl",
+    "bytes": 27437438,
+    "sha256": "fdadd5a3f232f292e5f627cfe4fa3bfebafabb71711425c6bcfbf3a3d11d55fe"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\frozen_protocol_folds.json",
+    "bytes": 112553,
+    "sha256": "a0b352a7142aba14cd69f2d3763116336e3a8581abcb3b1b773f974d578079a8"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\query_provenance.json",
+    "bytes": 48743,
+    "sha256": "c67c7fb9d87aa2a132cc5edf938ccb576c2f8595000b4bc3d4abc858d19a2065"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\per_fold_metrics.csv",
+    "bytes": 5823595,
+    "sha256": "b39e367a0d378de195b1fff93cea89cb1a4d869d62ab72b17dc794fb9ab0f2bb"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\positive_rank_bounds.csv",
+    "bytes": 3599929,
+    "sha256": "32cae36c5a90c9fcd2bc7a5cbc7eb95dc00db82c9394801daa8c0610751199d1"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\encoding_vocabulary.json",
+    "bytes": 939035,
+    "sha256": "f2fc9470db9b31a2491161a82fc555e148e38ce4824a53969bb848e2e4435248"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\vectors.npy",
+    "bytes": 18155648,
+    "sha256": "97b15e76cd920c6459d3d52a255556b389dc4d785eac4bb1ad8842873631eecd"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\S11_contexts.json",
+    "bytes": 1002481,
+    "sha256": "f8c7fd131bcb7390a6daac272fb121c4f437d95b41bdc4b2e579fb31c50efb48"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\S11_context_vectors.npy",
+    "bytes": 15218816,
+    "sha256": "74a1bd325a9c332ac124d538a3caf11b41a53fa1ecc7f6649f919ddd309279d4"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\verification_score_samples.npz",
+    "bytes": 3733841,
+    "sha256": "b8af732b2d5ac6b82795f1349c65460f471df6e29bee22f2a64ca5d3e9223af3"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\rag_multitrait_optimization_v2\\verification_samples.json",
+    "bytes": 6449,
+    "sha256": "c442d5bc92d7353c2294432a1f3e426be1f8bee89965889826003c9462fd586a"
+  },
+  {
+    "path": "D:\\cyq\\1\\plant-kg-audit-baseline-20260812\\PlantKG-data\\maizegdb\\embeddings\\graphrag_index.json",
+    "bytes": 279946372,
+    "sha256": "21fbc0607e1215f82f54597202f5fb8144f0bebaab018bcf837c1db13bd7e0b9"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\embeddings\\maize-gene-emb-768-full\\maize_gene_emb.npy",
+    "bytes": 136098944,
+    "sha256": "af2cd616677db9397e004f72cde3e3e0b9378496a857731dd6eda820ba8dfe4f"
+  },
+  {
+    "path": "D:\\cyq\\maizeGene\\experiments\\multi_trait_prediction_v1\\GO_A2_INM_fusion_validation_v1\\audit\\strict_common_identity.csv",
+    "bytes": 6170504,
+    "sha256": "0c9e0bd0fb11779e60fa56253a52427996aedf96fe20e078eaf241642facda16"
+  }
+]
