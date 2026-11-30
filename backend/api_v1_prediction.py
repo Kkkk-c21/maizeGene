@@ -18,7 +18,7 @@ from pydantic import BaseModel, Field
 from .api_v1_graph import Limit, Offset, Page
 
 router = APIRouter(prefix="/api/v1", tags=["Frozen predictions"])
-ROOT = Path(__file__).resolve().parents[1]
+from .runtime_config import DATA_ROOT as ROOT
 GO_VERSION = "MaizeGene GO v1.0 snapshot_proxy"
 GO_CACHE = "go_v1_frozen_deployment_cache"
 GO_ANNOTATIONS = "go_v1_snapshot_annotations"

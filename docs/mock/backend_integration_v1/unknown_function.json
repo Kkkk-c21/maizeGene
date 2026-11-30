@@ -1,0 +1,15 @@
+{
+  "sample_type": "ANONYMIZED_ACTUAL_LOCAL_API_RESPONSE_NOT_SYNTHETIC",
+  "request": {
+    "method": "GET",
+    "url": "/api/v1/rankings/functions/trait:not_registered/candidates",
+    "json": null
+  },
+  "status_code": 404,
+  "response": {
+    "detail": {
+      "code": "FUNCTION_NOT_PRECOMPUTED",
+      "message": "该功能在此版本没有预计算结果；不会自动计算"
+    }
+  }
+}

@@ -1,0 +1,4437 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "MaizeGene API",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/literature/search": {
+      "post": {
+        "tags": [
+          "Literature"
+        ],
+        "summary": "Search Literature",
+        "operationId": "search_literature_literature_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/backend__literature_api__SearchRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/genes/{gene_id}/pan": {
+      "get": {
+        "tags": [
+          "Graph associations"
+        ],
+        "summary": "Gene Pan",
+        "operationId": "gene_pan_api_v1_genes__gene_id__pan_get",
+        "parameters": [
+          {
+            "name": "gene_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$",
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          },
+          {
+            "name": "family_limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 10,
+              "minimum": 1,
+              "default": 3,
+              "title": "Family Limit"
+            }
+          },
+          {
+            "name": "family_offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Family Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PanResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/genes/{gene_id}/orthologs": {
+      "get": {
+        "tags": [
+          "Graph associations"
+        ],
+        "summary": "Gene Orthologs",
+        "operationId": "gene_orthologs_api_v1_genes__gene_id__orthologs_get",
+        "parameters": [
+          {
+            "name": "gene_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$",
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "species",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Species"
+            }
+          },
+          {
+            "name": "homology_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Homology Type"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OrthologResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/genes/{gene_id}/predictions": {
+      "get": {
+        "tags": [
+          "Frozen predictions"
+        ],
+        "summary": "Gene Predictions",
+        "operationId": "gene_predictions_api_v1_genes__gene_id__predictions_get",
+        "parameters": [
+          {
+            "name": "gene_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 10,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GenePredictions"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/go/{go_id}/genes": {
+      "get": {
+        "tags": [
+          "Frozen predictions"
+        ],
+        "summary": "Go Genes",
+        "operationId": "go_genes_api_v1_go__go_id__genes_get",
+        "parameters": [
+          {
+            "name": "go_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "(?i)^GO:[0-9]{7}$",
+              "title": "Go Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GOTermGenes"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/predictions/unknown-genes": {
+      "get": {
+        "tags": [
+          "Frozen predictions"
+        ],
+        "summary": "Unknown Genes",
+        "operationId": "unknown_genes_api_v1_predictions_unknown_genes_get",
+        "parameters": [
+          {
+            "name": "namespace",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "BP",
+                    "MF",
+                    "CC"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Namespace"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnknownGenes"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/genes/{gene_id}/traits": {
+      "get": {
+        "tags": [
+          "Frozen predictions"
+        ],
+        "summary": "Gene Traits",
+        "operationId": "gene_traits_api_v1_genes__gene_id__traits_get",
+        "parameters": [
+          {
+            "name": "gene_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          },
+          {
+            "name": "evidence_limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 10,
+              "title": "Evidence Limit"
+            }
+          },
+          {
+            "name": "evidence_offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Evidence Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeneTraits"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/traits/{trait_id}/genes": {
+      "get": {
+        "tags": [
+          "Frozen predictions"
+        ],
+        "summary": "Trait Genes",
+        "operationId": "trait_genes_api_v1_traits__trait_id__genes_get",
+        "parameters": [
+          {
+            "name": "trait_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 150,
+              "title": "Trait Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          },
+          {
+            "name": "evidence_limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 10,
+              "title": "Evidence Limit"
+            }
+          },
+          {
+            "name": "evidence_offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Evidence Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TraitGenes"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/functions": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Functions",
+        "operationId": "functions_api_v1_function_prediction_functions_get",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 1000,
+              "default": "",
+              "title": "Q"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "TRAIT",
+                    "GO",
+                    "MCL"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Kind"
+            }
+          },
+          {
+            "name": "rankable",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Rankable"
+            }
+          },
+          {
+            "name": "retrievable",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Retrievable"
+            }
+          },
+          {
+            "name": "evaluated",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Evaluated"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/coverage": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Coverage",
+        "operationId": "coverage_api_v1_function_prediction_coverage_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/functions/{function_id}": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Function",
+        "operationId": "function_api_v1_function_prediction_functions__function_id__get",
+        "parameters": [
+          {
+            "name": "function_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Function Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/functions/{function_id}/seeds": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Seeds",
+        "operationId": "seeds_api_v1_function_prediction_functions__function_id__seeds_get",
+        "parameters": [
+          {
+            "name": "function_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Function Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/evidence": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Evidence",
+        "operationId": "evidence_api_v1_function_prediction_evidence_get",
+        "parameters": [
+          {
+            "name": "function_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Function Id"
+            }
+          },
+          {
+            "name": "gene_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/modules": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Modules",
+        "operationId": "modules_api_v1_function_prediction_modules_get",
+        "parameters": [
+          {
+            "name": "network",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Network"
+            }
+          },
+          {
+            "name": "gene_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/modules/{module_id}": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Module",
+        "operationId": "module_api_v1_function_prediction_modules__module_id__get",
+        "parameters": [
+          {
+            "name": "module_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Module Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 100,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/predict": {
+      "post": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Predict",
+        "operationId": "predict_api_v1_function_prediction_predict_post",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PredictionRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/predictions/{prediction_id}": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Prediction",
+        "operationId": "prediction_api_v1_function_prediction_predictions__prediction_id__get",
+        "parameters": [
+          {
+            "name": "prediction_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Prediction Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/predictions/{prediction_id}/candidates/{gene_id}/evidence": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Explanation",
+        "operationId": "explanation_api_v1_function_prediction_predictions__prediction_id__candidates__gene_id__evidence_get",
+        "parameters": [
+          {
+            "name": "prediction_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Prediction Id"
+            }
+          },
+          {
+            "name": "gene_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$",
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/function-prediction/predictions/{prediction_id}/export": {
+      "get": {
+        "tags": [
+          "QTG-Miner function prediction"
+        ],
+        "summary": "Export",
+        "operationId": "export_api_v1_function_prediction_predictions__prediction_id__export_get",
+        "parameters": [
+          {
+            "name": "prediction_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Prediction Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/qa/capabilities": {
+      "get": {
+        "tags": [
+          "Scientific evidence Q&A"
+        ],
+        "summary": "Capabilities",
+        "operationId": "capabilities_api_v1_qa_capabilities_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/qa/retrieve": {
+      "post": {
+        "tags": [
+          "Scientific evidence Q&A"
+        ],
+        "summary": "Retrieve",
+        "operationId": "retrieve_api_v1_qa_retrieve_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetrievalRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/qa/answer": {
+      "post": {
+        "tags": [
+          "Scientific evidence Q&A"
+        ],
+        "summary": "Answer",
+        "operationId": "answer_api_v1_qa_answer_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnswerRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/rankings/versions": {
+      "get": {
+        "tags": [
+          "Precomputed SQLite rankings"
+        ],
+        "summary": "Versions",
+        "operationId": "versions_api_v1_rankings_versions_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/rankings/functions": {
+      "get": {
+        "tags": [
+          "Precomputed SQLite rankings"
+        ],
+        "summary": "Functions",
+        "operationId": "functions_api_v1_rankings_functions_get",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 1000,
+              "default": "",
+              "title": "Q"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "GO",
+                    "TRAIT"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Kind"
+            }
+          },
+          {
+            "name": "release_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Release Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/rankings/functions/{function_id}/candidates": {
+      "get": {
+        "tags": [
+          "Precomputed SQLite rankings"
+        ],
+        "summary": "Candidates",
+        "operationId": "candidates_api_v1_rankings_functions__function_id__candidates_get",
+        "parameters": [
+          {
+            "name": "function_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Function Id"
+            }
+          },
+          {
+            "name": "release_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Release Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "score_desc",
+                "score_asc",
+                "gene",
+                "rank"
+              ],
+              "type": "string",
+              "default": "score_desc",
+              "title": "Sort"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "SCORED",
+                    "ZERO_SCORE",
+                    "REFERENCE",
+                    "NO_NETWORK_SUPPORT",
+                    "UNMAPPED",
+                    "NO_REFERENCE_SUPPORT"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Status"
+            }
+          },
+          {
+            "name": "chromosome",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^(?:chr)?(?:[1-9]|10|Mt|Pt|MT|PT)$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Chromosome"
+            }
+          },
+          {
+            "name": "start",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 2147483647,
+                  "minimum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Start"
+            }
+          },
+          {
+            "name": "end",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 2147483647,
+                  "minimum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "End"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/rankings/genes/{gene_id}/functions": {
+      "get": {
+        "tags": [
+          "Precomputed SQLite rankings"
+        ],
+        "summary": "Gene Functions",
+        "operationId": "gene_functions_api_v1_rankings_genes__gene_id__functions_get",
+        "parameters": [
+          {
+            "name": "gene_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$",
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "release_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Release Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/rankings/functions/{function_id}/evidence": {
+      "get": {
+        "tags": [
+          "Precomputed SQLite rankings"
+        ],
+        "summary": "Evidence",
+        "operationId": "evidence_api_v1_rankings_functions__function_id__evidence_get",
+        "parameters": [
+          {
+            "name": "function_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Function Id"
+            }
+          },
+          {
+            "name": "gene_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "release_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Release Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/rankings/functions/{function_id}/export": {
+      "get": {
+        "tags": [
+          "Precomputed SQLite rankings"
+        ],
+        "summary": "Export",
+        "operationId": "export_api_v1_rankings_functions__function_id__export_get",
+        "parameters": [
+          {
+            "name": "function_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Function Id"
+            }
+          },
+          {
+            "name": "release_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Release Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/custom-predictions/validate": {
+      "post": {
+        "tags": [
+          "Custom real-time prediction"
+        ],
+        "summary": "Validate",
+        "operationId": "validate_api_v1_custom_predictions_validate_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CustomRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/custom-predictions/predict": {
+      "post": {
+        "tags": [
+          "Custom real-time prediction"
+        ],
+        "summary": "Predict",
+        "operationId": "predict_api_v1_custom_predictions_predict_post",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000000,
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CustomRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "tags": [
+          "Gene details"
+        ],
+        "summary": "Health",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/genes/{gene_id}": {
+      "get": {
+        "tags": [
+          "Gene details"
+        ],
+        "summary": "按基因 ID 查询 Gene、GO、ProteinDomain 和 Transcript",
+        "operationId": "gene_detail_genes__gene_id__get",
+        "parameters": [
+          {
+            "name": "gene_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$",
+              "examples": [
+                "Zm00001eb081920"
+              ],
+              "title": "Gene Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeneDetail"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "基因不存在"
+          },
+          "503": {
+            "description": "数据库不可用"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/genes/{gene_id}/literature": {
+      "get": {
+        "tags": [
+          "Literature"
+        ],
+        "summary": "按基因 ID 查询候选文献与已核验证据",
+        "operationId": "gene_literature_detail_genes__gene_id__literature_get",
+        "parameters": [
+          {
+            "name": "gene_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$",
+              "title": "Gene Id"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 25,
+              "minimum": 1,
+              "default": 5,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "include_semantic",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false,
+              "title": "Include Semantic"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeneLiterature"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "基因不存在"
+          },
+          "503": {
+            "description": "资源不可用"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/": {
+      "get": {
+        "summary": "Home",
+        "operationId": "home__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/search": {
+      "post": {
+        "summary": "Search Genes",
+        "operationId": "search_genes_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/backend__main__SearchRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/search": {
+      "post": {
+        "summary": "Unified Search",
+        "operationId": "unified_search_api_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UnifiedSearchRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AnswerRequest": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Question"
+          },
+          "gene_ids": {
+            "items": {
+              "type": "string",
+              "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$"
+            },
+            "type": "array",
+            "maxItems": 5,
+            "title": "Gene Ids"
+          },
+          "function_ids": {
+            "items": {
+              "type": "string",
+              "maxLength": 250,
+              "minLength": 1
+            },
+            "type": "array",
+            "maxItems": 3,
+            "title": "Function Ids"
+          },
+          "prediction_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Prediction Id"
+          },
+          "retrieval_mode": {
+            "type": "string",
+            "enum": [
+              "structured",
+              "hybrid"
+            ],
+            "title": "Retrieval Mode",
+            "default": "structured"
+          },
+          "max_evidence": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Max Evidence",
+            "default": 12
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "evidence",
+              "generate"
+            ],
+            "title": "Mode",
+            "default": "auto"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "question"
+        ],
+        "title": "AnswerRequest"
+      },
+      "Candidate": {
+        "properties": {
+          "source_record_key": {
+            "type": "string",
+            "title": "Source Record Key"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "doi": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Doi"
+          },
+          "pmid": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pmid"
+          },
+          "abstract": {
+            "type": "string",
+            "title": "Abstract"
+          },
+          "match_type": {
+            "type": "string",
+            "enum": [
+              "gene_id",
+              "legacy_id",
+              "symbol_or_alias",
+              "semantic"
+            ],
+            "title": "Match Type"
+          },
+          "matched_term": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Matched Term"
+          },
+          "matched_in": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "title",
+                  "abstract"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Matched In"
+          }
+        },
+        "type": "object",
+        "required": [
+          "source_record_key",
+          "title",
+          "doi",
+          "pmid",
+          "abstract",
+          "match_type"
+        ],
+        "title": "Candidate"
+      },
+      "CustomRequest": {
+        "properties": {
+          "seed_genes": {
+            "items": {
+              "type": "string",
+              "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$"
+            },
+            "type": "array",
+            "maxItems": 500,
+            "minItems": 1,
+            "title": "Seed Genes"
+          },
+          "region": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Region"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "seed_genes"
+        ],
+        "title": "CustomRequest"
+      },
+      "GOBranch": {
+        "properties": {
+          "namespace": {
+            "type": "string",
+            "enum": [
+              "BP",
+              "MF",
+              "CC"
+            ],
+            "title": "Namespace"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status"
+          },
+          "abstention_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Abstention Reason"
+          },
+          "candidates": {
+            "items": {
+              "$ref": "#/components/schemas/GOResult"
+            },
+            "type": "array",
+            "title": "Candidates"
+          },
+          "page": {
+            "$ref": "#/components/schemas/Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "namespace",
+          "status",
+          "abstention_reason",
+          "candidates",
+          "page"
+        ],
+        "title": "GOBranch"
+      },
+      "GOResult": {
+        "properties": {
+          "gene_id": {
+            "type": "string",
+            "title": "Gene Id"
+          },
+          "GO_id": {
+            "type": "string",
+            "title": "Go Id"
+          },
+          "GO_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Go Name"
+          },
+          "namespace": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "BP",
+                  "MF",
+                  "CC"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Namespace"
+          },
+          "score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Score"
+          },
+          "rank": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rank"
+          },
+          "rank_scope": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rank Scope"
+          },
+          "feature_modalities": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Feature Modalities"
+          },
+          "evidence_refs": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence Refs"
+          },
+          "supporting_neighbors": {
+            "items": {
+              "$ref": "#/components/schemas/Neighbor"
+            },
+            "type": "array",
+            "title": "Supporting Neighbors"
+          },
+          "model_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model Version"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gene_id",
+          "GO_id",
+          "GO_name",
+          "namespace",
+          "feature_modalities",
+          "evidence_refs",
+          "source"
+        ],
+        "title": "GOResult"
+      },
+      "GOTermGenes": {
+        "properties": {
+          "GO_id": {
+            "type": "string",
+            "title": "Go Id"
+          },
+          "GO_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Go Name"
+          },
+          "namespace": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "BP",
+                  "MF",
+                  "CC"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Namespace"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status"
+          },
+          "model_version": {
+            "type": "string",
+            "title": "Model Version"
+          },
+          "candidates": {
+            "items": {
+              "$ref": "#/components/schemas/GOResult"
+            },
+            "type": "array",
+            "title": "Candidates"
+          },
+          "page": {
+            "$ref": "#/components/schemas/Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "GO_id",
+          "GO_name",
+          "namespace",
+          "status",
+          "model_version",
+          "candidates",
+          "page"
+        ],
+        "title": "GOTermGenes"
+      },
+      "GeneDetail": {
+        "properties": {
+          "gene": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Gene"
+          },
+          "go": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Go"
+          },
+          "protein_domains": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Protein Domains"
+          },
+          "transcripts": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Transcripts"
+          },
+          "counts": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Counts"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gene",
+          "go",
+          "protein_domains",
+          "transcripts",
+          "counts"
+        ],
+        "title": "GeneDetail"
+      },
+      "GeneLiterature": {
+        "properties": {
+          "gene_id": {
+            "type": "string",
+            "title": "Gene Id"
+          },
+          "candidate_total": {
+            "type": "integer",
+            "title": "Candidate Total"
+          },
+          "candidates": {
+            "items": {
+              "$ref": "#/components/schemas/Candidate"
+            },
+            "type": "array",
+            "title": "Candidates"
+          },
+          "next_offset": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Offset"
+          },
+          "verified_evidence": {
+            "items": {
+              "$ref": "#/components/schemas/VerifiedEvidence"
+            },
+            "type": "array",
+            "title": "Verified Evidence"
+          },
+          "semantic_candidates": {
+            "items": {
+              "$ref": "#/components/schemas/Candidate"
+            },
+            "type": "array",
+            "title": "Semantic Candidates"
+          },
+          "semantic_status": {
+            "type": "string",
+            "enum": [
+              "not_requested",
+              "ok",
+              "unavailable"
+            ],
+            "title": "Semantic Status"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gene_id",
+          "candidate_total",
+          "candidates",
+          "next_offset",
+          "verified_evidence",
+          "semantic_candidates",
+          "semantic_status"
+        ],
+        "title": "GeneLiterature"
+      },
+      "GenePredictions": {
+        "properties": {
+          "gene_id": {
+            "type": "string",
+            "title": "Gene Id"
+          },
+          "annotation_status": {
+            "type": "string",
+            "title": "Annotation Status"
+          },
+          "observed_go": {
+            "items": {
+              "$ref": "#/components/schemas/GOResult"
+            },
+            "type": "array",
+            "title": "Observed Go"
+          },
+          "observed_page": {
+            "$ref": "#/components/schemas/Page"
+          },
+          "go_branches": {
+            "items": {
+              "$ref": "#/components/schemas/GOBranch"
+            },
+            "type": "array",
+            "title": "Go Branches"
+          },
+          "model_version": {
+            "type": "string",
+            "title": "Model Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gene_id",
+          "annotation_status",
+          "observed_go",
+          "observed_page",
+          "go_branches",
+          "model_version"
+        ],
+        "title": "GenePredictions"
+      },
+      "GeneTraits": {
+        "properties": {
+          "gene_id": {
+            "type": "string",
+            "title": "Gene Id"
+          },
+          "known_associations": {
+            "items": {
+              "$ref": "#/components/schemas/TraitAssociation"
+            },
+            "type": "array",
+            "title": "Known Associations"
+          },
+          "known_page": {
+            "$ref": "#/components/schemas/Page"
+          },
+          "exploratory_predictions": {
+            "items": {
+              "$ref": "#/components/schemas/TraitScore"
+            },
+            "type": "array",
+            "title": "Exploratory Predictions"
+          },
+          "enabled_trait_scores": {
+            "items": {
+              "$ref": "#/components/schemas/TraitScore"
+            },
+            "type": "array",
+            "title": "Enabled Trait Scores"
+          },
+          "evidence_context": {
+            "items": {
+              "$ref": "#/components/schemas/TraitEvidence"
+            },
+            "type": "array",
+            "title": "Evidence Context"
+          },
+          "context_page": {
+            "$ref": "#/components/schemas/Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gene_id",
+          "known_associations",
+          "known_page",
+          "exploratory_predictions",
+          "enabled_trait_scores",
+          "evidence_context",
+          "context_page"
+        ],
+        "title": "GeneTraits"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Neighbor": {
+        "properties": {
+          "gene_id": {
+            "type": "string",
+            "title": "Gene Id"
+          },
+          "similarity": {
+            "type": "number",
+            "title": "Similarity"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gene_id",
+          "similarity"
+        ],
+        "title": "Neighbor"
+      },
+      "Ortholog": {
+        "properties": {
+          "target_gene_id": {
+            "type": "string",
+            "title": "Target Gene Id"
+          },
+          "species": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Species"
+          },
+          "taxon_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Taxon Id"
+          },
+          "homology_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Homology Type"
+          },
+          "target_perc_id": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Perc Id"
+          },
+          "evidence_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Evidence Id"
+          },
+          "source_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Id"
+          },
+          "dataset_release_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dataset Release Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "target_gene_id",
+          "species",
+          "taxon_id",
+          "homology_type",
+          "target_perc_id",
+          "evidence_id",
+          "source_id",
+          "dataset_release_id"
+        ],
+        "title": "Ortholog"
+      },
+      "OrthologResponse": {
+        "properties": {
+          "gene_id": {
+            "type": "string",
+            "title": "Gene Id"
+          },
+          "orthologs": {
+            "items": {
+              "$ref": "#/components/schemas/Ortholog"
+            },
+            "type": "array",
+            "title": "Orthologs"
+          },
+          "page": {
+            "$ref": "#/components/schemas/Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gene_id",
+          "orthologs",
+          "page"
+        ],
+        "title": "OrthologResponse"
+      },
+      "Page": {
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "title": "Limit"
+          },
+          "offset": {
+            "type": "integer",
+            "title": "Offset"
+          },
+          "has_more": {
+            "type": "boolean",
+            "title": "Has More"
+          }
+        },
+        "type": "object",
+        "required": [
+          "limit",
+          "offset",
+          "has_more"
+        ],
+        "title": "Page"
+      },
+      "PanFamily": {
+        "properties": {
+          "pan_gene_id": {
+            "type": "string",
+            "title": "Pan Gene Id"
+          },
+          "analysis_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Analysis Version"
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          },
+          "source_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Id"
+          },
+          "dataset_release_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dataset Release Id"
+          },
+          "member_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Member Count"
+          },
+          "member_data_status": {
+            "type": "string",
+            "title": "Member Data Status"
+          },
+          "members": {
+            "items": {
+              "$ref": "#/components/schemas/PanMember"
+            },
+            "type": "array",
+            "title": "Members"
+          },
+          "member_page": {
+            "$ref": "#/components/schemas/Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "pan_gene_id",
+          "analysis_version",
+          "source_id",
+          "dataset_release_id",
+          "member_count",
+          "member_data_status",
+          "members",
+          "member_page"
+        ],
+        "title": "PanFamily"
+      },
+      "PanMember": {
+        "properties": {
+          "member_gene_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Member Gene Id"
+          },
+          "model_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model Id"
+          },
+          "species": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Species"
+          },
+          "member_key": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Member Key"
+          },
+          "material_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Material Id"
+          },
+          "assembly": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Assembly"
+          },
+          "annotation_release": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Annotation Release"
+          },
+          "source_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Id"
+          },
+          "dataset_release_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dataset Release Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "member_gene_id",
+          "material_id",
+          "assembly",
+          "annotation_release",
+          "source_id",
+          "dataset_release_id"
+        ],
+        "title": "PanMember"
+      },
+      "PanResponse": {
+        "properties": {
+          "gene_id": {
+            "type": "string",
+            "title": "Gene Id"
+          },
+          "families": {
+            "items": {
+              "$ref": "#/components/schemas/PanFamily"
+            },
+            "type": "array",
+            "title": "Families"
+          },
+          "family_page": {
+            "$ref": "#/components/schemas/Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gene_id",
+          "families",
+          "family_page"
+        ],
+        "title": "PanResponse"
+      },
+      "PredictionRequest": {
+        "properties": {
+          "function_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 250,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Function Id"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 1000,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Query"
+          },
+          "seed_genes": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string",
+                  "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$"
+                },
+                "type": "array",
+                "maxItems": 500,
+                "minItems": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seed Genes"
+          },
+          "exclude_seed_genes": {
+            "items": {
+              "type": "string",
+              "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$"
+            },
+            "type": "array",
+            "maxItems": 500,
+            "title": "Exclude Seed Genes"
+          },
+          "exclude_publications": {
+            "items": {
+              "type": "string",
+              "maxLength": 250,
+              "minLength": 1
+            },
+            "type": "array",
+            "maxItems": 500,
+            "title": "Exclude Publications"
+          },
+          "region": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Region"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "PredictionRequest"
+      },
+      "Region": {
+        "properties": {
+          "assembly": {
+            "type": "string",
+            "enum": [
+              "B73v5",
+              "AGPv4"
+            ],
+            "title": "Assembly"
+          },
+          "chromosome": {
+            "type": "string",
+            "pattern": "^(?:chr)?(?:[1-9]|10|Mt|Pt|MT|PT)$",
+            "title": "Chromosome"
+          },
+          "start": {
+            "type": "integer",
+            "maximum": 2147483647.0,
+            "minimum": 1.0,
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "maximum": 2147483647.0,
+            "minimum": 1.0,
+            "title": "End"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "assembly",
+          "chromosome",
+          "start",
+          "end"
+        ],
+        "title": "Region"
+      },
+      "RetrievalRequest": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Question"
+          },
+          "gene_ids": {
+            "items": {
+              "type": "string",
+              "pattern": "^(?:Zm00001eb\\d{6}|Zm00001d\\d{6})$"
+            },
+            "type": "array",
+            "maxItems": 5,
+            "title": "Gene Ids"
+          },
+          "function_ids": {
+            "items": {
+              "type": "string",
+              "maxLength": 250,
+              "minLength": 1
+            },
+            "type": "array",
+            "maxItems": 3,
+            "title": "Function Ids"
+          },
+          "prediction_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Prediction Id"
+          },
+          "retrieval_mode": {
+            "type": "string",
+            "enum": [
+              "structured",
+              "hybrid"
+            ],
+            "title": "Retrieval Mode",
+            "default": "structured"
+          },
+          "max_evidence": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Max Evidence",
+            "default": 12
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "question"
+        ],
+        "title": "RetrievalRequest"
+      },
+      "TraitAssociation": {
+        "properties": {
+          "gene_id": {
+            "type": "string",
+            "title": "Gene Id"
+          },
+          "trait_id": {
+            "type": "string",
+            "title": "Trait Id"
+          },
+          "trait_name": {
+            "type": "string",
+            "title": "Trait Name"
+          },
+          "evidence_types": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence Types"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/components/schemas/TraitEvidence"
+            },
+            "type": "array",
+            "title": "Evidence"
+          },
+          "evidence_page": {
+            "$ref": "#/components/schemas/Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "gene_id",
+          "trait_id",
+          "trait_name",
+          "evidence_types",
+          "evidence",
+          "evidence_page"
+        ],
+        "title": "TraitAssociation"
+      },
+      "TraitEvidence": {
+        "properties": {
+          "trait_id": {
+            "type": "string",
+            "title": "Trait Id"
+          },
+          "gene_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gene Id"
+          },
+          "evidence_type": {
+            "type": "string",
+            "title": "Evidence Type"
+          },
+          "evidence_tier": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Evidence Tier"
+          },
+          "section": {
+            "type": "string",
+            "title": "Section"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          },
+          "evidence_record_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Evidence Record Id"
+          },
+          "source_row": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Row"
+          },
+          "source_tsv_line": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Tsv Line"
+          },
+          "canonical_paper_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Canonical Paper Id"
+          },
+          "pmid": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pmid"
+          },
+          "doi": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Doi"
+          },
+          "study_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Study Id"
+          },
+          "atlas_gap_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Atlas Gap Id"
+          },
+          "trait_accession": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Trait Accession"
+          },
+          "atlas_trait": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Atlas Trait"
+          },
+          "trait_match_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Trait Match Status"
+          },
+          "gene_mention": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gene Mention"
+          },
+          "reported_gene_token": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reported Gene Token"
+          },
+          "gene_mapping_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gene Mapping Status"
+          },
+          "audit_mapping_basis": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Audit Mapping Basis"
+          },
+          "association_evidence_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Association Evidence Status"
+          },
+          "audit_effect_direction": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Audit Effect Direction"
+          },
+          "reviewed_direct_anchor": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reviewed Direct Anchor"
+          },
+          "priority_intragenic": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Priority Intragenic"
+          },
+          "p_value_original": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "P Value Original"
+          },
+          "study_significance_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Study Significance Status"
+          },
+          "b73_v4_chr_original": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "B73 V4 Chr Original"
+          },
+          "b73_v4_pos_1based": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "B73 V4 Pos 1Based"
+          }
+        },
+        "type": "object",
+        "required": [
+          "trait_id",
+          "gene_id",
+          "evidence_type",
+          "section",
+          "source"
+        ],
+        "title": "TraitEvidence"
+      },
+      "TraitGenes": {
+        "properties": {
+          "trait": {
+            "$ref": "#/components/schemas/TraitState"
+          },
+          "known_associations": {
+            "items": {
+              "$ref": "#/components/schemas/TraitAssociation"
+            },
+            "type": "array",
+            "title": "Known Associations"
+          },
+          "known_page": {
+            "$ref": "#/components/schemas/Page"
+          },
+          "evidence_context": {
+            "items": {
+              "$ref": "#/components/schemas/TraitEvidence"
+            },
+            "type": "array",
+            "title": "Evidence Context"
+          },
+          "context_page": {
+            "$ref": "#/components/schemas/Page"
+          },
+          "exploratory_groups": {
+            "items": {
+              "$ref": "#/components/schemas/TraitGroup"
+            },
+            "type": "array",
+            "title": "Exploratory Groups"
+          },
+          "model_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model Version"
+          },
+          "rank_scope": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rank Scope"
+          },
+          "unscored_genes_by_status": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Unscored Genes By Status"
+          }
+        },
+        "type": "object",
+        "required": [
+          "trait",
+          "known_associations",
+          "known_page",
+          "evidence_context",
+          "context_page",
+          "exploratory_groups",
+          "model_version",
+          "rank_scope",
+          "unscored_genes_by_status"
+        ],
+        "title": "TraitGenes"
+      },
+      "TraitGroup": {
+        "properties": {
+          "coverage_group": {
+            "type": "string",
+            "title": "Coverage Group"
+          },
+          "scored_genes": {
+            "type": "integer",
+            "title": "Scored Genes"
+          },
+          "novel_candidates": {
+            "type": "integer",
+            "title": "Novel Candidates"
+          },
+          "candidates": {
+            "items": {
+              "$ref": "#/components/schemas/TraitScore"
+            },
+            "type": "array",
+            "title": "Candidates"
+          },
+          "page": {
+            "$ref": "#/components/schemas/Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "coverage_group",
+          "scored_genes",
+          "novel_candidates",
+          "candidates",
+          "page"
+        ],
+        "title": "TraitGroup"
+      },
+      "TraitScore": {
+        "properties": {
+          "trait_id": {
+            "type": "string",
+            "title": "Trait Id"
+          },
+          "trait_name": {
+            "type": "string",
+            "title": "Trait Name"
+          },
+          "gene_id": {
+            "type": "string",
+            "title": "Gene Id"
+          },
+          "score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Score"
+          },
+          "rank": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rank"
+          },
+          "coverage_group": {
+            "type": "string",
+            "title": "Coverage Group"
+          },
+          "rank_scope": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rank Scope"
+          },
+          "evidence_status": {
+            "type": "string",
+            "title": "Evidence Status"
+          },
+          "prediction_status": {
+            "type": "string",
+            "title": "Prediction Status"
+          },
+          "abstention_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Abstention Reason"
+          },
+          "prediction_category": {
+            "type": "string",
+            "title": "Prediction Category"
+          },
+          "model_version": {
+            "type": "string",
+            "title": "Model Version"
+          },
+          "domain_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Domain Score"
+          },
+          "ortholog_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ortholog Score"
+          },
+          "pan_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pan Score"
+          },
+          "supporting_seed_genes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Supporting Seed Genes"
+          },
+          "evidence_record_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence Record Ids"
+          },
+          "paper_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Paper Ids"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          }
+        },
+        "type": "object",
+        "required": [
+          "trait_id",
+          "trait_name",
+          "gene_id",
+          "score",
+          "rank",
+          "coverage_group",
+          "rank_scope",
+          "evidence_status",
+          "prediction_status",
+          "abstention_reason",
+          "prediction_category",
+          "model_version",
+          "domain_score",
+          "ortholog_score",
+          "pan_score",
+          "supporting_seed_genes",
+          "evidence_record_ids",
+          "paper_ids",
+          "source"
+        ],
+        "title": "TraitScore"
+      },
+      "TraitState": {
+        "properties": {
+          "trait_id": {
+            "type": "string",
+            "title": "Trait Id"
+          },
+          "trait_name": {
+            "type": "string",
+            "title": "Trait Name"
+          },
+          "prediction_status": {
+            "type": "string",
+            "title": "Prediction Status"
+          },
+          "ranking_note": {
+            "type": "string",
+            "title": "Ranking Note"
+          },
+          "frozen_seed_count": {
+            "type": "integer",
+            "title": "Frozen Seed Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "trait_id",
+          "trait_name",
+          "prediction_status",
+          "ranking_note",
+          "frozen_seed_count"
+        ],
+        "title": "TraitState"
+      },
+      "UnifiedSearchRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Query"
+          },
+          "top_k_genes": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Top K Genes",
+            "default": 10
+          },
+          "top_k_papers": {
+            "type": "integer",
+            "maximum": 50.0,
+            "minimum": 1.0,
+            "title": "Top K Papers",
+            "default": 10
+          }
+        },
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "UnifiedSearchRequest"
+      },
+      "UnknownGenes": {
+        "properties": {
+          "annotation_scope": {
+            "type": "string",
+            "const": "no_GO_in_frozen_snapshot",
+            "title": "Annotation Scope"
+          },
+          "model_version": {
+            "type": "string",
+            "title": "Model Version"
+          },
+          "candidates": {
+            "items": {
+              "$ref": "#/components/schemas/GOResult"
+            },
+            "type": "array",
+            "title": "Candidates"
+          },
+          "page": {
+            "$ref": "#/components/schemas/Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "annotation_scope",
+          "model_version",
+          "candidates",
+          "page"
+        ],
+        "title": "UnknownGenes"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "VerifiedEvidence": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Title"
+          },
+          "doi": {
+            "type": "string",
+            "pattern": "^10\\.[0-9]{4,9}/\\S+$",
+            "title": "Doi"
+          },
+          "pmid": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9]+$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pmid"
+          },
+          "study_context": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Study Context"
+          },
+          "finding": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Finding"
+          },
+          "source_locator": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Source Locator"
+          },
+          "identity_source": {
+            "type": "string",
+            "maxLength": 2083,
+            "minLength": 1,
+            "format": "uri",
+            "title": "Identity Source"
+          },
+          "reviewed_by": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Reviewed By"
+          },
+          "reviewed_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Reviewed On"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "title",
+          "doi",
+          "study_context",
+          "finding",
+          "source_locator",
+          "identity_source",
+          "reviewed_by",
+          "reviewed_on"
+        ],
+        "title": "VerifiedEvidence"
+      },
+      "backend__literature_api__SearchRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Query"
+          },
+          "top_k": {
+            "type": "integer",
+            "maximum": 50.0,
+            "minimum": 1.0,
+            "title": "Top K",
+            "default": 10
+          }
+        },
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "SearchRequest"
+      },
+      "backend__main__SearchRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Query"
+          },
+          "top_k": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Top K",
+            "default": 5
+          }
+        },
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "SearchRequest"
+      }
+    }
+  }
+}

@@ -3,4 +3,5 @@ uvicorn==0.40.0
 neo4j==5.28.4
 python-dotenv==0.21.0
 numpy==1.26.4
+scipy==1.16.0
 faiss-cpu==1.15.1

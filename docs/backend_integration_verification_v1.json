@@ -1,0 +1,37 @@
+{
+  "tests_run": 84,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "success": true,
+  "score_function_AST_unchanged": true,
+  "data_checks": {
+    "genes": 44303,
+    "functions": 298,
+    "records": 13202294,
+    "scorable": 6800779,
+    "positive": 2687529
+  },
+  "database_bytes": 7829819392,
+  "code_normalized_hashes": {
+    "function_prediction_service.py": "4dcf9000658ae1aac6395a0cde6954cf074f529d4f30fbe3111b302d704bff37",
+    "api_v1_function_prediction.py": "cb2a9fa1365d8e8ece089a41fc53074aa3e349a769429df77a911fb6b0c36fe8",
+    "function_data_release.py": "7c039be278cfab5073820575e344da64cc53827817051391cf7e6395ab8781b4",
+    "sd_runtime.py": "2534350be13c746f491bd6d00ebb763007d4e6e0b961222b3ec0eac9dd2b915e",
+    "runtime_config.py": "74b588910271c1c8dea38c21cf208e0d8464e6832826f0bff7c4e7af32a4e083"
+  },
+  "original_source_snapshot_unchanged": true,
+  "real_SQLite": true,
+  "real_Neo4j": "UNAVAILABLE:ServiceUnavailable",
+  "real_LLM_this_task": "NOT_CALLED",
+  "mock_vs_real": "Mock engineering tests are not counted as real graph/LLM acceptance; SQLite reads are real",
+  "pip_check": {
+    "status": "PREEXISTING_ENVIRONMENT_CONFLICT",
+    "error": "matplotlib 3.10.0 requires pyparsing>=2.3.1; installed pyparsing 2.2.0",
+    "backend_requires_matplotlib": false,
+    "environment_modified": false
+  },
+  "HTTP_listener_started": false,
+  "server_deployed": false,
+  "frontend_modified": false
+}

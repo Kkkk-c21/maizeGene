@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "data_directory": "experiments/associated_traits_incremental_admission_v2/release",
+  "expected_data_version": "c2ab5b1ddd3c26b5ce91abf2156b421b53d90395e35b9a9aff644c9778b38433",
+  "catalog_manifest_sha256": "5fa9659cfd63ef603ce558b6b56528e2f25808b797cd57514f1af7736fb2ec81"
+}

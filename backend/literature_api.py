@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 
 router = APIRouter(prefix="/literature", tags=["Literature"])
 
-ROOT = Path(__file__).resolve().parents[1]
+from .runtime_config import DATA_ROOT as ROOT
 INDEX_DIR = Path(os.getenv(
     "MAIZE_LITERATURE_INDEX",
     str(ROOT / "embeddings/literature-full-v1/faiss")

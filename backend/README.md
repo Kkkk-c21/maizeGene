@@ -1,5 +1,7 @@
 # MaizeGene 基因详情查询
 
+当前后端正式联调版本说明见[前端接口文档](../docs/frontend_integration_v1.md)和[独立数据依赖](../docs/backend_runtime_data_v1.md)。正式SQLite发布为`sd_721_20261130_v1`；DeepSeek问答为Beta。以下保留原基因详情运行说明，路径应通过根目录`.env.example`按部署环境配置。
+
 在项目根目录 `D:\cyq\maizeGene` 启动：
 
 ```powershell

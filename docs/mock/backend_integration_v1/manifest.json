@@ -1,0 +1,94 @@
+{
+  "release_id": "sd_721_20261130_v1",
+  "gene_id": "Zm00001eb040690",
+  "graph_status": "UNAVAILABLE:ServiceUnavailable",
+  "llm_called": false,
+  "SD_scoring_called": false,
+  "HTTP_listener_started": false,
+  "requests": [
+    {
+      "name": "versions",
+      "method": "GET",
+      "url": "/api/v1/rankings/versions",
+      "status_code": 200,
+      "elapsed_ms": 128.196
+    },
+    {
+      "name": "functions",
+      "method": "GET",
+      "url": "/api/v1/rankings/functions?limit=3&kind=TRAIT",
+      "status_code": 200,
+      "elapsed_ms": 21.703
+    },
+    {
+      "name": "candidates",
+      "method": "GET",
+      "url": "/api/v1/rankings/functions/trait:kernel_development/candidates?status=SCORED&limit=3",
+      "status_code": 200,
+      "elapsed_ms": 23.41
+    },
+    {
+      "name": "gene_functions",
+      "method": "GET",
+      "url": "/api/v1/rankings/genes/Zm00001eb040690/functions?limit=3",
+      "status_code": 200,
+      "elapsed_ms": 28.566
+    },
+    {
+      "name": "region",
+      "method": "GET",
+      "url": "/api/v1/rankings/functions/trait:kernel_development/candidates?limit=3&chromosome=1&start=214166518&end=214169101",
+      "status_code": 200,
+      "elapsed_ms": 18.64
+    },
+    {
+      "name": "evidence",
+      "method": "GET",
+      "url": "/api/v1/rankings/functions/trait:kernel_development/evidence?gene_id=Zm00001eb040690&limit=2",
+      "status_code": 200,
+      "elapsed_ms": 21.85
+    },
+    {
+      "name": "function_detail",
+      "method": "GET",
+      "url": "/api/v1/function-prediction/functions/trait:kernel_development",
+      "status_code": 200,
+      "elapsed_ms": 367.002
+    },
+    {
+      "name": "function_seeds",
+      "method": "GET",
+      "url": "/api/v1/function-prediction/functions/trait:kernel_development/seeds?limit=2",
+      "status_code": 200,
+      "elapsed_ms": 6.569
+    },
+    {
+      "name": "unknown_function",
+      "method": "GET",
+      "url": "/api/v1/rankings/functions/trait:not_registered/candidates",
+      "status_code": 404,
+      "elapsed_ms": 16.216
+    },
+    {
+      "name": "invalid_interval",
+      "method": "GET",
+      "url": "/api/v1/rankings/functions/trait:kernel_development/candidates?start=5",
+      "status_code": 422,
+      "elapsed_ms": 11.609
+    },
+    {
+      "name": "qa_capabilities",
+      "method": "GET",
+      "url": "/api/v1/qa/capabilities",
+      "status_code": 200,
+      "elapsed_ms": 53.61
+    },
+    {
+      "name": "qa_evidence",
+      "method": "POST",
+      "url": "/api/v1/qa/answer",
+      "status_code": 200,
+      "elapsed_ms": 47.16
+    }
+  ]
+}

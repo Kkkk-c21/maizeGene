@@ -1,0 +1,2 @@
+# Only needed for the external production Parquet adapter, not ordinary GET APIs.
+pyarrow==16.1.0

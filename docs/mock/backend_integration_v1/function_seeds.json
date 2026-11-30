@@ -1,0 +1,58 @@
+{
+  "sample_type": "ANONYMIZED_ACTUAL_LOCAL_API_RESPONSE_NOT_SYNTHETIC",
+  "request": {
+    "method": "GET",
+    "url": "/api/v1/function-prediction/functions/trait:kernel_development/seeds?limit=2",
+    "json": null
+  },
+  "status_code": 200,
+  "response": {
+    "items": [
+      {
+        "gene_id_v5": "Zm00001eb013040",
+        "gene_id_v4": "Zm00001d028705",
+        "dois": [
+          "10.1002/tpg2.70210"
+        ],
+        "references": [
+          "PMID:41728667"
+        ],
+        "phenotype": "small maize kernel",
+        "qualification": "EXISTING_DIRECT_MAIZE_EXACT_ENDPOINT_CANDIDATE",
+        "source_file": "<LOCAL_DATA_PATH>",
+        "source_row": 92,
+        "source_evidence_ids": [
+          "prior_primary_seed_audit:1b8ef64006f402a1e012"
+        ],
+        "approved_training_global": false,
+        "frozen_evaluation_member": false,
+        "production_seed_policy": "Known-knowledge production pool; not permission to train on frozen test labels"
+      },
+      {
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_v4": "Zm00001d002771",
+        "dois": [
+          "10.1093/plphys/kiac086"
+        ],
+        "references": [
+          "PMID:35218364"
+        ],
+        "phenotype": "defective kernel",
+        "qualification": "EXISTING_DIRECT_MAIZE_EXACT_ENDPOINT_CANDIDATE",
+        "source_file": "<LOCAL_DATA_PATH>",
+        "source_row": 94,
+        "source_evidence_ids": [
+          "literature_413:ecd78a1c67880c625738"
+        ],
+        "approved_training_global": false,
+        "frozen_evaluation_member": true,
+        "production_seed_policy": "Known-knowledge production pool; not permission to train on frozen test labels"
+      }
+    ],
+    "total": 8,
+    "limit": 2,
+    "offset": 0,
+    "has_more": true,
+    "seed_scope": "production known-knowledge pool; evaluation exclusions are not automatic"
+  }
+}

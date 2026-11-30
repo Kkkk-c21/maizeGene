@@ -1,0 +1,39 @@
+{
+  "sample_type": "ANONYMIZED_ACTUAL_LOCAL_API_RESPONSE_NOT_SYNTHETIC",
+  "request": {
+    "method": "GET",
+    "url": "/api/v1/qa/capabilities",
+    "json": null
+  },
+  "status_code": 200,
+  "response": {
+    "qa_version": "MaizeGene_scientific_QA_evidence_v1",
+    "prediction_model_frozen": true,
+    "prediction_model_version": "QTG-Miner_SD_lowconf_1_0.01_AGPv4_strictV5_v1",
+    "data_version": "c2ab5b1ddd3c26b5ce91abf2156b421b53d90395e35b9a9aff644c9778b38433",
+    "modes": [
+      "evidence",
+      "auto",
+      "generate"
+    ],
+    "intake_version": "associated_traits_721_incremental_308",
+    "intake_record_count": 721,
+    "retrieval_modes": [
+      "structured",
+      "hybrid"
+    ],
+    "local_generation_configured": false,
+    "generation_model": null,
+    "generation_configuration_note": "Local generation model is not configured",
+    "literature_semantic_adapter": "existing backend.literature_api.find_similar_papers; not started or probed here",
+    "new_model_training": false,
+    "prediction_score_changes": false,
+    "scope": "Current-knowledge research Q&A; not independent gene-function prediction validation",
+    "precomputed_rankings": "SQLite read-only; missing function never triggers scoring",
+    "generation_status": "BETA",
+    "generation_validation_limitation": "Numeric prose validation can withhold legitimate answers; show structured rankings and retrieved evidence instead",
+    "graph_adapter": "existing Neo4j application driver, execute_read only",
+    "llm_provider": "local",
+    "numeric_prediction_policy": "authoritative SQLite fields returned separately; generated numeric scores rejected"
+  }
+}

@@ -2,6 +2,8 @@ import json
 import os
 import urllib.request
 from pathlib import Path
+from dotenv import load_dotenv
+load_dotenv(Path(__file__).resolve().parents[1] / ".env", override=False)
 from .literature_api import router as literature_router
 from contextlib import asynccontextmanager
 from functools import lru_cache
@@ -16,6 +18,12 @@ from pydantic import BaseModel, Field
 
 from .api_v1_graph import router as graph_v1_router
 from .api_v1_prediction import router as prediction_v1_router
+from .api_v1_function_prediction import router as function_prediction_router
+from .api_v1_scientific_qa import router as scientific_qa_router
+from .api_v1_rankings import router as ranking_router
+from .api_v1_custom_prediction import router as custom_prediction_router
+from .scientific_qa_service import get_qa_service
+from .integrated_scientific_qa import integrated_qa_service
 from .gene_literature import GENE_ID_PATTERN, GeneLiterature, gene_literature
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,6 +63,11 @@ app = FastAPI(title="MaizeGene API", lifespan=lifespan)
 app.include_router(literature_router)
 app.include_router(graph_v1_router)
 app.include_router(prediction_v1_router)
+app.include_router(function_prediction_router)
+app.include_router(scientific_qa_router)
+app.include_router(ranking_router)
+app.include_router(custom_prediction_router)
+app.dependency_overrides[get_qa_service] = integrated_qa_service
 
 class GeneDetail(BaseModel):
     gene: dict[str, Any]
@@ -182,11 +195,8 @@ def gene_literature_detail(
     return gene_literature(gene["gene_id"], gene, offset, limit, include_semantic)
 
 
-DATA_DIR = (
-    Path(__file__).resolve().parents[1]
-    / "embeddings"
-    / "maize-gene-emb-768-full"
-)
+from .runtime_config import data_path
+DATA_DIR = data_path("MAIZE_GENE_EMBEDDINGS", "embeddings/maize-gene-emb-768-full")
 EMBEDDING_API_URL = os.getenv(
     "EMBEDDING_API_URL",
     "http://127.0.0.1:18084/v1/embeddings",
@@ -294,11 +304,8 @@ from fastapi.staticfiles import StaticFiles
 
 WEBSITE_DIR = Path(__file__).resolve().parents[1] / "website"
 
-app.mount(
-    "/site",
-    StaticFiles(directory=WEBSITE_DIR, html=True),
-    name="site",
-)
+if WEBSITE_DIR.is_dir():
+    app.mount("/site", StaticFiles(directory=WEBSITE_DIR, html=True), name="site")
 # Unified gene and literature search
 from pydantic import BaseModel, Field
 from .literature_api import (

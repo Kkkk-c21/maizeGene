@@ -1,0 +1,15 @@
+{
+  "sample_type": "ANONYMIZED_ACTUAL_LOCAL_API_RESPONSE_NOT_SYNTHETIC",
+  "request": {
+    "method": "GET",
+    "url": "/api/v1/rankings/functions/trait:kernel_development/candidates?start=5",
+    "json": null
+  },
+  "status_code": 422,
+  "response": {
+    "detail": {
+      "code": "CHROMOSOME_REQUIRED",
+      "message": "区间筛选需要 chromosome；坐标为 B73v5 一基闭区间"
+    }
+  }
+}

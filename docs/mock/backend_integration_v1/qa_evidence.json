@@ -1,0 +1,233 @@
+{
+  "sample_type": "ANONYMIZED_ACTUAL_LOCAL_API_RESPONSE_NOT_SYNTHETIC",
+  "request": {
+    "method": "POST",
+    "url": "/api/v1/qa/answer",
+    "json": {
+      "question": "籽粒发育候选的网络证据是什么？",
+      "function_ids": [
+        "trait:kernel_development"
+      ],
+      "mode": "evidence",
+      "max_evidence": 3
+    }
+  },
+  "status_code": 200,
+  "response": {
+    "qa_version": "MaizeGene_scientific_QA_evidence_v1",
+    "question": "籽粒发育候选的网络证据是什么？",
+    "data_version": "c2ab5b1ddd3c26b5ce91abf2156b421b53d90395e35b9a9aff644c9778b38433",
+    "status": "EVIDENCE_FOUND",
+    "evidence": [
+      {
+        "source_key": "sqlite:function:trait:kernel_development",
+        "evidence_type": "computational_prediction",
+        "text": "{\"release_id\": \"sd_721_20261130_v1\", \"function_id\": \"trait:kernel_development\", \"model_id\": \"QTG-Miner_SD_lowconf_1_0.01_AGPv4_strictV5_v1@5fb894ce84ca1990\", \"data_version\": \"c2ab5b1ddd3c26b5ce91abf2156b421b53d90395e35b9a9aff644c9778b38433\", \"run_id\": \"151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192\", \"candidates\": [{\"run_id\": \"151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192\", \"gene_id\": \"Zm00001eb040690\", \"native_gene_id\": \"Zm00001d032095\", \"score\": 3.05, \"score_units\": 305, \"rank_min\": 1, \"rank_max\": 1, \"N1\": 3, \"N2\": 5, \"status\": \"SCORED\", \"chromosome\": \"1\", \"start\": 214166518, \"end\": 214169101}, {\"run_id\": \"151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192\", \"gene_id\": \"Zm00001eb228070\", \"native_gene_id\": \"Zm00001d014787\", \"score\": 3.03, \"score_units\": 303, \"rank_min\": 2, \"rank_max\": 2, \"N1\": 3, \"N2\": 3, \"status\": \"SCORED\", \"chromosome\": \"5\", \"start\": 63065108, \"end\": 63072093}, {\"run_id\": \"151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192\", \"gene_id\": \"Zm00001eb249900\", \"native_gene_id\": \"Zm00001d017522\", \"score\": 3.02, \"score_units\": 302, \"rank_min\": 3, \"rank_max\": 4, \"N1\": 3, \"N2\": 2, \"status\": \"SCORED\", \"chromosome\": \"5\", \"start\": 197520498, \"end\": 197568519}], \"requested_gene_candidates\": [], \"supported_count\": 16719, \"score_is_probability\": false}",
+        "source_file": "<LOCAL_DATA_PATH>",
+        "source_locator": "release=sd_721_20261130_v1;run=151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+        "source_url": null,
+        "doi": null,
+        "pmid": null,
+        "fields": {
+          "release_id": "sd_721_20261130_v1",
+          "function_id": "trait:kernel_development",
+          "model_id": "QTG-Miner_SD_lowconf_1_0.01_AGPv4_strictV5_v1@5fb894ce84ca1990",
+          "data_version": "c2ab5b1ddd3c26b5ce91abf2156b421b53d90395e35b9a9aff644c9778b38433",
+          "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+          "candidates": [
+            {
+              "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+              "gene_id": "Zm00001eb040690",
+              "native_gene_id": "Zm00001d032095",
+              "score": 3.05,
+              "score_units": 305,
+              "rank_min": 1,
+              "rank_max": 1,
+              "N1": 3,
+              "N2": 5,
+              "status": "SCORED",
+              "chromosome": "1",
+              "start": 214166518,
+              "end": 214169101
+            },
+            {
+              "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+              "gene_id": "Zm00001eb228070",
+              "native_gene_id": "Zm00001d014787",
+              "score": 3.03,
+              "score_units": 303,
+              "rank_min": 2,
+              "rank_max": 2,
+              "N1": 3,
+              "N2": 3,
+              "status": "SCORED",
+              "chromosome": "5",
+              "start": 63065108,
+              "end": 63072093
+            },
+            {
+              "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+              "gene_id": "Zm00001eb249900",
+              "native_gene_id": "Zm00001d017522",
+              "score": 3.02,
+              "score_units": 302,
+              "rank_min": 3,
+              "rank_max": 4,
+              "N1": 3,
+              "N2": 2,
+              "status": "SCORED",
+              "chromosome": "5",
+              "start": 197520498,
+              "end": 197568519
+            }
+          ],
+          "requested_gene_candidates": [],
+          "supported_count": 16719,
+          "score_is_probability": false
+        },
+        "interpretation_scope": "OFFLINE_COMPUTATIONAL_PREDICTION; existing stored scores only, not probabilities or experimental facts",
+        "citation_id": "S1"
+      },
+      {
+        "source_key": "function:trait:kernel_development",
+        "evidence_type": "function_registry",
+        "text": "{\"function_id\": \"trait:kernel_development\", \"function_name\": \"籽粒发育\", \"phenotype_definition\": \"Developmental effects on the kernel, embryo or endosperm; distinct from mature size and yield.\", \"function_kind\": \"TRAIT\", \"strict_reference_gene_count\": 8, \"strict_reference_network_gene_count\": 8, \"can_rank\": true, \"cannot_predict_reason\": null}",
+        "source_file": "<LOCAL_DATA_PATH>",
+        "source_locator": "function_id=trait:kernel_development",
+        "doi": null,
+        "pmid": null,
+        "source_url": null,
+        "fields": {
+          "function_id": "trait:kernel_development",
+          "function_name": "籽粒发育",
+          "phenotype_definition": "Developmental effects on the kernel, embryo or endosperm; distinct from mature size and yield.",
+          "function_kind": "TRAIT",
+          "strict_reference_gene_count": 8,
+          "strict_reference_network_gene_count": 8,
+          "can_rank": true,
+          "cannot_predict_reason": null
+        },
+        "interpretation_scope": "registered data fact; not an independently verified new conclusion",
+        "citation_id": "S2"
+      },
+      {
+        "source_key": "seed:trait:kernel_development:Zm00001eb013040",
+        "evidence_type": "qualified_reference",
+        "text": "{\"gene_id_v5\": \"Zm00001eb013040\", \"gene_id_v4\": \"Zm00001d028705\", \"phenotype\": \"small maize kernel\", \"qualification\": \"EXISTING_DIRECT_MAIZE_EXACT_ENDPOINT_CANDIDATE\", \"dois\": [\"10.1002/tpg2.70210\"], \"references\": [\"PMID:41728667\"]}",
+        "source_file": "<LOCAL_DATA_PATH>",
+        "source_locator": "CSV row(s) 92",
+        "doi": "10.1002/tpg2.70210",
+        "pmid": "41728667",
+        "source_url": "http<LOCAL_DATA_PATH>",
+        "fields": {
+          "gene_id_v5": "Zm00001eb013040",
+          "gene_id_v4": "Zm00001d028705",
+          "dois": [
+            "10.1002/tpg2.70210"
+          ],
+          "references": [
+            "PMID:41728667"
+          ],
+          "phenotype": "small maize kernel",
+          "qualification": "EXISTING_DIRECT_MAIZE_EXACT_ENDPOINT_CANDIDATE",
+          "source_file": "<LOCAL_DATA_PATH>",
+          "source_row": 92,
+          "source_evidence_ids": [
+            "prior_primary_seed_audit:1b8ef64006f402a1e012"
+          ],
+          "approved_training_global": false,
+          "frozen_evaluation_member": false,
+          "production_seed_policy": "Known-knowledge production pool; not permission to train on frozen test labels"
+        },
+        "interpretation_scope": "Reference gene evidence for this exact registered endpoint; not proof for network-predicted candidates",
+        "citation_id": "S3"
+      }
+    ],
+    "evidence_total_before_limit": 7,
+    "evidence_truncated": true,
+    "gene_ids": [],
+    "function_ids": [
+      "trait:kernel_development"
+    ],
+    "clarification_options": [],
+    "source_warnings": [
+      {
+        "code": "NEO4J_NOT_CONFIGURED",
+        "gene_id": "Zm00001eb013040"
+      },
+      {
+        "code": "NEO4J_NOT_CONFIGURED",
+        "gene_id": "Zm00001eb074990"
+      }
+    ],
+    "independent_study_count": null,
+    "study_count_note": "DOI/PMID and repeated annotations may refer to the same experiment; not counted as independent studies",
+    "authoritative_rankings": [
+      {
+        "release_id": "sd_721_20261130_v1",
+        "function_id": "trait:kernel_development",
+        "model_id": "QTG-Miner_SD_lowconf_1_0.01_AGPv4_strictV5_v1@5fb894ce84ca1990",
+        "data_version": "c2ab5b1ddd3c26b5ce91abf2156b421b53d90395e35b9a9aff644c9778b38433",
+        "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+        "candidates": [
+          {
+            "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+            "gene_id": "Zm00001eb040690",
+            "native_gene_id": "Zm00001d032095",
+            "score": 3.05,
+            "score_units": 305,
+            "rank_min": 1,
+            "rank_max": 1,
+            "N1": 3,
+            "N2": 5,
+            "status": "SCORED",
+            "chromosome": "1",
+            "start": 214166518,
+            "end": 214169101
+          },
+          {
+            "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+            "gene_id": "Zm00001eb228070",
+            "native_gene_id": "Zm00001d014787",
+            "score": 3.03,
+            "score_units": 303,
+            "rank_min": 2,
+            "rank_max": 2,
+            "N1": 3,
+            "N2": 3,
+            "status": "SCORED",
+            "chromosome": "5",
+            "start": 63065108,
+            "end": 63072093
+          },
+          {
+            "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+            "gene_id": "Zm00001eb249900",
+            "native_gene_id": "Zm00001d017522",
+            "score": 3.02,
+            "score_units": 302,
+            "rank_min": 3,
+            "rank_max": 4,
+            "N1": 3,
+            "N2": 2,
+            "status": "SCORED",
+            "chromosome": "5",
+            "start": 197520498,
+            "end": 197568519
+          }
+        ],
+        "requested_gene_candidates": [],
+        "supported_count": 16719,
+        "score_is_probability": false
+      }
+    ],
+    "generation_used": false,
+    "generation_model": null,
+    "answer_type": "evidence_summary",
+    "answer": "以下为本地来源的证据摘录，不是新的功能验证结论：\n- [S1] {\"release_id\": \"sd_721_20261130_v1\", \"function_id\": \"trait:kernel_development\", \"model_id\": \"QTG-Miner_SD_lowconf_1_0.01_AGPv4_strictV5_v1@5fb894ce84ca1990\", \"data_version\": \"c2ab5b1ddd3c26b5ce91abf2156b421b53d90395e35b9a9aff644c9778b38433\", \"run_id\": \"151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192\", \"candidates\": [{\"run_id\": \"151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192\", \"gene_id\": \"Zm00001eb040690\", \"native_gene_id\": \"Zm00001d032095\", \"score\": 3.05, \"score_units\": 305, \"rank_min\": 1, \"rank_max\": 1, \"N1\": 3, \"N2\": 5, \"status\": \"SCORED\", \"chromosome\": \"1\", \"start\": 214166518, \"end\": 214169101}, {\"run_id\": \"151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192\", \"gene_id\": \"Zm00001eb228070\", \"native_gene_id\": \"Zm00001d014787\", \"score\": 3.03, \"score_units\": 303, \"rank_min\": 2, \"rank_max\": 2, \"N1\": 3, \"N2\": 3, \"status\": \"SCORED\", \"chromosome\": \"5\", \"start\": 63065108, \"end\": 63072093}, {\"run_id\": \"151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192\", \"gene_id\": \"Zm00001eb249900\", \"native_gene_id\": \"Zm00001d017522\", \"score\": 3.02, \"score_units\": 302, \"rank_min\": 3, \"rank_max\": 4, \"N1\": 3, \"N2\": 2, \"status\": \"SCORED\", \"chromosome\": \"5\", \"start\": 197520498, \"end\": 197568519}], \"requested_gene_candidates\": [], \"supported_count\": 16719, \"score_is_probability\": false}\n  解释范围：OFFLINE_COMPUTATIONAL_PREDICTION; existing stored scores only, not probabilities or experimental facts\n- [S2] {\"function_id\": \"trait:kernel_development\", \"function_name\": \"籽粒发育\", \"phenotype_definition\": \"Developmental effects on the kernel, embryo or endosperm; distinct from mature size and yield.\", \"function_kind\": \"TRAIT\", \"strict_reference_gene_count\": 8, \"strict_reference_network_gene_count\": 8, \"can_rank\": true, \"cannot_predict_reason\": null}\n  解释范围：registered data fact; not an independently verified new conclusion\n- [S3] {\"gene_id_v5\": \"Zm00001eb013040\", \"gene_id_v4\": \"Zm00001d028705\", \"phenotype\": \"small maize kernel\", \"qualification\": \"EXISTING_DIRECT_MAIZE_EXACT_ENDPOINT_CANDIDATE\", \"dois\": [\"10.1002/tpg2.70210\"], \"references\": [\"PMID:41728667\"]}\n  解释范围：Reference gene evidence for this exact registered endpoint; not proof for network-predicted candidates",
+    "validation": {
+      "citation_ids_valid": true,
+      "scientific_entailment_review": "NOT_AUTOMATICALLY_VERIFIED"
+    }
+  }
+}

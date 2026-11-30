@@ -1,0 +1,18 @@
+{
+  "release_id": "sd_721_20261130_v1",
+  "data_version": "c2ab5b1ddd3c26b5ce91abf2156b421b53d90395e35b9a9aff644c9778b38433",
+  "catalog_manifest_sha256": "5fa9659cfd63ef603ce558b6b56528e2f25808b797cd57514f1af7736fb2ec81",
+  "data_sha256": {
+    "catalog_manifest.json": "5fa9659cfd63ef603ce558b6b56528e2f25808b797cd57514f1af7736fb2ec81",
+    "catalog.json": "2ffa8f5134c8c2e28f62285beabcdb50f40bf40039aaaf171454cb62bb313da2"
+  },
+  "code_sha256": {
+    "function_prediction_service.py": "4dcf9000658ae1aac6395a0cde6954cf074f529d4f30fbe3111b302d704bff37",
+    "api_v1_function_prediction.py": "cb2a9fa1365d8e8ece089a41fc53074aa3e349a769429df77a911fb6b0c36fe8",
+    "function_data_release.py": "7c039be278cfab5073820575e344da64cc53827817051391cf7e6395ab8781b4",
+    "sd_runtime.py": "2534350be13c746f491bd6d00ebb763007d4e6e0b961222b3ec0eac9dd2b915e",
+    "runtime_config.py": "74b588910271c1c8dea38c21cf208e0d8464e6832826f0bff7c4e7af32a4e083"
+  },
+  "code_hash_policy": "UTF-8 source with universal newline normalization for Windows/Linux checkout compatibility",
+  "scope": "Reviewed portable backend loader and path changes; frozen SD and admission unchanged"
+}

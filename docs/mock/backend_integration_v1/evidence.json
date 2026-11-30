@@ -1,0 +1,136 @@
+{
+  "sample_type": "ANONYMIZED_ACTUAL_LOCAL_API_RESPONSE_NOT_SYNTHETIC",
+  "request": {
+    "method": "GET",
+    "url": "/api/v1/rankings/functions/trait:kernel_development/evidence?gene_id=Zm00001eb040690&limit=2",
+    "json": null
+  },
+  "status_code": 200,
+  "response": {
+    "release": {
+      "release_id": "sd_721_20261130_v1",
+      "parent_release": null,
+      "genome_id": "cf35b38930f46fdf976a5fb98a9814a39fcba65a35dd4ce13738c97aa1339cd6",
+      "status": "READY",
+      "purpose": "production_known_knowledge_not_evaluation",
+      "created_at": "2026-11-30T11:12:35.734674+00:00"
+    },
+    "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+    "function_id": "trait:kernel_development",
+    "candidate": {
+      "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+      "gene_id": "Zm00001eb040690",
+      "native_gene_id": "Zm00001d032095",
+      "score": 3.05,
+      "score_units": 305,
+      "rank_min": 1,
+      "rank_max": 1,
+      "N1": 3,
+      "N2": 5,
+      "status": "SCORED"
+    },
+    "items": [
+      {
+        "condition": "",
+        "doi": "",
+        "effect_direction": "",
+        "effect_size": "",
+        "evidence_class": "computational_prediction",
+        "evidence_type": "Degree_normalized_neighbor",
+        "explicit_maize_functional_positive": "False",
+        "frozen_evaluation_benchmarks": "",
+        "function_id": "trait:kernel_development",
+        "gene_id_v5": "Zm00001eb040690",
+        "genetic_background": "",
+        "intervention": "",
+        "mapping_status": "strict_from_audited_source",
+        "original_gene_id": "Zm00001d032095",
+        "original_grade": "historical_model_output",
+        "original_source_file": "<LOCAL_DATA_PATH>",
+        "original_source_locator": "CSV row 483",
+        "phenotype": "network candidate score",
+        "pmid": "",
+        "record_id": "fc4d0bba2a687e4e335d6310a21d8712111849e846b53bb35e09b196da0d70b7",
+        "source_evidence_id": "v01_evidence:4dfbf906915c58196550",
+        "source_file": "<LOCAL_DATA_PATH>",
+        "source_row": 5824,
+        "verification_status": "HISTORICAL_PREDICTION_ONLY"
+      }
+    ],
+    "total": 1,
+    "limit": 2,
+    "offset": 0,
+    "has_more": false,
+    "network_support": [
+      {
+        "reference_gene_v4": "Zm00001d015746",
+        "distance": 1
+      },
+      {
+        "reference_gene_v4": "Zm00001d041935",
+        "distance": 1
+      }
+    ],
+    "network_support_total": 8,
+    "reference_genes": [
+      {
+        "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+        "reference_id": "Zm00001d002771",
+        "gene_id_v5": "Zm00001eb074990",
+        "gene_id_v4": "Zm00001d002771",
+        "network_covered": 1,
+        "payload": [
+          {
+            "approved_training_global": false,
+            "dois": [
+              "10.1093/plphys/kiac086"
+            ],
+            "frozen_evaluation_member": true,
+            "gene_id_v4": "Zm00001d002771",
+            "gene_id_v5": "Zm00001eb074990",
+            "phenotype": "defective kernel",
+            "production_seed_policy": "Known-knowledge production pool; not permission to train on frozen test labels",
+            "qualification": "EXISTING_DIRECT_MAIZE_EXACT_ENDPOINT_CANDIDATE",
+            "references": [
+              "PMID:35218364"
+            ],
+            "source_evidence_ids": [
+              "literature_413:ecd78a1c67880c625738"
+            ],
+            "source_file": "<LOCAL_DATA_PATH>",
+            "source_row": 94
+          }
+        ]
+      },
+      {
+        "run_id": "151afbe94d3310c50a2ec180710c23296900d5b48b10fbda3a87c28f4befd192",
+        "reference_id": "Zm00001d015746",
+        "gene_id_v5": "Zm00001eb235570",
+        "gene_id_v4": "Zm00001d015746",
+        "network_covered": 1,
+        "payload": [
+          {
+            "approved_training_global": false,
+            "dois": [
+              "10.1002/tpg2.70210"
+            ],
+            "frozen_evaluation_member": false,
+            "gene_id_v4": "Zm00001d015746",
+            "gene_id_v5": "Zm00001eb235570",
+            "phenotype": "shrunken kernel",
+            "production_seed_policy": "Known-knowledge production pool; not permission to train on frozen test labels",
+            "qualification": "EXISTING_DIRECT_MAIZE_EXACT_ENDPOINT_CANDIDATE",
+            "references": [],
+            "source_evidence_ids": [
+              "prior_primary_seed_audit:ed10fb68117256e6a93a"
+            ],
+            "source_file": "<LOCAL_DATA_PATH>",
+            "source_row": 98
+          }
+        ]
+      }
+    ],
+    "reference_total": 8,
+    "interpretation": "reference evidence supports reference genes; network support is a computational association, not candidate functional validation"
+  }
+}
