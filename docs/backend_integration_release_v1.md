@@ -18,7 +18,7 @@
 
 基因详情和关联页布局、GO/Domain/PanGene/同源字段展示、文献候选与已核验证据分区、功能目录与歧义选择、正式候选分页/区域/反查/导出、自定义参考校验及实时预测结果展示、证据卡片与QA Beta降级。无完整数据时使用真实脱敏样例进行布局；涉及数据库服务的联通仍需实际环境。
 
-接口、参数、响应字段及错误见[frontend_integration_v1.md](frontend_integration_v1.md)；完整机器契约见[frontend_openapi_v1.json](frontend_openapi_v1.json)。[Mock目录](mock/backend_integration_v1/)，[独立数据依赖](backend_runtime_data_v1.md)，[校验结果](backend_integration_verification_v1.json)。文件清单SHA256按UTF-8文本统一LF换行计算，避免Windows/Linux检出换行造成误报；清单本身不做递归自哈希。
+接口、参数、响应字段及错误见[frontend_integration_v1.md](frontend_integration_v1.md)；完整机器契约见[frontend_openapi_v1.json](frontend_openapi_v1.json)。[Mock目录](mock/backend_integration_v1/)，[独立数据依赖](backend_runtime_data_v1.md)，[校验结果](backend_integration_verification_v1.json)。文件清单SHA256按UTF-8文本剥离可选BOM、统一LF换行后计算，避免Windows/Linux检出编码和换行造成误报；清单本身不做递归自哈希。
 
 ## 剩余工作
 
