@@ -812,6 +812,7 @@ detail.href =
   "https://amigo.geneontology.org/amigo/term/" + targetId;
     detail.target = "_blank";
     detail.rel = "noopener noreferrer";
+    detail.title = "View this GO term in AmiGO";
     detail.style.color = "#287a48";
     detail.style.textDecoration = "underline";
   }
@@ -904,6 +905,7 @@ const membraneItem = Array.from(
 ).find(li => li.textContent.includes("GO:0016021"));
 
 if (membraneItem) {
+  cellularList.querySelector(".annotation-empty")?.remove();
   cellularList.appendChild(membraneItem);
 
   const termId = membraneItem.querySelector(".annotation-term-id");
@@ -914,7 +916,7 @@ if (membraneItem) {
 
 // 2. Clearly mark obsolete and historical GO annotations
 const unclassifiedPanel = document.getElementById("goUnclassifiedPanel");
-const remainingItems = unclassifiedList.querySelectorAll("li");
+const remainingItems = unclassifiedList.querySelectorAll(".annotation-term-id");
 
 if (remainingItems.length > 0) {
   const heading = unclassifiedPanel.querySelector("h4");
@@ -928,36 +930,7 @@ if (remainingItems.length > 0) {
   unclassifiedPanel.hidden = true;
 }
 
-// 3. Add official GO links to annotation IDs
-document.querySelectorAll(
-  ".go-panel .annotation-term-id"
-).forEach(element => {
-  const text = element.textContent;
-  const match = text.match(/GO:\d{7}/);
-
-  if (!match) return;
-
-  const id = match[0];
-
-  element.textContent = "";
-
-  const link = document.createElement("a");
-  link.href = "https://amigo.geneontology.org/amigo/term/" +
-    encodeURIComponent(id);
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  link.textContent = id;
-  link.title = "View this GO term in AmiGO";
-
-  element.appendChild(link);
-
-  const extraText = text.replace(id, "");
-  if (extraText) {
-    element.appendChild(document.createTextNode(extraText));
-  }
-});
-
-// 4. Improve annotation count grammar and status message
+// 3. Improve annotation count grammar and status message
 const plural = (count, singular, pluralForm) =>
   count + " " + (count === 1 ? singular : pluralForm);
 

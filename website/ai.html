@@ -193,113 +193,23 @@ button:hover { background: #1f623a; }
 
 <h1>🤖 AI Research Assistant</h1>
 <p class="subtitle">
-  Explore questions about maize genes, functional annotations, and supporting scientific evidence.
+  Question answering and evidence retrieval are unavailable in this deployment.
 </p>
 
 <div class="chat">
-
   <div class="chat-header">
     <strong>MaizeGene Research Assistant</strong>
-    <p>Service status: AI answers are not available</p>
+    <p id="ai-service-status">AI service not configured.</p>
   </div>
-
-  <div class="messages" id="messages" role="log" aria-label="Conversation" aria-live="polite">
-    
-<div class="message assistant">
-Welcome to the MaizeGene Research Assistant.
-
-AI answers and evidence retrieval are not connected. You can enter a question or use voice input to transcribe it. Sending displays a local service-status message only.
-
-Use Gene Search for gene records or Literature Search to search an imported CSV dataset.
 </div>
 
-  </div>
-
-  <div class="input-area">
-    <textarea
-      id="question" aria-label="Research question" aria-describedby="ai-service-status"
-      placeholder="e.g., Which maize genes may be associated with drought tolerance?"
-    ></textarea>
-    <button type="button" onclick="sendMessage()">Send</button>
-  </div>
-  
-<p class="muted">
-  Example:
-  <button type="button"
-    style="background:transparent;color:#287a48;border:none;padding:0;font:inherit;font-weight:600;cursor:pointer;"
-    onclick="document.getElementById('question').value='Which maize genes may be associated with drought tolerance?'">
-    Drought tolerance
-  </button>
-  ·
-  <button type="button"
-    style="background:transparent;color:#287a48;border:none;padding:0;font:inherit;font-weight:600;cursor:pointer;"
-    onclick="document.getElementById('question').value='What is the role of maize genes in flowering time regulation?'">
-    Flowering time
-  </button>
-  ·
-  <button type="button"
-    style="background:transparent;color:#287a48;border:none;padding:0;font:inherit;font-weight:600;cursor:pointer;"
-    onclick="document.getElementById('question').value='Which genes are involved in maize root development?'">
-    Root development
-  </button>
-</p>
-
-
-</div>
-
-
-<div class="notice" id="ai-service-status">
-  <strong>AI service not connected.</strong>
-  Questions are not sent to an AI service. No scientific answers, evidence retrieval,
-  citations, or confidence assessments are generated. Voice input uses the transcription
-  service and requires microphone access.
+<div class="notice">
   <a href="search.html">Search genes</a> or
-  <a href="literature.html">search literature from an imported CSV</a>.
+  <a href="literature.html">search literature by importing a CSV</a>.
 </div>
-
 
 </main>
 
-<script>
-const messages = document.getElementById("messages");
-const question = document.getElementById("question");
-
-function addMessage(text, type) {
-  const message = document.createElement("div");
-  message.className = "message " + type;
-  message.textContent = text;
-  messages.appendChild(message);
-  messages.scrollTop = messages.scrollHeight;
-}
-
-function sendMessage() {
-  const text = question.value.trim();
-
-  if (!text) return;
-
-  addMessage(text, "user");
-  question.value = "";
-
-  addMessage(
-  "This question is shown locally only; it was not sent to an AI service.\n\n" +
-  "The AI model and knowledge graph retrieval services " +
-  "have not yet been integrated. Therefore, the system " +
-  "cannot currently provide evidence-supported scientific answers.\n\n" +
-  "You may explore the Literature Search page to review " +
-  "publication titles, abstracts, and DOI references from an imported CSV dataset.",
-  "assistant"
-);
-
-}
-
-question.addEventListener("keydown", function(event) {
-  if (event.key === "Enter" && !event.shiftKey) {
-    event.preventDefault();
-    sendMessage();
-  }
-});
-</script>
-<script src="voice-input.js"></script>
 <script src="mobile-nav.js"></script>
 </body>
 </html>

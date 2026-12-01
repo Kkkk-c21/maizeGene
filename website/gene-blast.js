@@ -262,8 +262,8 @@ function initBlast() {
   const [load, run] = controls.querySelectorAll("button");
   async function remote(path, options) {
     const response = await fetch("/blast" + path, options);
-    const data = await response.json();
     if (!response.ok) {
+      const data = await response.json().catch(() => ({}));
       const messages = {
         422: "Invalid sequence or request. Check the sequence and selected program.",
         429: "Requests are too frequent. Please wait before trying again.",
@@ -271,9 +271,9 @@ function initBlast() {
         502: "NCBI is temporarily unavailable. Please try again later."
       };
       const detail = typeof data.detail === "string" && !/[\u3400-\u9fff]/.test(data.detail) ? data.detail : "The BLAST request failed. Please try again.";
-      throw new Error(messages[response.status] || detail);
+      throw Object.assign(new Error(messages[response.status] || detail), {status: response.status});
     }
-    return data;
+    return response.json();
   }
   load.onclick = async () => {
     try {
@@ -293,16 +293,26 @@ function initBlast() {
     try {
       const task = await remote("/jobs", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({sequence:sequence.value, program:program.value})});
       updateSummary({blastQueryId:task.rid, blastProgram:program.value, blastDatabase:"NCBI Zea mays", blastQueryLength:"Pending", blastMoleculeType:program.value === "blastp" ? "Protein" : "Nucleotide"});
+      let pollRetries = 0;
       const poll = async () => {
         try {
           const data = await remote("/jobs/" + encodeURIComponent(task.rid));
+          pollRetries = 0;
           if (data.status === "WAITING") { setTimeout(poll,60000); return; }
           if (data.status !== "READY") throw new Error("NCBI status: " + data.status);
           const unit = data.program === "blastp" ? "aa" : "bp";
           updateSummary({blastQueryId:data.query_id, blastProgram:data.program, blastDatabase:data.database, blastQueryLength:data.query_length + " " + unit});
           renderGraphic(data.hits,data.query_length,data.hits.length ? "NCBI BLAST results" : "No hits found",unit);
           status.textContent = "Completed | RID: " + task.rid + " | " + data.hits.length + " subjects";
-        } catch(error) { status.textContent = error.message; }
+        } catch(error) {
+          if ((error.status === 502 || error.status === 429) && pollRetries < 3) {
+            pollRetries += 1;
+            status.textContent = `BLAST results temporarily unavailable. Retrying RID: ${task.rid} in 60 seconds (${pollRetries}/3).`;
+            setTimeout(poll,60000);
+            return;
+          }
+          status.textContent = error.message + " | RID: " + task.rid;
+        }
         run.disabled = false; fileInput.disabled = false;
       };
       status.textContent = "NCBI BLAST is running | RID: " + task.rid + " | Checking every 60 seconds.";

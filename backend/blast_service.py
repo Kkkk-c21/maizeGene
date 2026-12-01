@@ -82,11 +82,15 @@ def result(rid: str):
             return dict(rid=rid, status="WAITING", poll_after=60)
         job["checked"] = time.monotonic()
     text = ncbi(dict(CMD="Get", RID=rid, FORMAT_TYPE="JSON2_S"))
-    status = re.search(r"Status\s*=\s*(\w+)", text)
-    if status:
-        return dict(rid=rid, status=status[1], poll_after=60)
     try:
-        report = json.loads(text)["BlastOutput2"][0]["report"]
+        response = json.loads(text)
+    except json.JSONDecodeError as exc:
+        status = re.search(r"\bStatus\s*=\s*(WAITING|FAILED|UNKNOWN)\b", text, re.IGNORECASE)
+        if status:
+            return dict(rid=rid, status=status[1].upper(), poll_after=60)
+        raise HTTPException(502, "NCBI 尚未返回有效结果，可稍后重试") from exc
+    try:
+        report = response["BlastOutput2"][0]["report"]
         search = report["results"]["search"]
         if search.get("error"):
             raise ValueError("NCBI search error")
@@ -102,7 +106,7 @@ def result(rid: str):
             hits.append(dict(name=description.get("accession", description.get("id", "hit")), segments=segments))
         output = dict(rid=rid, status="READY", hits=hits, query_length=search["query_len"],
             program=job["program"], database=job["database"], query_id=search.get("query_title", "Query"))
-    except (KeyError, ValueError, TypeError, IndexError) as exc:
+    except (KeyError, ValueError, TypeError, IndexError, AttributeError, ZeroDivisionError) as exc:
         raise HTTPException(502, "NCBI 尚未返回有效结果，可稍后重试") from exc
     with _lock:
         job["result"] = output

@@ -3,311 +3,192 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MaizeGene | Maize Gene Functional Dictionary</title>
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: "Microsoft YaHei", Arial, sans-serif;
-      background: #f5f8f4;
-      color: #24352a;
-    }
-
-    header {
-      background: white;
-      padding: 20px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      box-shadow: 0 2px 12px #0000000d;
-    }
-
-    .logo {
-      font-size: 22px;
-      font-weight: bold;
-      color: #287a48;
-    }
-
-    nav a {
-      margin-left: 24px;
-      color: #43534a;
-      text-decoration: none;
-    }
-
-    .hero {
-      padding: 95px 20px;
-      text-align: center;
-      background: linear-gradient(135deg, #e5f4e8, #f7f9ed);
-    }
-
-    h1 {
-      font-size: 42px;
-      margin-bottom: 16px;
-    }
-
-    .subtitle {
-      color: #66766b;
-      font-size: 17px;
-    }
-
-    .search-box {
-      display: flex;
-      max-width: 680px;
-      margin: 38px auto 12px;
-      background: white;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 6px 24px #00000012;
-    }
-
-    input {
-      flex: 1;
-      min-width: 0;
-      border: none;
-      padding: 20px;
-      font-size: 16px;
-      outline: none;
-    }
-
-    button {
-      border: none;
-      background: #287a48;
-      color: white;
-      padding: 0 28px;
-      cursor: pointer;
-      font-size: 16px;
-    }
-
-    button:hover { background: #1d5e36; }
-
-    #result {
-      margin-top: 18px;
-      color: #386447;
-      min-height: 24px;
-    }
-
-    .features {
-      max-width: 1100px;
-      margin: 65px auto;
-      padding: 0 20px;
-    }
-
-    .features h2 { text-align: center; }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-      margin-top: 35px;
-    }
-
-    .card {
-      background: white;
-      padding: 30px;
-      border-radius: 14px;
-      box-shadow: 0 4px 16px #00000008;
-    }
-
-    .card h3 { color: #287a48; }
-
-    .card p {
-      color: #69776d;
-      line-height: 1.8;
-    }
-
-    footer {
-      text-align: center;
-      padding: 28px;
-      color: #819087;
-    }
-
-    @media (max-width: 600px) {
-      header { display: block; text-align: center; }
-      nav { margin-top: 15px; }
-      nav a { margin: 0 8px; font-size: 13px; }
-      h1 { font-size: 29px; }
-      .hero { padding: 65px 15px; }
-    }
-  
-.literature-card {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.literature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px #00000015;
-}
-
-.literature-card span {
-  color: #287a48;
-  font-weight: bold;
-}
-
-  </style>
-
-<link rel="stylesheet" href="responsive.css">
-
+  <meta name="description" content="Explore maize genes, functional annotations, and supporting scientific literature.">
+  <title>MaizeGene | Functional Dictionary of Maize Genes</title>
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="home.css">
 </head>
+<body class="homepage">
+  <header class="home-header has-mobile-menu">
+    <a class="home-brand" href="#home">
+      <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
+      MaizeGene
+    </a>
+    <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
+      aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav id="primary-navigation" class="site-nav" aria-label="Main navigation">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="search.html">Gene Search</a>
+      <a href="trait.html">Candidate Gene Ranking</a>
+      <a href="ai.html">AI Assistant</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
 
-<body>
+  <main class="home-layout" id="home">
+    <section class="brand-panel" id="about" aria-labelledby="brand-title">
+      <div>
+        <h1 id="brand-title">MaizeGene</h1>
+        <p class="brand-subtitle">Functional Dictionary of Maize Genes</p>
+        <p class="brand-description">Explore maize gene functions, genomic context, and the scientific evidence linking genes to traits.</p>
+      </div>
+      <img class="brand-maize" src="home-maize.png" alt="" width="384" height="384">
+    </section>
 
+    <section class="home-overview" aria-labelledby="overview-title">
+      <h2 class="overview-title" id="overview-title">Overview</h2>
 
-<header class="has-mobile-menu">
-  <div class="logo">🌽 MaizeGene</div>
+      <form class="home-search" action="search.html" method="get">
+        <div class="search-field">
+          <svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg>
+          <input id="geneInput" name="q" type="search" placeholder="Enter a gene ID, symbol, or keyword"
+            aria-label="Gene ID, symbol, or keyword" required>
+        </div>
+        <button type="submit">Search</button>
+      </form>
+      <p class="search-example">Example <button id="geneExample" type="button">Zm00001eb081920</button></p>
 
-  <button
-    class="mobile-menu-toggle"
-    type="button"
-    aria-label="Open navigation menu"
-    aria-expanded="false"
-    aria-controls="primary-navigation"
-    data-menu-toggle
-  >
-    <span aria-hidden="true">☰</span>
-  </button>
+      <div class="home-cards" id="features" role="group" aria-label="Core tools">
+        <a class="tool-card" href="search.html">
+          <div class="tool-card-top">
+            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg></span>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
+              <path class="diagram-guide" d="M5 27h87M5 17h69M5 37h69"/>
+              <rect class="diagram-fill" x="10" y="22" width="13" height="10" rx="2"/>
+              <rect class="diagram-accent" x="34" y="20" width="14" height="14" rx="2"/>
+              <rect class="diagram-fill" x="58" y="22" width="15" height="10" rx="2"/>
+              <circle class="diagram-paper" cx="79" cy="23" r="12"/>
+              <path d="M73 23h12m-8-3v6m5-6v6m6 6 10 10"/>
+            </svg>
+            <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+          </div>
+          <h3>Gene Search</h3>
+          <p>Retrieve gene information and genomic context</p>
+        </a>
+        <a class="tool-card" href="search.html">
+          <div class="tool-card-top">
+            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9ZM14 3v6h6M8 13h8m-8 4h6"/></svg></span>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
+              <path class="diagram-guide" d="M12 24h86M12 38h86"/>
+              <path d="M53 14v8H23v9m30-9v9m0-9h30v9"/>
+              <rect class="diagram-fill" x="45" y="4" width="16" height="10" rx="3"/>
+              <rect class="diagram-fill" x="16" y="31" width="14" height="11" rx="3"/>
+              <rect class="diagram-accent" x="46" y="31" width="14" height="11" rx="3"/>
+              <rect class="diagram-fill" x="76" y="31" width="14" height="11" rx="3"/>
+            </svg>
+            <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+          </div>
+          <h3>Functional Annotation</h3>
+          <p>GO terms and protein domains</p>
+          <span class="tool-hint">Open a gene to view annotations</span>
+        </a>
+        <a class="tool-card" href="search.html">
+          <div class="tool-card-top">
+            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h9m4 0h5M3 12h5m4 0h9M3 17h11m4 0h3"/></svg></span>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
+              <path class="diagram-guide" d="M8 16h87M8 34h87"/>
+              <path d="M21 20v10m17-10v10m34-10v10m17-10v10"/>
+              <path class="diagram-fill" d="M15 12h12v8H15zm17 0h12v8H32zm34 0h12v8H66zm17 0h12v8H83zM15 30h12v8H15zm17 0h12v8H32zm34 0h12v8H66zm17 0h12v8H83z"/>
+              <path class="diagram-accent" d="M49 12h12v8H49z"/>
+              <path d="M51 34h8"/>
+            </svg>
+            <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+          </div>
+          <h3>BLAST</h3>
+          <p>Sequence similarity search</p>
+          <span class="tool-hint">Open a gene to run BLAST</span>
+        </a>
+        <a class="tool-card" href="search.html">
+          <div class="tool-card-top">
+            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M12 7v9m-7 0v-5h14v5"/></svg></span>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
+              <path class="diagram-guide" d="M8 14h89M8 26h89M8 38h89"/>
+              <path class="diagram-connector" d="M48 14v12l7 12m20-24-2 12 5 12"/>
+              <path class="diagram-fill" d="M13 11h14l4 3-4 3H13zm8 12h12l4 3-4 3H21zm-9 12h12l4 3-4 3H12zm55-24h16l4 3-4 3H67zm-4 12h16l4 3-4 3H63zm5 12h16l4 3-4 3H68z"/>
+              <path class="diagram-accent" d="M40 11h13l4 3-4 3H40zm0 12h13l4 3-4 3H40zm7 12h13l4 3-4 3H47z"/>
+            </svg>
+            <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+          </div>
+          <h3>Pan-genome</h3>
+          <p>Homologs and gene families</p>
+          <span class="tool-hint">Open a gene to explore homologs</span>
+        </a>
+        <a class="tool-card" href="trait.html">
+          <div class="tool-card-top">
+            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4m5 4V9m5 7V5"/></svg></span>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
+              <path class="diagram-guide" d="M32 7v35m23-35v35M78 7v35"/>
+              <path d="M14 7v35h82"/>
+              <rect class="diagram-accent" x="15" y="9" width="70" height="7" rx="2"/>
+              <rect class="diagram-fill" x="15" y="21" width="51" height="7" rx="2"/>
+              <rect class="diagram-fill" x="15" y="33" width="32" height="7" rx="2"/>
+            </svg>
+            <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+          </div>
+          <h3>Candidate Gene Ranking</h3>
+          <p>Trait-related gene prediction</p>
+          <span class="tool-status">Integration pending</span>
+        </a>
+        <a class="tool-card" href="ai.html">
+          <div class="tool-card-top">
+            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 13a3 3 0 0 1-3 3H9l-5 4V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/><path d="m12 7 .8 2.2L15 10l-2.2.8L12 13l-.8-2.2L9 10l2.2-.8Z"/></svg></span>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
+              <path class="diagram-fill" d="M14 8h40a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H30l-9 7v-7h-7a5 5 0 0 1-5-5V13a5 5 0 0 1 5-5Z"/>
+              <path d="M27 17a4 4 0 1 1 7 3c-2 1-3 2-3 3m0 4h.1"/>
+              <path class="diagram-connector" d="M60 23h9"/>
+              <path class="diagram-paper" d="M70 11h14l9 9v17a3 3 0 0 1-3 3H71a3 3 0 0 1-3-3V14a3 3 0 0 1 2-3Zm14 0v9h9"/>
+              <path d="M74 25h12m-12 5h8"/>
+              <circle class="diagram-accent" cx="92" cy="37" r="5"/>
+            </svg>
+            <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+          </div>
+          <h3>AI Assistant</h3>
+          <p>AI-powered Q&amp;A for maize genes</p>
+          <span class="tool-status">Beta</span>
+        </a>
+      </div>
 
-  <nav id="primary-navigation" class="site-nav">
-    <a href="#home">Home</a>
-    <a href="search.html">Gene Search</a>
-    <a href="ai.html">AI Research Assistant</a>
-    <a href="#features">Features</a>
-    <a href="#about">About</a>
-    <a href="trait.html">Candidate Gene Ranking</a>
-  </nav>
-</header>
+      <a class="literature-panel" href="literature.html" hidden>
+        <div class="literature-heading">
+          <span class="literature-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></svg></span>
+          <div>
+            <h3>Literature Search</h3>
+            <p>Evidence support for gene function and trait association.</p>
+          </div>
+          <svg class="literature-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+        </div>
+        <ul class="literature-topics">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9ZM14 3v6h6M8 13h8m-8 4h6"/></svg> Publications</li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 3 8 0m-6 0v7l-5 7a2 2 0 0 0 1.6 3h10.8a2 2 0 0 0 1.6-3l-5-7V3M8 15h8"/></svg> Experimental Evidence</li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg> Trait Association</li>
+        </ul>
+      </a>
+    </section>
+  </main>
 
+  <footer class="home-footer">MaizeGene <span aria-hidden="true">&middot;</span> Functional Dictionary of Maize Genes</footer>
 
-<section class="hero" id="home">
-  <h1>Maize Gene Functional Dictionary</h1>
-  <p class="subtitle">
-    Explore maize genes, functional annotations, and supporting scientific evidence.
-  </p>
+  <script>
+    const geneInput = document.getElementById("geneInput");
+    const geneExample = document.getElementById("geneExample");
 
-  <div class="search-box">
-    <input
-      id="geneInput"
-      placeholder="Enter a gene ID, gene name, or trait-related keyword"
-      onkeydown="if(event.key === 'Enter') searchGene()"
-    >
-    <button onclick="searchGene()">Search</button>
-  </div>
-  
-<p style="margin-top: 14px; font-size: 14px;">
-  Example:
-  <button
-    type="button"
-    onclick="document.getElementById('geneInput').value='Zm00001eb081920'"
-    style="background: none; border: none; color: #287a48;
-           text-decoration: underline; cursor: pointer;
-           font-size: 14px; padding: 0 4px;"
-  >
-    Zm00001eb081920
-  </button>
-</p>
-
-
-  <p id="result"></p>
-</section>
-
-<section class="features" id="features">
-  <h2>Explore Our Features</h2>
-
-  <div class="cards">
-
-
-    
-<a href="search.html" class="card literature-card">
-  <h3>🔍 Gene Search</h3>
-  <p>
-    Search and explore maize genes by gene ID,
-    gene symbol, or functional keyword.
-  </p>
-  <span>Explore Genes →</span>
-</a>
-
-
-    
-<div class="card">
-  <h3>🧬 Functional Annotation</h3>
-  <p>
-    View available GO, protein domain, and transcript annotations through Gene Search.
-  </p>
-</div>
-
-
-    
-
-<a href="ai.html" class="card literature-card">
-  <h3>🤖 AI Research Assistant</h3>
-  <p>
-    AI answers and evidence retrieval are not connected yet.
-  </p>
-  <span>Open AI Assistant →</span>
-</a>
-
-
-
-   
-<a href="trait.html" class="card literature-card">
-  <h3>🌱 Candidate Gene Ranking</h3>
-  <p>
-    Candidate ranking is not available yet. Review the data and evidence required for this feature.
-  </p>
-  <span>Explore Candidate Genes →</span>
-</a>
-
-  </div>
-</section>
-
-
-<section class="features" id="about">
-  <h2>About the Project</h2>
-  <p style="text-align:center;line-height:2">
-    MaizeGene is being developed as an integrated platform
-    for exploring maize gene functions, functional annotations,
-    trait associations, and supporting scientific literature.
-    The project aims to provide searchable information,
-    traceable evidence, and natural language research assistance.
-  </p>
-</section>
-
-
-
-<footer>
-  MaizeGene · Maize Gene Functional Dictionary
-</footer>
-
-
-<script>
- 
-function searchGene() {
-  const keyword = document
-    .getElementById("geneInput").value.trim();
-
-  const result = document.getElementById("result");
-
-  if (!keyword) {
-    result.textContent = "Please enter a gene ID, gene symbol, or keyword.";
-    return;
-  }
-
-  
-window.location.href =
-  "search.html?q=" + encodeURIComponent(keyword);
-
-}
-
-
-  document.getElementById("geneInput")
-    .addEventListener("keydown", function(event) {
-      if (event.key === "Enter") searchGene();
+    geneExample.addEventListener("click", () => {
+      geneInput.value = geneExample.textContent;
+      geneInput.focus();
     });
-</script>
-<script src="voice-input.js"></script>
-<script src="mobile-nav.js"></script>
+
+    geneInput.form.addEventListener("submit", (event) => {
+      geneInput.value = geneInput.value.trim();
+      if (!geneInput.value) {
+        event.preventDefault();
+        geneInput.reportValidity();
+      }
+    });
+  </script>
+  <script src="voice-input.js"></script>
+  <script src="mobile-nav.js"></script>
 </body>
 </html>

@@ -116,6 +116,50 @@ button:hover { background: #1b6037; }
   line-height: 1.8;
 }
 
+#traitFunction {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid #d7e6db;
+  border-radius: 9px;
+  background: white;
+  color: inherit;
+  font: inherit;
+}
+
+.ranking-table {
+  overflow-x: auto;
+}
+
+.ranking-table table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.ranking-table th,
+.ranking-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #d7e6db;
+  text-align: left;
+}
+
+.ranking-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.ranking-pagination button {
+  padding: 10px 16px;
+}
+
+.ranking-pagination button:disabled {
+  opacity: .45;
+  cursor: default;
+}
+
 @media (max-width: 600px) {
   header { padding: 18px; }
   h1 { font-size: 26px; }
@@ -140,7 +184,7 @@ button:hover { background: #1b6037; }
   <h1>🌱 Trait-Based Candidate Gene Ranking</h1>
 
   <p class="subtitle">
-    Explore candidate genes associated with target traits and examine the evidence required for future ranking models.
+    Explore published candidate gene rankings for maize traits.
   </p>
 
   <section class="panel">
@@ -149,7 +193,7 @@ button:hover { background: #1b6037; }
     <div class="search-box">
       <input id="traitInput"
        placeholder="e.g., drought tolerance, flowering time, root development">
-<button onclick="searchTrait()">Check Availability</button>
+      <button type="button" onclick="searchTrait()">Search</button>
 
     </div>
     
@@ -176,80 +220,213 @@ button:hover { background: #1b6037; }
 
 
     
-<div class="notice">
-  ⚠️ Candidate gene ranking is not available yet.
-  A validated gene–trait association database and
-  candidate gene ranking model have not yet been integrated.
-  Therefore, no unverified candidate gene rankings
-  are generated.
-</div>
-
   </section>
 
+  <p id="traitSearchStatus" class="muted" role="status" hidden></p>
   <div id="results"></div>
 
 </main>
 
 <script>
-function searchTrait() {
-  const trait = document.getElementById("traitInput")
-    .value.trim();
+const traitInput = document.getElementById("traitInput");
+const results = document.getElementById("results");
+const traitSearchStatus = document.getElementById("traitSearchStatus");
+const rankingPath = "http://127.0.0.1:18081/api/v1/rankings";
+const candidatePageSize = 20;
+let rankingRequest;
 
-  const results = document.getElementById("results");
+function startRankingRequest() {
+  rankingRequest?.abort();
+  rankingRequest = new AbortController();
+  return rankingRequest.signal;
+}
+
+function showTraitStatus(message, isError = false) {
+  traitSearchStatus.className = isError ? "notice" : "muted";
+  traitSearchStatus.hidden = !message;
+  traitSearchStatus.textContent = message;
+}
+
+async function fetchRankingJson(path, signal) {
+  let response;
+  try {
+    response = await fetch(rankingPath + path, { signal });
+  } catch {
+    throw new Error("Network request failed. Check your connection and try again.");
+  }
+
+  const data = await response.json().catch(() => null);
+  if (!response.ok) {
+    const messages = {
+      404: "This function or ranking release has not been published.",
+      422: "The ranking request has invalid parameters.",
+      503: "The ranking data service is unavailable. Please try again later."
+    };
+    const detail = data?.detail;
+    const explanation = Array.isArray(detail)
+      ? detail.map(item => typeof item === "string" ? item : item?.msg || item?.message)
+          .filter(Boolean).join("; ")
+      : typeof detail === "string" ? detail : detail?.message || detail?.code;
+    const message = messages[response.status] || `Ranking request failed (HTTP ${response.status}).`;
+    throw new Error(explanation ? `${message} ${explanation}` : message);
+  }
+  if (!data || typeof data !== "object" || Array.isArray(data)) {
+    throw new Error("The ranking service returned an invalid response.");
+  }
+  return data;
+}
+
+async function searchTrait() {
+  const signal = startRankingRequest();
+  const trait = traitInput.value.trim();
   results.replaceChildren();
 
   if (!trait) {
-    const message = document.createElement("p");
-    message.textContent = "Please enter a target trait.";
-    results.appendChild(message);
+    showTraitStatus("Please enter a target trait.");
     return;
   }
 
+  showTraitStatus("Searching published traits…");
+  try {
+    const versions = await fetchRankingJson("/versions", signal);
+    if (signal.aborted) return;
+    const releaseId = versions.active_release;
+    if (!releaseId) throw new Error("No ranking release has been published yet.");
+
+    const params = new URLSearchParams({ kind: "TRAIT", q: trait, release_id: releaseId, limit: 200 });
+    const data = await fetchRankingJson(`/functions?${params}`, signal);
+    if (signal.aborted) return;
+    if (!Array.isArray(data.items)) throw new Error("The trait catalog returned an invalid response.");
+    if (!data.items.length) {
+      showTraitStatus("No published trait functions match your search.");
+      return;
+    }
+
+    renderTraitOptions(data, releaseId);
+    showTraitStatus("");
+  } catch (error) {
+    if (!signal.aborted) showTraitStatus(error.message, true);
+  }
+}
+
+function renderTraitOptions(data, releaseId) {
   const card = document.createElement("section");
   card.className = "card";
+  const label = document.createElement("label");
+  label.htmlFor = "traitFunction";
+  label.textContent = data.has_more
+    ? `Choose a trait function (first ${data.items.length} of ${data.total}; refine your search for more)`
+    : `Choose a trait function (${data.total} found)`;
 
-  const tag = document.createElement("span");
-  tag.className = "tag";
-  tag.textContent = "Candidate Ranking · Awaiting Data Integration";
+  const select = document.createElement("select");
+  select.id = "traitFunction";
+  select.add(new Option("Select a published function", "", true, true));
+  select.options[0].disabled = true;
+  for (const item of data.items) {
+    select.add(new Option(`${item.function_name} — ${item.function_id} · ${item.function_kind}`, item.function_id));
+  }
 
-  const title = document.createElement("h2");
-  title.textContent = "Target Trait:" + trait;
+  const ranking = document.createElement("section");
+  select.addEventListener("change", () => loadCandidates(select.value, releaseId, 0, ranking));
+  card.append(label, select);
+  results.append(card, ranking);
+}
+
+async function loadCandidates(functionId, releaseId, offset, ranking, limit = candidatePageSize) {
+  const signal = startRankingRequest();
+  ranking.replaceChildren();
+  showTraitStatus("Loading candidate rankings…");
+  try {
+    const params = new URLSearchParams({ status: "SCORED", release_id: releaseId, limit, offset });
+    const data = await fetchRankingJson(`/functions/${encodeURIComponent(functionId)}/candidates?${params}`, signal);
+    if (signal.aborted) return;
+    if (!Array.isArray(data.items) || !Number.isInteger(data.total) ||
+        !Number.isInteger(data.limit) || data.limit < 1 || !Number.isInteger(data.offset) ||
+        typeof data.has_more !== "boolean") {
+      throw new Error("The candidate ranking returned an invalid response.");
+    }
+    renderCandidates(data, ranking, nextOffset => loadCandidates(functionId, releaseId, nextOffset, ranking, data.limit));
+    const page = Math.floor(data.offset / data.limit) + 1;
+    const first = data.items.length ? data.offset + 1 : 0;
+    showTraitStatus(`Page ${page} · Showing ${first}–${data.items.length ? data.offset + data.items.length : 0} of ${data.total} scored candidates.`);
+  } catch (error) {
+    if (signal.aborted) return;
+    showTraitStatus(error.message, true);
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.textContent = "Retry";
+    retry.addEventListener("click", () => loadCandidates(functionId, releaseId, offset, ranking, limit));
+    const controls = document.createElement("div");
+    controls.className = "ranking-pagination";
+    controls.appendChild(retry);
+    ranking.replaceChildren(controls);
+  }
+}
+
+function renderCandidates(data, ranking, loadPage) {
+  const card = document.createElement("section");
+  card.className = "card";
+  const heading = document.createElement("h2");
+  heading.textContent = "Candidate Gene Ranking";
+  const count = document.createElement("span");
+  count.className = "tag";
+  count.textContent = `${data.total} scored candidates`;
+  card.append(heading, count);
 
   const description = document.createElement("p");
   description.className = "muted";
-  description.textContent =
-    "	The target trait is shown locally only. Validated gene–trait association data and a ranking model are not yet available; therefore, no candidate gene rankings are generated.";
+  description.textContent = data.items.length
+    ? "Scores represent network association. A rank range indicates a tie."
+    : "No scored candidates were returned for this page.";
+  card.appendChild(description);
 
-  const evidenceTitle = document.createElement("h3");
-  evidenceTitle.textContent = "Planned Ranking Evidence";
+  if (data.items.length) {
+    const wrapper = document.createElement("div");
+    wrapper.className = "ranking-table";
+    const table = document.createElement("table");
+    table.setAttribute("aria-label", "Candidate gene rankings");
+    const header = table.createTHead().insertRow();
+    for (const label of ["Rank", "Gene ID", "Score", "N1", "N2", "Status"]) {
+      const cell = document.createElement("th");
+      cell.scope = "col";
+      cell.textContent = label;
+      header.appendChild(cell);
+    }
+    const body = table.createTBody();
+    for (const item of data.items) {
+      const rank = item.rank_min === item.rank_max ? item.rank_min : `${item.rank_min}–${item.rank_max}`;
+      const row = body.insertRow();
+      for (const value of [rank, item.gene_id, item.score, item.N1, item.N2, item.status]) {
+        row.insertCell().textContent = value ?? "—";
+      }
+    }
+    wrapper.appendChild(table);
+    card.appendChild(wrapper);
+  }
 
-  const evidence = document.createElement("p");
-  evidence.className = "muted";
-  evidence.textContent =
-  "1. Experimentally validated gene function evidence\n" +
-  "2. Genetic association evidence between genes and target traits\n" +
-  "3. Literature sources and evidence classifications\n" +
-  "4. Homologous gene information and functional annotations";
-
-
-  evidence.style.whiteSpace = "pre-line";
-
-  const link = document.createElement("a");
-  link.href = "literature.html";
-  link.textContent = "Explore Scientific Literature →";
-
-  card.append(
-    tag, title, description,
-    evidenceTitle, evidence, link
-  );
-
-  results.appendChild(card);
+  const pager = document.createElement("div");
+  pager.className = "ranking-pagination";
+  for (const [label, offset, disabled] of [
+    ["Previous", Math.max(0, data.offset - data.limit), data.offset === 0],
+    ["Next", data.offset + data.limit, !data.has_more]
+  ]) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = label;
+    button.disabled = disabled;
+    button.addEventListener("click", () => loadPage(offset));
+    pager.appendChild(button);
+  }
+  card.appendChild(pager);
+  ranking.replaceChildren(card);
 }
 
-document.getElementById("traitInput")
-  .addEventListener("keydown", event => {
-    if (event.key === "Enter") searchTrait();
-  });
+traitInput.addEventListener("keydown", event => {
+  if (event.key === "Enter" && !event.isComposing) {
+    event.preventDefault();
+    searchTrait();
+  }
+});
 </script>
 <script src="voice-input.js"></script>
 </body>

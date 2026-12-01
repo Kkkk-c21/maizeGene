@@ -1,6 +1,21 @@
+// Enable only with the gene literature API and its matching corpus installed.
+const geneLiteratureAvailable = false;
+
 function loadGeneLiterature(geneId) {
-  const endpoint = "/genes/" + encodeURIComponent(geneId) + "/literature";
   const status = document.getElementById("literatureStatus");
+  if (!geneLiteratureAvailable) {
+    const searchLink = document.createElement("a");
+    searchLink.href = "literature.html";
+    searchLink.textContent = "Literature Search";
+    status.replaceChildren(
+      "Gene-linked literature is unavailable in this deployment. Import a CSV in ",
+      searchLink,
+      " to browse publications."
+    );
+    return;
+  }
+
+  const endpoint = "/genes/" + encodeURIComponent(geneId) + "/literature";
   const groups = document.getElementById("literatureGroups");
   const verifiedList = document.getElementById("verifiedPapers");
   const candidateList = document.getElementById("candidatePapers");

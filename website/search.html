@@ -162,9 +162,8 @@
   <p id="searchSummary" class="muted"></p>
 
 <div class="notice">
-  Connected to MaizeGene's real gene annotation database.
-  Gene ID search is available. Keyword and trait-based
-  searching will be integrated separately.
+  Search by Gene ID in the maize annotation database.
+  Semantic keyword search requires the local gene vectors and embedding service.
 </div>
 
 
@@ -303,6 +302,15 @@ async function showSemanticResults(query) {
       })
     });
 
+    if (response.status === 503) {
+      summary.textContent = "Semantic keyword search is currently unavailable.";
+      showMessage(
+        "Gene ID search is available",
+        "Semantic search needs gene vector files and an embedding service. Enter a full Gene ID such as Zm00001eb081920."
+      );
+      return;
+    }
+
     if (!response.ok) {
       throw new Error("HTTP " + response.status);
     }
@@ -351,11 +359,11 @@ async function showSemanticResults(query) {
 
     results.prepend(notice);
 
-  } catch (error) {
+  } catch {
     summary.textContent = "Semantic search failed.";
     showMessage(
       "Unable to perform semantic search",
-      "Please check the Embedding service. " + error.message
+      "Try again later or search for a full Gene ID such as Zm00001eb081920."
     );
   }
 }

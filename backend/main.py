@@ -5,13 +5,13 @@ from pathlib import Path
 
 from contextlib import asynccontextmanager
 from functools import lru_cache
-from typing import Any
+from typing import Annotated, Any, Literal
 import logging
 
 from dotenv import load_dotenv
 from neo4j import GraphDatabase, READ_ACCESS, unit_of_work
 from neo4j.exceptions import AuthError, Neo4jError, ServiceUnavailable, SessionExpired
-from fastapi import FastAPI, HTTPException, Path as ApiPath, Request
+from fastapi import FastAPI, HTTPException, Path as ApiPath, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
@@ -159,6 +159,149 @@ def gene_detail(
         key: len(result[key]) for key in ("go", "protein_domains", "transcripts")
     }
     return result
+
+
+class HomologyPage(BaseModel):
+    limit: int
+    offset: int
+    has_more: bool
+
+
+class PanMember(BaseModel):
+    member_gene_id: str
+    material_id: str | None = None
+    species: str | None
+
+
+class PanFamily(BaseModel):
+    pan_gene_id: str
+    analysis_version: str | None
+    member_count: int = Field(description="Number of B73 members in this dataset")
+    members: list[PanMember]
+    member_page: HomologyPage
+
+
+class PanGenome(BaseModel):
+    coverage: Literal["B73"] = Field(default="B73", description="B73-only membership coverage")
+    families: list[PanFamily]
+    family_page: HomologyPage
+
+
+class Ortholog(BaseModel):
+    target_gene_id: str
+    species: str | None
+    homology_type: str | None
+    target_perc_id: float | None
+
+
+class OrthologPage(BaseModel):
+    orthologs: list[Ortholog]
+    page: HomologyPage
+
+
+HomologyGeneID = Annotated[
+    str,
+    ApiPath(min_length=1, max_length=100, pattern=r"^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"),
+]
+HomologyLimit = Annotated[int, Query(ge=1, le=100)]
+HomologyOffset = Annotated[int, Query(ge=0, le=2**31 - 1)]
+
+
+PAN_GENOME_QUERY = """
+MATCH (:Gene {gene_id: $gene_id})-[:MEMBER_OF_PAN_GENE]->(p:PanGene)
+WITH DISTINCT p
+ORDER BY p.pan_gene_id SKIP $family_offset LIMIT $family_fetch
+CALL (p) {
+    MATCH (m:Gene)-[:MEMBER_OF_PAN_GENE]->(p)
+    RETURN count(DISTINCT m) AS member_count
+}
+CALL (p) {
+    MATCH (m:Gene)-[:MEMBER_OF_PAN_GENE]->(p)
+    WITH DISTINCT m
+    ORDER BY m.gene_id SKIP $offset LIMIT $member_fetch
+    RETURN collect(m{member_gene_id: m.gene_id, .species}) AS members
+}
+RETURN p.pan_gene_id AS pan_gene_id, p.analysis_version AS analysis_version,
+       member_count, members
+ORDER BY pan_gene_id
+"""
+
+
+ORTHOLOG_QUERY = """
+MATCH (:Gene {gene_id: $gene_id})-[r:ORTHOLOG_OF]->(o:OrthologGene)
+WHERE $species IS NULL OR toLower(o.species) = toLower($species)
+RETURN o.gene_id AS target_gene_id, o.species AS species,
+       r.homology_type AS homology_type, r.target_perc_id AS target_perc_id
+ORDER BY target_gene_id SKIP $offset LIMIT $fetch
+"""
+
+
+@unit_of_work(timeout=10)
+def fetch_pan_families(tx, gene_id, limit, offset, family_limit, family_offset):
+    return tx.run(
+        PAN_GENOME_QUERY,
+        gene_id=gene_id,
+        offset=offset,
+        member_fetch=limit + 1,
+        family_offset=family_offset,
+        family_fetch=family_limit + 1,
+    ).data()
+
+
+@unit_of_work(timeout=10)
+def fetch_orthologs(tx, gene_id, limit, offset, species):
+    return tx.run(
+        ORTHOLOG_QUERY, gene_id=gene_id, offset=offset, fetch=limit + 1, species=species
+    ).data()
+
+
+@app.get("/api/v1/genes/{gene_id}/pan", tags=["Gene homology"])
+def gene_pan_genome(
+    request: Request,
+    gene_id: HomologyGeneID,
+    limit: HomologyLimit = 20,
+    offset: HomologyOffset = 0,
+    family_limit: HomologyLimit = 1,
+    family_offset: HomologyOffset = 0,
+) -> PanGenome:
+    """Return pan-gene families and counts for the B73 members in this dataset."""
+    rows = read_neo4j(
+        request, fetch_pan_families, gene_id, limit, offset, family_limit, family_offset
+    )
+    families = []
+    for row in rows[:family_limit]:
+        members = row["members"]
+        families.append(
+            PanFamily(
+                pan_gene_id=row["pan_gene_id"],
+                analysis_version=row["analysis_version"],
+                member_count=row["member_count"],
+                members=members[:limit],
+                member_page=HomologyPage(limit=limit, offset=offset, has_more=len(members) > limit),
+            )
+        )
+    return PanGenome(
+        families=families,
+        family_page=HomologyPage(
+            limit=family_limit, offset=family_offset, has_more=len(rows) > family_limit
+        ),
+    )
+
+
+@app.get("/api/v1/genes/{gene_id}/orthologs", tags=["Gene homology"])
+def gene_orthologs(
+    request: Request,
+    gene_id: HomologyGeneID,
+    limit: HomologyLimit = 20,
+    offset: HomologyOffset = 0,
+    species: Annotated[str | None, Query(max_length=200)] = None,
+) -> OrthologPage:
+    species_filter = (species or "").strip() or None
+    rows = read_neo4j(request, fetch_orthologs, gene_id, limit, offset, species_filter)
+    return OrthologPage(
+        orthologs=rows[:limit],
+        page=HomologyPage(limit=limit, offset=offset, has_more=len(rows) > limit),
+    )
 
 
 DATA_DIR = (

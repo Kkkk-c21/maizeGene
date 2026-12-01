@@ -209,6 +209,16 @@ async function loadGeneHomology() {
 
       panFamilyContent.replaceChildren();
 
+      const isB73Coverage = data.coverage === "B73";
+      if (isB73Coverage) {
+        addText(
+          panFamilyContent,
+          "p",
+          "Current Pan-genome data cover B73 only. Member counts represent " +
+          "the available B73 dataset, not the complete cross-material family size."
+        );
+      }
+
       const families = Array.isArray(data.families)
         ? data.families
         : [];
@@ -231,11 +241,14 @@ async function loadGeneHomology() {
         family.pan_gene_id || "Pan-gene family"
       );
 
+      const memberCountLabel = isB73Coverage
+        ? "B73 members in available dataset"
+        : "Members in available dataset";
       addText(
         group,
         "p",
         `Analysis: ${family.analysis_version || "Unknown"} | ` +
-        `Total members: ${family.member_count ?? "Unknown"}`
+        `${memberCountLabel}: ${family.member_count ?? "Unknown"}`
       );
 
       const memberList = document.createElement("ul");
@@ -247,7 +260,9 @@ async function loadGeneHomology() {
 
       members.forEach(member => {
         const geneName = member.member_gene_id || "Unknown gene";
-        const material = member.material_id || "Unknown material";
+        const material = member.material_id || (isB73Coverage
+          ? "B73 reference gene (material ID unavailable)"
+          : "Material ID unavailable");
         const species = member.species || "Unknown species";
 
         addText(
