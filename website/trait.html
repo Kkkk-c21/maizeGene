@@ -157,6 +157,311 @@ button:hover { background: #1b6037; }
 <link rel="stylesheet" href="responsive.css">
 <link rel="stylesheet" href="site-nav.css">
 
+
+<style>
+main, .card, select, input, button, table {
+    font-family: "Inter", "Segoe UI", "Microsoft YaHei",
+                 Arial, sans-serif;
+}
+
+.trait-selector-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.trait-selector-grid label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #345b43;
+    margin-bottom: 10px;
+}
+
+.trait-selector-grid select {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 48px;
+    padding: 10px 14px;
+    border: 1px solid #c9dbce;
+    border-radius: 9px;
+    background: #fafcfb;
+    color: #243b2c;
+    font-size: 15px;
+}
+
+.trait-selector-grid select:focus {
+    outline: 2px solid #a0c6ac;
+    outline-offset: 1px;
+}
+
+.trait-keyword-search {
+    margin: 16px 0;
+    border: 1px solid #dce7df;
+    border-radius: 10px;
+    background: white;
+}
+
+.trait-keyword-search summary {
+    padding: 14px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #267749;
+    font-weight: 600;
+}
+
+.trait-keyword-search .card {
+    margin: 0;
+    box-shadow: none;
+}
+
+.ranking-table table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+}
+
+.ranking-table th {
+    background: #edf4ef;
+    color: #345b43;
+    font-weight: 600;
+}
+
+.ranking-table th,
+.ranking-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e0e9e2;
+}
+
+.ranking-table td[rowspan] {
+    vertical-align: top;
+    background: #f7faf8;
+}
+
+.rank-main {
+    color: #267749;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.rank-note {
+    display: block;
+    color: #74877b;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.ranking-table a {
+    color: #267749;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.ranking-table a:hover {
+    text-decoration: underline;
+}
+
+@media(max-width: 700px) {
+    .trait-selector-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
+</style>
+
+<style>
+.trait-select-v6, .trait-summary-v6, .ranking-table {
+    font-family: "Inter", "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+}
+
+.trait-select-v6 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    padding: 4px 0;
+}
+
+.trait-select-v6 label,
+.trait-field-label {
+    display: block;
+    margin-bottom: 12px;
+    color: #345b43;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.trait-select-v6 select,
+.trait-dropdown summary {
+    width: 100%;
+    min-height: 50px;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid #c9dbce;
+    border-radius: 10px;
+    background: #f8fbf9;
+    color: #263d30;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.trait-dropdown {
+    position: relative;
+}
+
+.trait-dropdown summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    gap: 12px;
+}
+
+.trait-dropdown summary::after {
+    content: "\25BE";
+    color: #52785f;
+}
+
+.trait-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.trait-dropdown[open] summary {
+    border-color: #43865b;
+}
+
+.trait-dropdown-panel {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    z-index: 30;
+    background: white;
+    padding: 12px;
+    border: 1px solid #d6e3da;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(30,70,45,.12);
+}
+
+.trait-dropdown-panel input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccdcd0;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.trait-option-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.trait-option-list button {
+    display: block;
+    width: 100%;
+    border: none;
+    background: white;
+    color: #284533;
+    text-align: left;
+    font-size: 14px;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.trait-option-list button:hover,
+.trait-option-list button:focus {
+    background: #e9f3ec;
+    color: #247547;
+}
+
+.trait-summary-v6 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 22px 0;
+}
+
+.trait-stat-v6 {
+    background: #f1f7f3;
+    padding: 20px;
+    border: 1px solid #e2ece5;
+    border-radius: 12px;
+}
+
+.trait-stat-label {
+    font-size: 13px;
+    color: #718578;
+    margin-bottom: 10px;
+}
+
+.trait-stat-number {
+    font-size: 30px;
+    font-weight: 600;
+    color: #267749;
+    font-variant-numeric: tabular-nums;
+}
+
+.ranking-table table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+}
+
+.ranking-table th {
+    background: #eaf3ed;
+    color: #345b43;
+    font-weight: 600;
+}
+
+.ranking-table th,
+.ranking-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e3ebe5;
+}
+
+.ranking-table td[rowspan] {
+    vertical-align: top;
+    background: #f7faf8;
+    font-weight: 500;
+}
+
+.rank-main-v6 {
+    color: #267749;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.rank-note-v6 {
+    color: #819086;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.ranking-table a {
+    color: #28784a;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.ranking-table a:hover {
+    text-decoration: underline;
+}
+
+@media(max-width: 700px) {
+    .trait-select-v6 {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .trait-summary-v6 {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -231,7 +536,7 @@ button:hover { background: #1b6037; }
 const traitInput = document.getElementById("traitInput");
 const results = document.getElementById("results");
 const traitSearchStatus = document.getElementById("traitSearchStatus");
-const rankingPath = "http://127.0.0.1:18081/api/v1/rankings";
+const rankingPath = "/api/v1/rankings";
 const candidatePageSize = 20;
 let rankingRequest;
 
@@ -276,60 +581,357 @@ async function fetchRankingJson(path, signal) {
   return data;
 }
 
+
+const traitGroups = [
+  ["Flowering and Reproduction", [
+    "anther_dehiscence",
+    "anthesis_silking_interval",
+    "days_to_anthesis",
+    "days_to_tassel",
+    "floral_transition",
+    "female_fertility",
+    "male_fertility",
+    "male_sterility",
+    "pulvinus_development"
+  ]],
+  ["Yield and Kernel Traits", [
+    "aleurone_layer_organization",
+    "ear_development",
+    "ear_length",
+    "grain_oil_content",
+    "grain_yield_per_plant",
+    "hundred_kernel_weight",
+    "kernel_development",
+    "kernel_length",
+    "kernel_number_per_ear",
+    "kernel_number_per_row",
+    "kernel_row_number",
+    "kernel_weight_per_ear",
+    "kernel_width",
+    "ten_kernel_width"
+  ]],
+  ["Plant Architecture and Growth", [
+    "ear_height",
+    "leaf_angle",
+    "plant_height_mature",
+    "plant_height_vegetative",
+    "seedling_biomass",
+    "seedling_growth",
+    "seedling_survival",
+    "shoot_dry_weight",
+    "shoot_fresh_weight",
+    "stem_klason_lignin",
+    "stem_pulling_force",
+    "tassel_branch_number",
+    "third_internode_diameter"
+  ]],
+  ["Root Traits", [
+    "lateral_root_primordia_density",
+    "root_biomass",
+    "root_crossing_number",
+    "root_dry_weight",
+    "root_fork_number",
+    "root_length",
+    "root_network_area",
+    "root_projected_area",
+    "root_surface_area",
+    "root_tip_number",
+    "root_volume",
+    "total_root_length"
+  ]],
+  ["Drought and Water Relations", [
+    "drought_recovery",
+    "drought_stress_survival_rate",
+    "drought_survival_rate",
+    "drought_tolerance",
+    "leaf_relative_water_content",
+    "relative_water_content",
+    "seedling_survival_after_drought",
+    "seedling_water_loss"
+  ]],
+  ["Temperature Stress", [
+    "chilling_leaf_electrolyte_leakage",
+    "cold_survival_rate",
+    "cold_tolerance",
+    "cold_tolerance_seedling",
+    "cold_wilting",
+    "heat_injury_ratio",
+    "heat_leaf_injury",
+    "heat_stress_survival_rate",
+    "heat_tolerance_seedling",
+    "relative_electrical_conductivity"
+  ]],
+  ["Salt Stress", [
+    "salt_stress_sensitivity",
+    "salt_tolerance"
+  ]],
+  ["Disease Resistance and Susceptibility", [
+    "curvularia_susceptibility",
+    "northern_leaf_blight",
+    "pathogen_relative_biomass",
+    "southern_corn_rust_symptoms",
+    "southern_leaf_blight_susceptibility"
+  ]],
+  ["Photosynthesis and Stomatal Regulation", [
+    "carotenoid_content",
+    "chlorophyll_a_content",
+    "chlorophyll_b_content",
+    "net_photosynthetic_rate",
+    "photosynthetic_rate",
+    "stomatal_aperture",
+    "stomatal_conductance_response",
+    "stomatal_density",
+    "stomatal_index",
+    "total_chlorophyll_content"
+  ]],
+  ["Biochemistry and Nutrient Metabolism", [
+    "acid_phosphatase_activity",
+    "ascorbate_peroxidase_activity",
+    "hydrogen_peroxide_content",
+    "ion_leakage",
+    "leaf_phosphate_concentration",
+    "malondialdehyde_content",
+    "shoot_starch_concentration"
+  ]]
+];
+
+const traitCategoryMap = new Map(
+  traitGroups.flatMap(([group, ids]) =>
+    ids.map(id => ["trait:" + id, group])
+  )
+);
+
 async function searchTrait() {
   const signal = startRankingRequest();
   const trait = traitInput.value.trim();
+
   results.replaceChildren();
+  showTraitStatus("Loading trait catalog...");
 
-  if (!trait) {
-    showTraitStatus("Please enter a target trait.");
-    return;
-  }
-
-  showTraitStatus("Searching published traits…");
   try {
     const versions = await fetchRankingJson("/versions", signal);
     if (signal.aborted) return;
-    const releaseId = versions.active_release;
-    if (!releaseId) throw new Error("No ranking release has been published yet.");
 
-    const params = new URLSearchParams({ kind: "TRAIT", q: trait, release_id: releaseId, limit: 200 });
+    const releaseId = versions.active_release;
+    if (!releaseId) throw new Error("No ranking release.");
+
+    const params = new URLSearchParams({
+      kind: "TRAIT",
+      release_id: releaseId,
+      limit: 200
+    });
+
     const data = await fetchRankingJson(`/functions?${params}`, signal);
+
     if (signal.aborted) return;
-    if (!Array.isArray(data.items)) throw new Error("The trait catalog returned an invalid response.");
-    if (!data.items.length) {
-      showTraitStatus("No published trait functions match your search.");
+
+    if (!Array.isArray(data.items) || data.has_more) {
+      throw new Error("Incomplete trait catalog.");
+    }
+
+    const normalize = value => String(value || "")
+      .toLowerCase()
+      .replace(/[_-]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+
+    const query = normalize(trait);
+
+    const aliases = {
+      "flowering": ["days_to_anthesis", "days_to_tassel", "floral_transition"],
+      "flowering time": ["days_to_anthesis", "days_to_tassel", "floral_transition"],
+      "dta": ["days_to_anthesis"],
+      "asi": ["anthesis_silking_interval"],
+      "tbn": ["tassel_branch_number"]
+    };
+
+    const items = data.items.filter(item => {
+      const id = item.function_id.replace(/^trait:/, "");
+      const group = traitCategoryMap.get(item.function_id);
+
+      return !query
+        || normalize(item.function_name).includes(query)
+        || normalize(id).includes(query)
+        || normalize(group).includes(query)
+        || (aliases[query] || []).includes(id);
+    });
+
+    if (!items.length) {
+      showTraitStatus("No matching traits. Clear the search to browse all categories.");
       return;
     }
 
-    renderTraitOptions(data, releaseId);
     showTraitStatus("");
+
+    renderTraitOptions({
+      ...data,
+      items,
+      total: items.length
+    }, releaseId);
+
   } catch (error) {
     if (!signal.aborted) showTraitStatus(error.message, true);
   }
 }
 
+
+let traitTopStatsV6 = null;
+
 function renderTraitOptions(data, releaseId) {
-  const card = document.createElement("section");
-  card.className = "card";
-  const label = document.createElement("label");
-  label.htmlFor = "traitFunction";
-  label.textContent = data.has_more
-    ? `Choose a trait function (first ${data.items.length} of ${data.total}; refine your search for more)`
-    : `Choose a trait function (${data.total} found)`;
+    const card = document.createElement("section");
+    card.className = "card";
 
-  const select = document.createElement("select");
-  select.id = "traitFunction";
-  select.add(new Option("Select a published function", "", true, true));
-  select.options[0].disabled = true;
-  for (const item of data.items) {
-    select.add(new Option(`${item.function_name} — ${item.function_id} · ${item.function_kind}`, item.function_id));
-  }
+    const grid = document.createElement("div");
+    grid.className = "trait-select-v6";
 
-  const ranking = document.createElement("section");
-  select.addEventListener("change", () => loadCandidates(select.value, releaseId, 0, ranking));
-  card.append(label, select);
-  results.append(card, ranking);
+    const categoryField = document.createElement("div");
+    const categoryLabel = document.createElement("label");
+    categoryLabel.textContent = "01. Trait Category";
+    categoryLabel.htmlFor = "traitCategory";
+
+    const category = document.createElement("select");
+    category.id = "traitCategory";
+
+    const grouped = new Map();
+
+    for (const item of data.items) {
+        const group = traitCategoryMap.get(item.function_id)
+            || "Other Traits";
+
+        if (!grouped.has(group)) grouped.set(group, []);
+        grouped.get(group).push(item);
+    }
+
+    category.add(new Option("Select a trait category", ""));
+
+    for (const group of [
+        ...traitGroups.map(g => g[0]), "Other Traits"
+    ]) {
+        if (grouped.has(group)) {
+            category.add(new Option(
+                `${group} (${grouped.get(group).length})`,
+                group
+            ));
+        }
+    }
+
+    categoryField.append(categoryLabel, category);
+
+    const traitField = document.createElement("div");
+
+    const traitLabel = document.createElement("div");
+    traitLabel.className = "trait-field-label";
+    traitLabel.textContent = "02. Specific Trait";
+
+    const dropdown = document.createElement("details");
+    dropdown.className = "trait-dropdown";
+
+    const selected = document.createElement("summary");
+    selected.textContent = "Select a category first";
+
+    const panel = document.createElement("div");
+    panel.className = "trait-dropdown-panel";
+
+    const filter = document.createElement("input");
+    filter.type = "search";
+    filter.placeholder = "Search traits...";
+    filter.setAttribute("aria-label", "Filter specific traits");
+
+    const list = document.createElement("div");
+    list.className = "trait-option-list";
+
+    panel.append(filter, list);
+    dropdown.append(selected, panel);
+    traitField.append(traitLabel, dropdown);
+
+    const ranking = document.createElement("section");
+
+    function traitName(item) {
+        return item.function_id
+            .replace(/^trait:/, "")
+            .replace(/_/g, " ");
+    }
+
+    function updateOptions() {
+        list.replaceChildren();
+
+        const query = filter.value.trim().toLowerCase();
+
+        const items = (grouped.get(category.value) || [])
+            .filter(item => {
+                return (
+                    traitName(item) + " " + item.function_name
+                ).toLowerCase().includes(query);
+            });
+
+        for (const item of items) {
+            const button = document.createElement("button");
+            button.type = "button";
+
+            button.textContent =
+                traitName(item) + " | " + item.function_name;
+
+            button.addEventListener("click", () => {
+                selected.textContent =
+                    traitName(item) + " | " + item.function_name;
+
+                dropdown.open = false;
+                filter.value = "";
+                traitTopStatsV6 = null;
+
+                loadCandidates(
+                    item.function_id, releaseId, 0, ranking
+                );
+            });
+
+            list.appendChild(button);
+        }
+
+        if (!items.length) {
+            list.textContent = "No matching traits.";
+        }
+    }
+
+    selected.addEventListener("click", event => {
+        if (!category.value) event.preventDefault();
+    });
+
+    dropdown.addEventListener("toggle", () => {
+        if (dropdown.open) filter.focus();
+    });
+
+    dropdown.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            dropdown.open = false;
+            selected.focus();
+        }
+    });
+
+    filter.addEventListener("input", updateOptions);
+
+    category.addEventListener("change", () => {
+        rankingRequest?.abort();
+        ranking.replaceChildren();
+
+        traitTopStatsV6 = null;
+        dropdown.open = false;
+        filter.value = "";
+
+        selected.textContent = category.value
+            ? "Choose or search a trait"
+            : "Select a category first";
+
+        selected.setAttribute(
+            "aria-disabled", String(!category.value)
+        );
+
+        showTraitStatus("");
+        updateOptions();
+    });
+
+    grid.append(categoryField, traitField);
+    card.appendChild(grid);
+    results.append(card, ranking);
 }
 
 async function loadCandidates(functionId, releaseId, offset, ranking, limit = candidatePageSize) {
@@ -371,7 +973,51 @@ function renderCandidates(data, ranking, loadPage) {
   const count = document.createElement("span");
   count.className = "tag";
   count.textContent = `${data.total} scored candidates`;
-  card.append(heading, count);
+
+  card.appendChild(heading);
+
+  if (data.offset === 0) {
+      const first = data.items[0];
+
+      traitTopStatsV6 = first ? {
+          score: first.score,
+          ties: first.rank_max - first.rank_min + 1
+      } : null;
+  }
+
+  const stats = document.createElement("div");
+  stats.className = "trait-summary-v6";
+
+  const values = [
+      ["Candidate genes", data.total.toLocaleString("en-US")],
+      ["Highest SD score",
+          traitTopStatsV6?.score == null
+          ? "\u2014"
+          : Number(traitTopStatsV6.score).toFixed(2)],
+      ["Top-ranked ties",
+          traitTopStatsV6?.ties == null
+          ? "\u2014"
+          : traitTopStatsV6.ties.toLocaleString("en-US")]
+  ];
+
+  for (const [label, value] of values) {
+      const block = document.createElement("div");
+      block.className = "trait-stat-v6";
+
+      const name = document.createElement("div");
+      name.className = "trait-stat-label";
+      name.textContent = label;
+
+      const number = document.createElement("div");
+      number.className = "trait-stat-number";
+      number.textContent = value;
+
+      block.append(name, number);
+      stats.appendChild(block);
+  }
+
+  card.appendChild(stats);
+
 
   const description = document.createElement("p");
   description.className = "muted";
@@ -385,21 +1031,99 @@ function renderCandidates(data, ranking, loadPage) {
     wrapper.className = "ranking-table";
     const table = document.createElement("table");
     table.setAttribute("aria-label", "Candidate gene rankings");
+
+
     const header = table.createTHead().insertRow();
-    for (const label of ["Rank", "Gene ID", "Score", "N1", "N2", "Status"]) {
-      const cell = document.createElement("th");
-      cell.scope = "col";
-      cell.textContent = label;
-      header.appendChild(cell);
+
+    for (const name of ["Rank", "Gene ID", "SD Score", "N1", "N2"]) {
+        const cell = document.createElement("th");
+        cell.scope = "col";
+        cell.textContent = name;
+        header.appendChild(cell);
     }
+
     const body = table.createTBody();
+    const groups = [];
+
     for (const item of data.items) {
-      const rank = item.rank_min === item.rank_max ? item.rank_min : `${item.rank_min}–${item.rank_max}`;
-      const row = body.insertRow();
-      for (const value of [rank, item.gene_id, item.score, item.N1, item.N2, item.status]) {
-        row.insertCell().textContent = value ?? "—";
-      }
+        const key = JSON.stringify([
+            item.rank_min, item.rank_max, item.score
+        ]);
+
+        const previous = groups[groups.length - 1];
+
+        if (previous && previous.key === key) {
+            previous.items.push(item);
+        } else {
+            groups.push({key, items: [item]});
+        }
     }
+
+    for (const group of groups) {
+        const first = group.items[0];
+        const n = group.items.length;
+
+        group.items.forEach((item, i) => {
+            const row = body.insertRow();
+
+            if (i === 0) {
+                const cell = row.insertCell();
+                cell.rowSpan = n;
+
+                const rank = document.createElement("div");
+                rank.className = "rank-main-v6";
+
+                rank.textContent =
+                    first.rank_min === first.rank_max
+                    ? first.rank_min
+                    : `${first.rank_min}\u2013${first.rank_max}`;
+
+                cell.appendChild(rank);
+
+                if (first.rank_min !== first.rank_max) {
+                    const note = document.createElement("div");
+                    note.className = "rank-note-v6";
+
+                    note.textContent =
+                        `${first.rank_max - first.rank_min + 1} tied`;
+
+                    cell.appendChild(note);
+                }
+            }
+
+            const gene = row.insertCell();
+            const link = document.createElement("a");
+
+            link.href = "gene.html?id="
+                + encodeURIComponent(item.gene_id);
+
+            link.textContent = item.gene_id;
+            gene.appendChild(link);
+
+            if (i === 0) {
+                const score = row.insertCell();
+                score.rowSpan = n;
+                score.textContent = item.score == null
+                    ? "\u2014"
+                    : Number(item.score).toFixed(2);
+            }
+
+            for (const field of ["N1", "N2"]) {
+                const shared = group.items.every(
+                    x => x[field] === first[field]
+                );
+
+                if (!shared || i === 0) {
+                    const cell = row.insertCell();
+
+                    if (shared) cell.rowSpan = n;
+
+                    cell.textContent = item[field] ?? "\u2014";
+                }
+            }
+        });
+    }
+
     wrapper.appendChild(table);
     card.appendChild(wrapper);
   }
@@ -421,6 +1145,56 @@ function renderCandidates(data, ranking, loadPage) {
   ranking.replaceChildren(card);
 }
 
+
+const keywordCard = traitInput.closest(".card");
+
+if (keywordCard && keywordCard.parentElement) {
+    const details = document.createElement("details");
+    details.className = "trait-keyword-search";
+
+    const summary = document.createElement("summary");
+    summary.textContent = "Search by keyword (optional)";
+
+    keywordCard.parentElement.insertBefore(details, keywordCard);
+    details.append(summary, keywordCard);
+}
+
+
+const legacySearchV6 =
+    traitInput.closest(".trait-keyword-search")
+    || traitInput.closest(".card");
+
+if (legacySearchV6) {
+    legacySearchV6.style.setProperty(
+        "display", "none", "important"
+    );
+}
+
+
+// Remove the legacy search section from the visible layout.
+traitInput.removeAttribute("autofocus");
+traitInput.blur();
+
+let oldSearchSection = traitInput.parentElement;
+
+while (oldSearchSection && oldSearchSection !== document.body) {
+    if (
+        oldSearchSection.textContent.includes("Enter a Target Trait")
+        && !oldSearchSection.contains(results)
+    ) {
+        oldSearchSection.hidden = true;
+        oldSearchSection.style.setProperty(
+            "display", "none", "important"
+        );
+        break;
+    }
+
+    oldSearchSection = oldSearchSection.parentElement;
+}
+
+traitInput.value = "";
+searchTrait();
+
 traitInput.addEventListener("keydown", event => {
   if (event.key === "Enter" && !event.isComposing) {
     event.preventDefault();
@@ -430,5 +1204,21 @@ traitInput.addEventListener("keydown", event => {
 </script>
 <script src="voice-input.js"></script>
 <script src="mobile-nav.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const headings = document.querySelectorAll("h2, h3");
+
+    for (const heading of headings) {
+        if (heading.textContent.trim() === "Enter a Target Trait") {
+            const card = heading.closest(".card");
+
+            if (card) {
+                card.remove();
+            }
+        }
+    }
+});
+</script>
 </body>
 </html>

@@ -162,6 +162,51 @@ def qa_translate(payload: dict):
     }
 
 
+
+
+from fastapi import Request as RankingProxyRequest
+
+@app.get("/api/v1/rankings/{ranking_path:path}")
+def ranking_proxy(ranking_path: str, request: RankingProxyRequest):
+    import re
+    import json
+    import urllib.request
+    import urllib.error
+    from urllib.parse import quote, urlencode
+
+    parts = ranking_path.split("/")
+
+    allowed = (
+        ranking_path in ("versions", "functions")
+        or (
+            len(parts) == 3
+            and parts[0] == "functions"
+            and parts[1] not in ("", ".", "..")
+            and parts[2] in ("candidates", "evidence")
+        )
+    )
+
+    if not allowed:
+        raise HTTPException(404, "Unknown ranking endpoint")
+
+    path = "/".join(quote(p, safe="") for p in parts)
+    query = urlencode(list(request.query_params.multi_items()))
+    url = "http://127.0.0.1:18081/api/v1/rankings/" + path
+
+    if query:
+        url += "?" + query
+
+    try:
+        with urllib.request.urlopen(url, timeout=30) as response:
+            return json.loads(response.read().decode("utf-8"))
+
+    except urllib.error.HTTPError as exc:
+        raise HTTPException(exc.code, "Ranking request failed")
+
+    except (OSError, ValueError):
+        raise HTTPException(503, "Ranking service unavailable")
+
+
 def forward_qa(path, payload=None):
     import urllib.error
 
@@ -358,13 +403,13 @@ class PanMember(BaseModel):
 class PanFamily(BaseModel):
     pan_gene_id: str
     analysis_version: str | None
-    member_count: int = Field(description="Number of B73 members in this dataset")
+    member_count: int = Field(description="Number of distinct gene members across available materials")
     members: list[PanMember]
     member_page: HomologyPage
 
 
 class PanGenome(BaseModel):
-    coverage: Literal["B73"] = Field(default="B73", description="B73-only membership coverage")
+    coverage: Literal["MULTI_MATERIAL"] = Field(default="MULTI_MATERIAL", description="Multi-material pan-genome coverage")
     families: list[PanFamily]
     family_page: HomologyPage
 
@@ -390,31 +435,47 @@ HomologyOffset = Annotated[int, Query(ge=0, le=2**31 - 1)]
 
 
 PAN_GENOME_QUERY = """
-MATCH (:Gene {gene_id: $gene_id})-[:MEMBER_OF_PAN_GENE]->(p:PanGene)
+MATCH (:Gene {gene_id: $gene_id})-[:MEMBER_OF_PANGENE]->(p:PanGene)
 WITH DISTINCT p
 ORDER BY p.pan_gene_id SKIP $family_offset LIMIT $family_fetch
 CALL (p) {
-    MATCH (m:Gene)-[:MEMBER_OF_PAN_GENE]->(p)
-    RETURN count(DISTINCT m) AS member_count
+    CALL (p) {
+        MATCH (m:Gene)-[:MEMBER_OF_PANGENE]->(p)
+        RETURN m.gene_id AS member_gene_id,
+               'B73' AS material_id,
+               'Zea mays' AS species
+        UNION ALL
+        MATCH (p)-[:HAS_MEMBER]->(m:PanMember)
+        RETURN m.gene_id AS member_gene_id,
+               m.material_id AS material_id,
+               m.species AS species
+    }
+    WITH DISTINCT member_gene_id, material_id, species
+    ORDER BY material_id, member_gene_id
+    RETURN collect({
+        member_gene_id: member_gene_id,
+        material_id: material_id,
+        species: species
+    }) AS all_members
 }
-CALL (p) {
-    MATCH (m:Gene)-[:MEMBER_OF_PAN_GENE]->(p)
-    WITH DISTINCT m
-    ORDER BY m.gene_id SKIP $offset LIMIT $member_fetch
-    RETURN collect(m{member_gene_id: m.gene_id, .species}) AS members
-}
-RETURN p.pan_gene_id AS pan_gene_id, p.analysis_version AS analysis_version,
-       member_count, members
+RETURN p.pan_gene_id AS pan_gene_id,
+       coalesce(p.analysis_version, p.source_release,
+                p.dataset_release_id) AS analysis_version,
+       size(all_members) AS member_count,
+       all_members[$offset..($offset + $member_fetch)] AS members
 ORDER BY pan_gene_id
 """
 
 
 ORTHOLOG_QUERY = """
-MATCH (:Gene {gene_id: $gene_id})-[r:ORTHOLOG_OF]->(o:OrthologGene)
+MATCH (:Gene {gene_id: $gene_id})-[r:ORTHOLOG_OF]->(o:CrossSpeciesGene)
 WHERE $species IS NULL OR toLower(o.species) = toLower($species)
-RETURN o.gene_id AS target_gene_id, o.species AS species,
-       r.homology_type AS homology_type, r.target_perc_id AS target_perc_id
-ORDER BY target_gene_id SKIP $offset LIMIT $fetch
+RETURN o.gene_id AS target_gene_id,
+       o.species AS species,
+       r.homology_type AS homology_type,
+       r.target_perc_id AS target_perc_id
+ORDER BY target_gene_id, species, homology_type, r.restore_key
+SKIP $offset LIMIT $fetch
 """
 
 
