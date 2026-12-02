@@ -15,21 +15,6 @@
       color: #25382b;
     }
 
-    header {
-      background: white;
-      padding: 20px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      box-shadow: 0 2px 12px #0000000d;
-    }
-
-    .logo {
-      font-size: 22px;
-      font-weight: bold;
-      color: #287a48;
-    }
-
     a {
       color: #287a48;
       text-decoration: none;
@@ -106,40 +91,7 @@
 
     th { background: #f0f7f1; }
 
-    /* BLAST controls only: keep the surrounding page styles unchanged. */
-    #blastCard .blast-controls,
-    #blastCard .blast-filters {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: end;
-      gap: 10px;
-      margin: 16px 0;
-    }
-    #blastCard [hidden] { display: none; }
-    #blastCard .blast-controls p,
-    #blastCard .blast-controls textarea { flex-basis: 100%; }
-    #blastCard .blast-filters label { display: grid; gap: 6px; }
-    #blastCard button,
-    #blastCard select,
-    #blastCard input,
-    #blastCard textarea {
-      box-sizing: border-box;
-      max-width: 100%;
-      min-width: 0;
-      font: inherit;
-      font-size: 14px;
-      border: 1px solid #cbd8ce;
-      border-radius: 8px;
-      padding: 10px 12px;
-      background: white;
-      color: #25382b;
-    }
-    #blastCard textarea { width: 100%; resize: vertical; }
-    #blastCard input[type="number"] { width: 180px; }
-    #blastCard input[type="file"] { width: 100%; }
-    .gene-action-button,
-    #blastCard button,
-    #blastCard input[type="file"]::file-selector-button {
+    .gene-action-button {
       background: #287a48;
       color: white;
       border: 1px solid #287a48;
@@ -150,18 +102,11 @@
       font-weight: 600;
       cursor: pointer;
     }
-    #blastCard input[type="file"]::file-selector-button { margin-right: 12px; }
-    .gene-action-button:hover:not(:disabled),
-    #blastCard button:hover:not(:disabled),
-    #blastCard input[type="file"]:not(:disabled)::file-selector-button:hover { background: #20633a; }
-    .gene-action-button:focus-visible,
-    #blastCard :is(button, select, input, textarea):focus-visible {
+    .gene-action-button:hover:not(:disabled) { background: #20633a; }
+    .gene-action-button:focus-visible {
       outline: 2px solid #287a48;
       outline-offset: 3px;
     }
-    #blastCard :disabled { opacity: .6; cursor: not-allowed; }
-    #blastCard [role="status"],
-    #blastGraphic [aria-label="Alignment details"] { overflow-wrap: anywhere; }
     .gene-detail-nav {
       display: flex;
       flex-wrap: wrap;
@@ -174,9 +119,6 @@
     .gene-detail-nav [role="status"] { flex-basis: 100%; overflow-wrap: anywhere; }
     @media (max-width: 600px) {
       .gene-detail-nav .gene-export-button { width: 100%; margin-left: 0; }
-      #blastCard .blast-controls > :is(button, select),
-      #blastCard .blast-filters > :is(label, button, span) { width: 100%; }
-      #blastCard input[type="number"] { width: 100%; }
     }
 
     .empty {
@@ -185,7 +127,6 @@
     }
 
     @media (max-width: 600px) {
-      header { padding: 18px; }
       .info-grid { grid-template-columns: 1fr; }
       .card { padding: 20px; }
       th, td { padding: 10px; }
@@ -360,15 +301,30 @@
   </style>
 
 <link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="site-nav.css">
 <script src="https://unpkg.com/cytoscape@3.31.0/dist/cytoscape.min.js"></script>   
 
 </head>
 
 <body>
 
-<header>
-  <div class="logo">🌽 MaizeGene</div>
-  <a href="index.html">Back to Home</a>
+<header class="home-header has-mobile-menu">
+  <a class="home-brand" href="index.html">
+    <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
+    MaizeGene
+  </a>
+  <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
+    aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+  <nav id="primary-navigation" class="site-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="search.html" aria-current="location">Gene Search</a>
+    <a href="trait.html">Candidate Gene Ranking</a>
+    <a href="ai.html">AI Assistant</a>
+    <a href="features.html">Features</a>
+    <a href="about.html">About</a>
+  </nav>
 </header>
 
 <main class="container">
@@ -533,99 +489,10 @@
   </p>
 </section>
 
- <!-- BLAST Sequence Alignment -->
-<section class="card" id="blastCard">
-  <h2>🧬 BLAST Sequence Alignment</h2>
-
-  <p>
-    Sequence similarity analysis for the selected maize gene.
-  </p >
-
-  <!-- NCBI BLAST Official Tool -->
-<div style="margin: 20px 0;">
-  <a
-    href="https://blast.ncbi.nlm.nih.gov/Blast.cgi"
-    target="_blank"
-    rel="noopener noreferrer"
-    style="
-      display: inline-block;
-      background: #287a48;
-      color: white;
-      padding: 12px 22px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
-    "
-  >
-    Run BLAST at NCBI ↗
-  </a >
-
-  <p style="
-    font-size: 13px;
-    color: #607568;
-    margin-top: 10px;
-  ">
-    Open the official NCBI BLAST tool to perform
-    nucleotide or protein sequence similarity searches.
-  </p >
-  <h3>BLAST Summary</h3>
-
-  <div class="info-grid">
-    <div>
-      <strong>Query ID</strong>
-      <p id="blastQueryId">—</p >
-    </div>
-
-    <div>
-      <strong>Database</strong>
-      <p id="blastDatabase">—</p >
-    </div>
-
-    <div>
-      <strong>Molecule Type</strong>
-      <p id="blastMoleculeType">—</p >
-    </div>
-
-    <div>
-      <strong>Program</strong>
-      <p id="blastProgram">—</p >
-    </div>
-
-    <div>
-      <strong>Query Length</strong>
-      <p id="blastQueryLength">—</p >
-    </div>
-  </div>
-
-  <h3>Graphic Summary</h3>
-  <div style="margin: 16px 0;">
-  <label for="blastFile" style="font-weight: 600;">
-    Import BLAST Results
-  </label>
-
-  <input
-    type="file"
-    id="blastFile"
-    accept=".tsv,.txt"
-    style="display:block; margin-top:10px;"
-  >
-
-  <p style="font-size:13px; color:#607568;">
-    Upload BLAST tabular results (.tsv or .txt).
-  </p >
-</div>
-
-  <div id="blastGraphic"
-       style="width:100%; min-height:180px;">
-    <p class="empty">
-      No BLAST results yet. Enter a sequence and run BLAST to view alignments.
-    </p >
-  </div>
-
-  <p id="blastStatus" class="empty" role="status">
-    Run NCBI BLAST or import a results file to view alignments.
-  </p >
-</section>
+  <section class="card" aria-labelledby="sequence-tools-title">
+    <h2 id="sequence-tools-title">Sequence similarity</h2>
+    <p><a href="blast.html">Open BLAST</a> to search with a DNA or protein sequence.</p>
+  </section>
   <section class="card">
     <h2>🌱 Associated Traits</h2>
     <p class="empty">
@@ -697,7 +564,6 @@
   </section>
 
 </main>
-<script src="gene-blast.js"></script>
 <script src="gene-homology.js"></script>
 <script src="gene-literature.js"></script>
 
@@ -1063,5 +929,6 @@ loadGene();
 <script src="gene-enhancements.js"></script>
 
 
+<script src="mobile-nav.js"></script>
 </body>
 </html>

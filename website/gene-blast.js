@@ -208,58 +208,25 @@ function initBlast() {
       });
     });
 
-    graphic.appendChild(svg);
+    const plot = document.createElement("div");
+    plot.className = "blast-plot";
+    plot.appendChild(svg);
+    graphic.appendChild(plot);
     graphic.appendChild(detail);
   }
 
-  // Explicit test mode only; normal pages keep the empty state from gene.html.
-  const demoMode = new URLSearchParams(location.search).get("blast_demo") === "1";
-  if (demoMode) {
-    // Initial demonstration data
-    const demoHits = [
-      {
-        name: "Demo hit A",
-        segments: [{start: 15, end: 1850, identity: 98.5, evalue: "1e-50", bitscore: 900}]
-      },
-      {
-        name: "Demo hit B",
-        segments: [
-          {start: 280, end: 810, identity: 95, evalue: "1e-30", bitscore: 500},
-          {start: 1120, end: 1700, identity: 93, evalue: "1e-25", bitscore: 450}
-        ]
-      },
-      {
-        name: "Demo hit C",
-        segments: [{start: 600, end: 720, identity: 90, evalue: "1e-10", bitscore: 150}]
-      }
-    ];
+  const form = document.getElementById("blastQuery");
+  const sequence = document.getElementById("blastSequence");
+  const program = document.getElementById("blastProgramSelect");
+  const run = document.getElementById("blastRun");
 
-    updateSummary({
-      blastQueryId: "DEMO_QUERY",
-      blastDatabase: "Demo maize sequences",
-      blastMoleculeType: "Nucleotide",
-      blastProgram: "blastn",
-      blastQueryLength: "2013 nt"
-    });
-
-    renderGraphic(
-      demoHits,
-      2013,
-      "DEMO DATA — Simulated alignments for layout testing only."
-    );
-
-    status.textContent =
-      "DEMO DATA — Run NCBI BLAST or import results to view actual alignments.";
-
+  function setQueryPending(pending) {
+    run.disabled = pending;
+    fileInput.disabled = pending;
+    sequence.disabled = pending;
+    program.disabled = pending;
   }
 
-  const controls = document.createElement("div");
-  controls.className = "blast-controls";
-  controls.innerHTML = '<p>Paste a maize sequence from a verified source. Running BLAST sends the sequence to NCBI to search Zea mays sequences, not just B73 v5.</p><textarea aria-label="Sequence" rows="5"></textarea><select aria-label="Program"><option>blastn</option><option>blastp</option></select><button type="button">Load gene sequence</button><button type="button">Run NCBI BLAST</button>';
-  graphic.before(controls);
-  const sequence = controls.querySelector("textarea");
-  const program = controls.querySelector("select");
-  const [load, run] = controls.querySelectorAll("button");
   async function remote(path, options) {
     const response = await fetch("/blast" + path, options);
     if (!response.ok) {
@@ -267,7 +234,7 @@ function initBlast() {
       const messages = {
         422: "Invalid sequence or request. Check the sequence and selected program.",
         429: "Requests are too frequent. Please wait before trying again.",
-        501: "Gene sequences are not available yet. Paste a sequence from a verified source.",
+        404: "This BLAST job is unavailable. Submit the sequence again.",
         502: "NCBI is temporarily unavailable. Please try again later."
       };
       const detail = typeof data.detail === "string" && !/[\u3400-\u9fff]/.test(data.detail) ? data.detail : "The BLAST request failed. Please try again.";
@@ -275,24 +242,25 @@ function initBlast() {
     }
     return response.json();
   }
-  load.onclick = async () => {
-    try {
-      const id = new URLSearchParams(location.search).get("id");
-      if (!id) throw new Error("No Gene ID was provided.");
-      const data = await remote("/sequence/" + encodeURIComponent(id));
-      sequence.value = data.sequence;
-      program.value = data.molecule === "protein" ? "blastp" : "blastn";
-    } catch (error) { status.textContent = error.message; }
-  };
-  run.onclick = async () => {
-    run.disabled = true; fileInput.disabled = true;
-    graphic.replaceChildren();
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const submittedProgram = program.value;
+    setQueryPending(true);
+    const emptyValue = "—";
+    updateSummary({
+      blastQueryId: emptyValue,
+      blastProgram: emptyValue,
+      blastDatabase: emptyValue,
+      blastQueryLength: emptyValue,
+      blastMoleculeType: emptyValue
+    });
+    graphic.textContent = "Waiting for NCBI results.";
     currentResult = undefined;
     filters.hidden = true;
     status.textContent = "Submitting to NCBI…";
     try {
-      const task = await remote("/jobs", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({sequence:sequence.value, program:program.value})});
-      updateSummary({blastQueryId:task.rid, blastProgram:program.value, blastDatabase:"NCBI Zea mays", blastQueryLength:"Pending", blastMoleculeType:program.value === "blastp" ? "Protein" : "Nucleotide"});
+      const task = await remote("/jobs", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({sequence:sequence.value, program:submittedProgram})});
+      updateSummary({blastQueryId:task.rid, blastProgram:submittedProgram, blastDatabase:"NCBI Zea mays", blastQueryLength:"Pending", blastMoleculeType:submittedProgram === "blastp" ? "Protein" : "Nucleotide"});
       let pollRetries = 0;
       const poll = async () => {
         try {
@@ -311,19 +279,25 @@ function initBlast() {
             setTimeout(poll,60000);
             return;
           }
+          graphic.textContent = "No alignments to display.";
           status.textContent = error.message + " | RID: " + task.rid;
         }
-        run.disabled = false; fileInput.disabled = false;
+        setQueryPending(false);
       };
       status.textContent = "NCBI BLAST is running | RID: " + task.rid + " | Checking every 60 seconds.";
       setTimeout(poll,60000);
-    } catch(error) { status.textContent = error.message; run.disabled = false; fileInput.disabled = false; }
-  };
+    } catch (error) {
+      graphic.textContent = "No alignments to display.";
+      status.textContent = error.message;
+      setQueryPending(false);
+    }
+  });
   // Import BLAST tabular results (standard outfmt 6)
   fileInput.addEventListener("change", async () => {
     const file = fileInput.files[0];
     if (!file) return;
 
+    setQueryPending(true);
     try {
       status.textContent = "Reading BLAST results...";
 
@@ -436,6 +410,9 @@ function initBlast() {
 
     } catch (error) {
       status.textContent = "Import failed: " + error.message;
+    } finally {
+      fileInput.value = "";
+      setQueryPending(false);
     }
   });
 }

@@ -6,11 +6,12 @@
   <meta name="description" content="Explore maize genes, functional annotations, and supporting scientific literature.">
   <title>MaizeGene | Functional Dictionary of Maize Genes</title>
   <link rel="stylesheet" href="responsive.css">
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="home.css?v=5">
+  <link rel="stylesheet" href="site-nav.css">
 </head>
-<body class="homepage">
+<body class="homepage landing-page">
   <header class="home-header has-mobile-menu">
-    <a class="home-brand" href="#home">
+    <a class="home-brand" href="index.html">
       <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
       MaizeGene
     </a>
@@ -19,17 +20,17 @@
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
     </button>
     <nav id="primary-navigation" class="site-nav" aria-label="Main navigation">
-      <a href="#home" aria-current="page">Home</a>
+      <a href="index.html" aria-current="page">Home</a>
       <a href="search.html">Gene Search</a>
       <a href="trait.html">Candidate Gene Ranking</a>
       <a href="ai.html">AI Assistant</a>
-      <a href="#features">Features</a>
-      <a href="#about">About</a>
+      <a href="features.html">Features</a>
+      <a href="about.html">About</a>
     </nav>
   </header>
 
   <main class="home-layout" id="home">
-    <section class="brand-panel" id="about" aria-labelledby="brand-title">
+    <section class="brand-panel" aria-labelledby="brand-title">
       <div>
         <h1 id="brand-title">MaizeGene</h1>
         <p class="brand-subtitle">Functional Dictionary of Maize Genes</p>
@@ -51,7 +52,7 @@
       </form>
       <p class="search-example">Example <button id="geneExample" type="button">Zm00001eb081920</button></p>
 
-      <div class="home-cards" id="features" role="group" aria-label="Core tools">
+      <div class="home-cards primary-tools" role="group" aria-label="Core tools">
         <a class="tool-card" href="search.html">
           <div class="tool-card-top">
             <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg></span>
@@ -66,55 +67,7 @@
             <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
           </div>
           <h3>Gene Search</h3>
-          <p>Retrieve gene information and genomic context</p>
-        </a>
-        <a class="tool-card" href="search.html">
-          <div class="tool-card-top">
-            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9ZM14 3v6h6M8 13h8m-8 4h6"/></svg></span>
-            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
-              <path class="diagram-guide" d="M12 24h86M12 38h86"/>
-              <path d="M53 14v8H23v9m30-9v9m0-9h30v9"/>
-              <rect class="diagram-fill" x="45" y="4" width="16" height="10" rx="3"/>
-              <rect class="diagram-fill" x="16" y="31" width="14" height="11" rx="3"/>
-              <rect class="diagram-accent" x="46" y="31" width="14" height="11" rx="3"/>
-              <rect class="diagram-fill" x="76" y="31" width="14" height="11" rx="3"/>
-            </svg>
-            <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
-          </div>
-          <h3>Functional Annotation</h3>
-          <p>GO terms and protein domains</p>
-          <span class="tool-hint">Open a gene to view annotations</span>
-        </a>
-        <a class="tool-card" href="search.html">
-          <div class="tool-card-top">
-            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h9m4 0h5M3 12h5m4 0h9M3 17h11m4 0h3"/></svg></span>
-            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
-              <path class="diagram-guide" d="M8 16h87M8 34h87"/>
-              <path d="M21 20v10m17-10v10m34-10v10m17-10v10"/>
-              <path class="diagram-fill" d="M15 12h12v8H15zm17 0h12v8H32zm34 0h12v8H66zm17 0h12v8H83zM15 30h12v8H15zm17 0h12v8H32zm34 0h12v8H66zm17 0h12v8H83z"/>
-              <path class="diagram-accent" d="M49 12h12v8H49z"/>
-              <path d="M51 34h8"/>
-            </svg>
-            <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
-          </div>
-          <h3>BLAST</h3>
-          <p>Sequence similarity search</p>
-          <span class="tool-hint">Open a gene to run BLAST</span>
-        </a>
-        <a class="tool-card" href="search.html">
-          <div class="tool-card-top">
-            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M12 7v9m-7 0v-5h14v5"/></svg></span>
-            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
-              <path class="diagram-guide" d="M8 14h89M8 26h89M8 38h89"/>
-              <path class="diagram-connector" d="M48 14v12l7 12m20-24-2 12 5 12"/>
-              <path class="diagram-fill" d="M13 11h14l4 3-4 3H13zm8 12h12l4 3-4 3H21zm-9 12h12l4 3-4 3H12zm55-24h16l4 3-4 3H67zm-4 12h16l4 3-4 3H63zm5 12h16l4 3-4 3H68z"/>
-              <path class="diagram-accent" d="M40 11h13l4 3-4 3H40zm0 12h13l4 3-4 3H40zm7 12h13l4 3-4 3H47z"/>
-            </svg>
-            <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
-          </div>
-          <h3>Pan-genome</h3>
-          <p>Homologs and gene families</p>
-          <span class="tool-hint">Open a gene to explore homologs</span>
+          <p>Retrieve gene information and genomic context.</p>
         </a>
         <a class="tool-card" href="trait.html">
           <div class="tool-card-top">
@@ -129,47 +82,79 @@
             <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
           </div>
           <h3>Candidate Gene Ranking</h3>
-          <p>Trait-related gene prediction</p>
-          <span class="tool-status">Integration pending</span>
+          <p>Explore precomputed trait-related candidate rankings.</p>
         </a>
-        <a class="tool-card" href="ai.html">
+        <a class="tool-card" href="blast.html">
           <div class="tool-card-top">
-            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 13a3 3 0 0 1-3 3H9l-5 4V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/><path d="m12 7 .8 2.2L15 10l-2.2.8L12 13l-.8-2.2L9 10l2.2-.8Z"/></svg></span>
+            <span class="tool-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h9m4 0h5M3 12h5m4 0h9M3 17h11m4 0h3"/></svg></span>
             <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46">
-              <path class="diagram-fill" d="M14 8h40a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H30l-9 7v-7h-7a5 5 0 0 1-5-5V13a5 5 0 0 1 5-5Z"/>
-              <path d="M27 17a4 4 0 1 1 7 3c-2 1-3 2-3 3m0 4h.1"/>
-              <path class="diagram-connector" d="M60 23h9"/>
-              <path class="diagram-paper" d="M70 11h14l9 9v17a3 3 0 0 1-3 3H71a3 3 0 0 1-3-3V14a3 3 0 0 1 2-3Zm14 0v9h9"/>
-              <path d="M74 25h12m-12 5h8"/>
-              <circle class="diagram-accent" cx="92" cy="37" r="5"/>
+              <path class="diagram-guide" d="M8 16h87M8 34h87"/>
+              <path d="M21 20v10m17-10v10m34-10v10m17-10v10"/>
+              <path class="diagram-fill" d="M15 12h12v8H15zm17 0h12v8H32zm34 0h12v8H66zm17 0h12v8H83zM15 30h12v8H15zm17 0h12v8H32zm34 0h12v8H66zm17 0h12v8H83z"/>
+              <path class="diagram-accent" d="M49 12h12v8H49z"/>
+              <path d="M51 34h8"/>
             </svg>
             <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
           </div>
-          <h3>AI Assistant</h3>
-          <p>AI-powered Q&amp;A for maize genes</p>
-          <span class="tool-status">Beta</span>
+          <h3>BLAST</h3>
+          <p>Search maize sequences for DNA or protein similarities.</p>
         </a>
       </div>
 
-      <a class="literature-panel" href="literature.html" hidden>
-        <div class="literature-heading">
-          <span class="literature-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></svg></span>
-          <div>
-            <h3>Literature Search</h3>
-            <p>Evidence support for gene function and trait association.</p>
-          </div>
-          <svg class="literature-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+      <section class="profile-tools" aria-labelledby="profile-tools-title">
+        <h3 id="profile-tools-title"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></svg>Gene profile tools</h3>
+        <div class="profile-grid">
+          <article>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46"><path d="M40 13v10H15v10m25-10v10m0-10h25v10"/><rect class="diagram-fill" x="34" y="3" width="12" height="10" rx="2"/><rect class="diagram-fill" x="9" y="33" width="12" height="10" rx="2"/><rect class="diagram-accent" x="34" y="33" width="12" height="10" rx="2"/><rect class="diagram-fill" x="59" y="33" width="12" height="10" rx="2"/></svg>
+            <h4>Functional Annotation</h4>
+            <p>GO terms and protein domains.</p>
+          </article>
+          <article>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46"><path d="M5 23h94"/><rect class="diagram-fill" x="7" y="17" width="14" height="12" rx="2"/><rect class="diagram-fill" x="25" y="17" width="14" height="12" rx="2"/><rect class="diagram-accent" x="43" y="17" width="14" height="12" rx="2"/><rect class="diagram-fill" x="61" y="17" width="14" height="12" rx="2"/><rect class="diagram-fill" x="79" y="17" width="14" height="12" rx="2"/></svg>
+            <h4>Pan-genome</h4>
+            <p>Gene family members and counts for B73 v5.</p>
+          </article>
+          <article>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46"><rect class="diagram-fill" x="34" y="15" width="31" height="28" rx="4"/><rect class="diagram-fill" x="9" y="3" width="31" height="28" rx="4"/></svg>
+            <h4>Orthologs</h4>
+            <p>Orthologous genes across species.</p>
+          </article>
+          <article>
+            <svg class="tool-diagram" aria-hidden="true" viewBox="0 0 104 46"><path class="diagram-guide" d="M4 13h76M4 33h76"/><path d="M4 13c8 0 9-7 15-7s7 7 14 7 8-7 15-7 8 7 15 7 8-7 15-7m-74 27c8 0 9-7 15-7s7 7 14 7 8-7 15-7 8 7 15 7 8-7 15-7"/></svg>
+            <h4>Transcripts</h4>
+            <p>Transcript models and genomic coordinates.</p>
+          </article>
         </div>
-        <ul class="literature-topics">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9ZM14 3v6h6M8 13h8m-8 4h6"/></svg> Publications</li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 3 8 0m-6 0v7l-5 7a2 2 0 0 0 1.6 3h10.8a2 2 0 0 0 1.6-3l-5-7V3M8 15h8"/></svg> Experimental Evidence</li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg> Trait Association</li>
-        </ul>
+      </section>
+
+      <a class="tool-card assistant-card" href="ai.html">
+        <svg class="panel-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H9l-6 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M6 11h.1m5.9 0h.1m5.9 0h.1"/></svg>
+        <h3>AI Assistant</h3>
+        <span class="tool-status">Preview</span>
+        <p>Question answering and evidence retrieval are pending integration.</p>
+        <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
       </a>
+
+      <div class="home-info-grid">
+        <a class="tool-card info-card" href="features.html">
+          <svg class="panel-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="8" height="8" rx="1"/><rect x="14" y="2" width="8" height="8" rx="1"/><rect x="2" y="14" width="8" height="8" rx="1"/><rect x="14" y="14" width="8" height="8" rx="1"/></svg>
+          <div><h3>Features</h3><p>An overview of the six modules and their current status.</p></div>
+          <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+        </a>
+        <a class="tool-card info-card" href="about.html">
+          <svg class="panel-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6m0-10h.01"/></svg>
+          <div><h3>About</h3><p>Project background, data resources, and the knowledge graph.</p></div>
+          <svg class="tool-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+        </a>
+      </div>
     </section>
   </main>
 
-  <footer class="home-footer">MaizeGene <span aria-hidden="true">&middot;</span> Functional Dictionary of Maize Genes</footer>
+  <footer class="home-footer">
+    <div><strong>MaizeGene</strong> <span class="footer-dictionary">Functional Dictionary of Maize Genes</span>
+      <a href="literature.html">Literature Search</a>
+    </div>
+  </footer>
 
   <script>
     const geneInput = document.getElementById("geneInput");

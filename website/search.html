@@ -17,22 +17,6 @@
       color: #25382b;
     }
 
-    header {
-      background: white;
-      padding: 20px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      box-shadow: 0 2px 12px #0000000d;
-    }
-
-    .logo {
-      font-size: 22px;
-      font-weight: bold;
-      color: #287a48;
-      text-decoration: none;
-    }
-
     a { color: #287a48; text-decoration: none; }
 
     .container {
@@ -118,21 +102,35 @@
     }
 
     @media (max-width: 600px) {
-      header { padding: 16px; }
       h1 { font-size: 25px; }
       .card { padding: 20px; }
     }
   </style>
 
 <link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="site-nav.css">
 
 </head>
 
 <body>
 
-<header>
-  <a class="logo" href="index.html">🌽 MaizeGene</a>
-  <a href="index.html">	Back to Home</a>
+<header class="home-header has-mobile-menu">
+  <a class="home-brand" href="index.html">
+    <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
+    MaizeGene
+  </a>
+  <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
+    aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+  <nav id="primary-navigation" class="site-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="search.html" aria-current="page">Gene Search</a>
+    <a href="trait.html">Candidate Gene Ranking</a>
+    <a href="ai.html">AI Assistant</a>
+    <a href="features.html">Features</a>
+    <a href="about.html">About</a>
+  </nav>
 </header>
 
 <main class="container">
@@ -376,5 +374,6 @@ showResults();
 </script>
 
 <script src="voice-input.js"></script>
+<script src="mobile-nav.js"></script>
 </body>
 </html>

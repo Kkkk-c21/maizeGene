@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about MaizeGene’s purpose, reference data, database structure, and research uses.">
+  <title>About | MaizeGene</title>
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="site-nav.css">
+  <style>
+    .home-layout { align-content: start; }
+    .brand-panel .brand-subtitle { margin-top: 0; }
+    .home-overview .page-intro {
+      max-width: 65ch;
+      margin: 12px 0 24px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .home-overview a {
+      color: var(--green);
+      font-weight: 650;
+      text-underline-offset: 3px;
+    }
+    .about-sections { display: grid; gap: 15px; }
+    .about-section {
+      padding: clamp(18px, 2.5vw, 30px);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+    }
+    .about-section h2 { font-size: 1.2rem; line-height: 1.3; }
+    .about-section p { margin-top: 8px; color: var(--muted); line-height: 1.65; }
+    .about-section dl {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+      gap: 12px;
+      margin: 15px 0 0;
+    }
+    .about-section dl > div { padding: 12px 14px; border-radius: 8px; background: var(--sage); }
+    .about-section dt { color: var(--muted); font-size: .875rem; }
+    .about-section dd { margin: 3px 0 0; font-weight: 650; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body class="homepage">
+  <header class="home-header has-mobile-menu">
+    <a class="home-brand" href="index.html">
+      <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
+      MaizeGene
+    </a>
+    <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
+      aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav id="primary-navigation" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="search.html">Gene Search</a>
+      <a href="trait.html">Candidate Gene Ranking</a>
+      <a href="ai.html">AI Assistant</a>
+      <a href="features.html">Features</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </header>
+
+  <main class="home-layout">
+    <aside class="brand-panel" aria-label="MaizeGene">
+      <p class="brand-subtitle">Functional Dictionary of Maize Genes</p>
+      <img class="brand-maize" src="home-maize.png" alt="" width="384" height="384">
+    </aside>
+
+    <section class="home-overview" aria-labelledby="page-title">
+      <h1 class="overview-title" id="page-title">About MaizeGene</h1>
+      <p class="page-intro">The Functional Dictionary of Maize Genes brings gene models, functional annotations, and comparative records together so researchers can investigate what maize genes may do.</p>
+
+      <div class="about-sections">
+        <section class="about-section" aria-labelledby="data-scope">
+          <h2 id="data-scope">Data scope</h2>
+          <p>The core dataset uses maize (<i>Zea mays</i>) B73 v5 gene models and annotation data from MaizeGDB. Gene profiles bring together genomic coordinates, transcripts, Gene Ontology terms, and protein domains where records are available.</p>
+          <dl>
+            <div>
+              <dt>Reference assembly</dt>
+              <dd>Zm-B73-REFERENCE-NAM-5.0</dd>
+            </div>
+            <div>
+              <dt>Gene annotation release</dt>
+              <dd>Zm00001eb.1</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="about-section" aria-labelledby="database-structure">
+          <h2 id="database-structure">Database structure</h2>
+          <p>The Neo4j graph uses the reference gene as the central record, with links to transcripts, ontology terms, protein domains, pan-gene families, and orthologs. Pan-gene membership in the graph is limited to B73 v5. Candidate gene rankings are served from a separate dataset.</p>
+        </section>
+
+        <section class="about-section" aria-labelledby="research-uses">
+          <h2 id="research-uses">Research uses</h2>
+          <p>Start with a known gene ID to find its genomic context and review annotations that can guide a functional hypothesis. Compare recorded orthologs or browse precomputed rankings to prioritize candidates for follow-up. Use the underlying evidence and experiments to evaluate these hypotheses.</p>
+          <p><a href="search.html">Look up a gene</a> or <a href="features.html">explore the available tools</a>.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="home-footer">MaizeGene <span aria-hidden="true">&middot;</span> Functional Dictionary of Maize Genes</footer>
+  <script src="mobile-nav.js"></script>
+</body>
+</html>

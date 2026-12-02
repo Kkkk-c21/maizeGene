@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search maize DNA or protein sequences with NCBI BLAST.">
+  <title>BLAST | MaizeGene</title>
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="site-nav.css">
+  <style>
+    .blast-layout { display: block; max-width: 1120px; }
+    .blast-intro { margin: 12px 0 22px; color: var(--muted); }
+    .blast-panel { margin-top: 16px; padding: clamp(16px, 2.5vw, 26px); border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+    .blast-panel h2 { margin-bottom: 12px; font-size: 1.25rem; }
+    .blast-field { display: grid; gap: 6px; }
+    .blast-actions, .blast-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin-top: 14px; }
+    .blast-filters { margin-bottom: 12px; }
+    .blast-filters[hidden] { display: none; }
+    .blast-filters label { display: grid; gap: 6px; }
+    .blast-layout :is(textarea, select, input, button) {
+      max-width: 100%; min-width: 0; padding: 9px 12px; border: 1px solid var(--line);
+      border-radius: 8px; background: #fff; color: var(--ink); font: inherit;
+    }
+    .blast-layout textarea { width: 100%; resize: vertical; font-family: ui-monospace, monospace; }
+    .blast-layout input[type="number"] { width: 100%; }
+    .blast-layout input[type="file"] { width: 100%; }
+    .blast-layout button { background: var(--green); color: white; font-weight: 650; }
+    .blast-layout button:disabled { opacity: .65; cursor: wait; }
+    .blast-layout #blastStatus { margin-top: 14px; color: var(--muted); overflow-wrap: anywhere; }
+    .blast-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr)); gap: 8px; margin: 0 0 16px; }
+    .blast-summary div { padding: 10px 12px; border-radius: 8px; background: var(--sage); }
+    .blast-summary dt { color: var(--muted); font-size: .875rem; }
+    .blast-summary dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+    .blast-plot { overflow-x: auto; }
+    .blast-plot > svg { width: 100%; min-width: 640px; height: auto; stroke: none; }
+    #blastGraphic { color: var(--muted); overflow-wrap: anywhere; }
+    .blast-import { max-width: 420px; margin-bottom: 12px; }
+    .blast-links { margin-top: 12px; }
+  </style>
+</head>
+<body class="homepage">
+  <header class="home-header has-mobile-menu">
+    <a class="home-brand" href="index.html">
+      <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
+      MaizeGene
+    </a>
+    <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
+      aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav id="primary-navigation" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="search.html">Gene Search</a>
+      <a href="trait.html">Candidate Gene Ranking</a>
+      <a href="ai.html">AI Assistant</a>
+      <a href="features.html">Features</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="home-layout blast-layout">
+    <h1 class="overview-title">BLAST</h1>
+    <p class="blast-intro">Submit a DNA or protein sequence to NCBI to search for similar sequences in maize (<i>Zea mays</i>).</p>
+
+    <section class="blast-panel" aria-labelledby="query-title">
+      <h2 id="query-title">Sequence query</h2>
+      <form id="blastQuery">
+        <div class="blast-field">
+          <label for="blastSequence">Sequence</label>
+          <textarea id="blastSequence" rows="6" required spellcheck="false" maxlength="110000"
+            aria-describedby="sequence-help" placeholder="Paste a single DNA or protein sequence"></textarea>
+          <p id="sequence-help">Paste a single sequence in plain text or FASTA format. The sequence is sent to NCBI when you run the search.</p>
+        </div>
+        <div class="blast-actions">
+          <div class="blast-field">
+            <label for="blastProgramSelect">Program</label>
+            <select id="blastProgramSelect">
+              <option value="blastn">blastn (DNA)</option>
+              <option value="blastp">blastp (protein)</option>
+            </select>
+          </div>
+          <button id="blastRun" type="submit">Run NCBI BLAST</button>
+        </div>
+      </form>
+      <p id="blastStatus" role="status">Run a search or import a results file to view alignments.</p>
+    </section>
+
+    <section class="blast-panel" aria-labelledby="results-title">
+      <h2 id="results-title">Results</h2>
+      <dl class="blast-summary">
+        <div><dt>Query ID</dt><dd id="blastQueryId">&mdash;</dd></div>
+        <div><dt>Database</dt><dd id="blastDatabase">&mdash;</dd></div>
+        <div><dt>Molecule type</dt><dd id="blastMoleculeType">&mdash;</dd></div>
+        <div><dt>Program</dt><dd id="blastProgram">&mdash;</dd></div>
+        <div><dt>Query length</dt><dd id="blastQueryLength">&mdash;</dd></div>
+      </dl>
+      <div class="blast-field blast-import">
+        <label for="blastFile">Import BLAST results</label>
+        <input type="file" id="blastFile" accept=".tsv,.txt" aria-describedby="import-help">
+        <p id="import-help">Use standard tabular output (outfmt 6) for a single query.</p>
+      </div>
+      <div id="blastGraphic"><p>No BLAST results yet.</p></div>
+    </section>
+    <p class="blast-links"><a href="https://blast.ncbi.nlm.nih.gov/Blast.cgi">Open the official NCBI BLAST site</a></p>
+  </main>
+  <footer class="home-footer">MaizeGene <span aria-hidden="true">&middot;</span> Functional Dictionary of Maize Genes</footer>
+  <script src="gene-blast.js"></script>
+  <script src="mobile-nav.js"></script>
+</body>
+</html>

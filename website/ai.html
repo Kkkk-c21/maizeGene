@@ -16,29 +16,6 @@ body {
   color: #263a2c;
 }
 
-header {
-
-  background: white;
-  padding: 20px 8%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  box-shadow: 0 2px 12px #0000000d;
-}
-
-.logo {
-  font-size: 22px;
-  font-weight: bold;
-  color: #287a48;
-  text-decoration: none;
-}
-
-nav a {
-  margin-left: 24px;
-  color: #43534a;
-  text-decoration: none;
-}
-
 main {
   max-width: 1050px;
   margin: 35px auto;
@@ -50,7 +27,6 @@ a { color: #287a48; }
 .muted { padding: 0 20px 16px; color: #718077; line-height: 1.8; }
 button, textarea { font: inherit; }
 :focus-visible { outline: 2px solid #287a48; outline-offset: 3px; }
-nav a[aria-current=page] { color: #287a48; font-weight: 600; }
 
 .subtitle {
   color: #728177;
@@ -150,8 +126,6 @@ button:hover { background: #1f623a; }
 }
 
 @media (max-width: 600px) {
-  header { padding: 0 16px; }
-  nav a { margin-left: 10px; font-size: 13px; }
   .messages { height: 380px; padding: 14px; }
   .message { max-width: 95%; }
   .input-area { padding: 12px; }
@@ -160,32 +134,28 @@ button:hover { background: #1f623a; }
 </style>
 
 <link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="site-nav.css">
 
 </head>
 
 <body>
 
-<header class="has-mobile-menu">
-  <a class="logo" href="index.html">🌽 MaizeGene</a>
-
-  <button
-    class="mobile-menu-toggle"
-    type="button"
-    aria-label="Open navigation menu"
-    aria-expanded="false"
-    aria-controls="ai-navigation"
-    data-menu-toggle
-  >
-    <span aria-hidden="true">☰</span>
+<header class="home-header has-mobile-menu">
+  <a class="home-brand" href="index.html">
+    <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
+    MaizeGene
+  </a>
+  <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
+    aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
   </button>
-
-  <nav id="ai-navigation" class="site-nav" aria-label="Primary navigation">
-    <a href="index.html#home">Home</a>
+  <nav id="primary-navigation" class="site-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
     <a href="search.html">Gene Search</a>
-    <a href="ai.html" aria-current="page">AI Research Assistant</a>
-    <a href="index.html#features">Features</a>
-    <a href="index.html#about">About</a>
     <a href="trait.html">Candidate Gene Ranking</a>
+    <a href="ai.html" aria-current="page">AI Assistant</a>
+    <a href="features.html">Features</a>
+    <a href="about.html">About</a>
   </nav>
 </header>
 
