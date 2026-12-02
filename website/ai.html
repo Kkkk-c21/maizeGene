@@ -193,13 +193,41 @@ button:hover { background: #1f623a; }
 
 <h1>🤖 AI Research Assistant</h1>
 <p class="subtitle">
-  Question answering and evidence retrieval are unavailable in this deployment.
+  Explore maize gene functions, genetic mechanisms,
+  candidate genes and scientific evidence.
 </p>
 
 <div class="chat">
   <div class="chat-header">
     <strong>MaizeGene Research Assistant</strong>
-    <p id="ai-service-status">AI service not configured.</p>
+    <p id="ai-service-status">Checking AI service...</p>
+  </div>
+
+  <div class="messages" id="messages" aria-live="polite">
+    <div class="message assistant">Welcome to MaizeGene!
+Ask me about maize genes, biological functions,
+agronomic traits or scientific evidence.</div>
+  </div>
+
+  <div class="input-area" style="align-items:center;flex-wrap:wrap">
+    <label for="qa-mode">Mode:</label>
+    <select id="qa-mode">
+      <option value="auto">AI Research Assistant</option>
+      <option value="evidence">Evidence Only</option>
+    </select>
+
+    <label for="retrieval-mode">Retrieval:</label>
+    <select id="retrieval-mode">
+      <option value="hybrid">Hybrid</option>
+      <option value="structured">Structured</option>
+    </select>
+  </div>
+
+  <div class="input-area">
+    <textarea id="question" maxlength="2000"
+      placeholder="Ask a question about maize..."
+      aria-label="Research question"></textarea>
+    <button id="send-button" type="button">Send</button>
   </div>
 </div>
 
@@ -211,5 +239,371 @@ button:hover { background: #1f623a; }
 </main>
 
 <script src="mobile-nav.js"></script>
+
+<script>
+const messages = document.getElementById("messages");
+const question = document.getElementById("question");
+const send = document.getElementById("send-button");
+const statusText = document.getElementById("ai-service-status");
+
+function addMessage(role, content) {
+    const div = document.createElement("div");
+    div.className = "message " + role;
+    div.textContent = content;
+    messages.appendChild(div);
+    messages.scrollTop = messages.scrollHeight;
+    return div;
+}
+
+async function checkService() {
+    try {
+        const response = await fetch("/api/v1/qa/capabilities");
+        if (!response.ok) throw new Error("Service unavailable");
+        const data = await response.json();
+
+        statusText.textContent = data.local_generation_configured
+            ? "AI configured | " + data.generation_model
+            : "Evidence retrieval mode";
+    } catch {
+        statusText.textContent = "AI service unavailable";
+    }
+}
+
+function showEvidence(container, evidence) {
+    if (!Array.isArray(evidence) || !evidence.length) return;
+
+    const details = document.createElement("details");
+    details.style.marginTop = "15px";
+
+    const summary = document.createElement("summary");
+    summary.textContent = "Scientific evidence (" + evidence.length + ")";
+    details.appendChild(summary);
+
+    for (const item of evidence) {
+        const card = document.createElement("div");
+        card.style.cssText =
+            "border-top:1px solid #dcebe0;padding:12px 0;font-size:13px";
+
+        const title = document.createElement("strong");
+        title.textContent =
+            "[" + (item.citation_id || "Source") + "] "
+            + (item.evidence_category || item.evidence_type || "");
+        card.appendChild(title);
+
+        const content = document.createElement("div");
+        content.textContent = item.display_text || "";
+        card.appendChild(content);
+
+        if (item.source_url) {
+            try {
+                const url = new URL(item.source_url);
+                if (["https:", "http:"].includes(url.protocol)) {
+                    const link = document.createElement("a");
+                    link.href = url.href;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    link.textContent = item.doi
+                        ? "DOI: " + item.doi
+                        : "View source";
+                    card.appendChild(link);
+                }
+            } catch {}
+        }
+
+        details.appendChild(card);
+    }
+
+    container.appendChild(details);
+}
+
+
+function renderMarkdown(container, content) {
+    container.replaceChildren();
+
+    function inline(parent, value) {
+        const parts = value.split(/(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g);
+
+        for (const part of parts) {
+            let node;
+
+            if (part.startsWith("**") && part.endsWith("**")) {
+                node = document.createElement("strong");
+                node.textContent = part.slice(2, -2);
+            } else if (part.startsWith("*") && part.endsWith("*")) {
+                node = document.createElement("em");
+                node.textContent = part.slice(1, -1);
+            } else if (part.startsWith("`") && part.endsWith("`")) {
+                node = document.createElement("code");
+                node.textContent = part.slice(1, -1);
+            } else {
+                node = document.createTextNode(part);
+            }
+
+            parent.appendChild(node);
+        }
+    }
+
+    let list = null;
+
+    for (const raw of content.split(/\r?\n/)) {
+        const line = raw.trim();
+        if (!line) {
+            list = null;
+            continue;
+        }
+
+        const heading = line.match(/^(#{1,6})\s+(.+)$/);
+        const bullet = line.match(/^[-*]\s+(.+)$/);
+        const ordered = line.match(/^\d+\.\s+(.+)$/);
+
+        if (bullet || ordered) {
+            const tag = ordered ? "ol" : "ul";
+
+            if (!list || list.tagName.toLowerCase() !== tag) {
+                list = document.createElement(tag);
+                list.style.cssText = "margin:8px 0;padding-left:22px";
+                container.appendChild(list);
+            }
+
+            const li = document.createElement("li");
+            inline(li, (bullet || ordered)[1]);
+            list.appendChild(li);
+            continue;
+        }
+
+        list = null;
+
+        const node = document.createElement(heading ? "h3" : "p");
+        node.style.margin = "8px 0";
+
+        if (heading) node.style.color = "#287a48";
+
+        inline(node, heading ? heading[2] : line);
+        container.appendChild(node);
+    }
+}
+
+
+let previousGene = null;
+let lastAnswer = null;
+
+
+function resolveQuestion(text) {
+    const explicit = /Zm00001(?:eb\d{6}|d\d{6})/i;
+
+    if (explicit.test(text) || !previousGene) {
+        return text;
+    }
+
+    const reference = /^(\u5b83|\u8be5\u57fa\u56e0|\u8fd9\u4e2a\u57fa\u56e0|\u4e0a\u8ff0\u57fa\u56e0|its\b|it\b|this gene\b)/i;
+
+    if (reference.test(text)) {
+        return text.replace(reference, previousGene);
+    }
+
+    const followup = /^(\u5177\u4f53\u673a\u5236\u662f\u4ec0\u4e48|\u8c03\u63a7\u673a\u5236\u662f\u4ec0\u4e48|\u6709\u4ec0\u4e48(?:\u5b9e\u9a8c)?\u8bc1\u636e|\u6709\u4ec0\u4e48\u529f\u80fd|what is the mechanism|what is the evidence)[?!.\u3002\uff1f\uff01]*$/i;
+
+    if (followup.test(text)) {
+        return previousGene + " " + text;
+    }
+
+    return text;
+}
+
+const newChat = document.createElement("button");
+newChat.type = "button";
+newChat.textContent = "New conversation";
+newChat.style.cssText =
+    "margin-top:12px;padding:8px 15px;font-size:13px";
+
+statusText.parentElement.appendChild(newChat);
+
+newChat.addEventListener("click", () => {
+    if (send.disabled) return;
+
+    previousGene = null;
+    lastAnswer = null;
+    messages.replaceChildren();
+
+    addMessage(
+        "assistant",
+        "New conversation started. Ask a research question."
+    );
+});
+
+async function askQuestion() {
+    const text = question.value.trim();
+    
+    if (!text || send.disabled) return;
+
+
+    const switchLanguage = /^(?:\u8bf7)?(?:\u7528|\u6539\u7528|\u6362\u6210)?(\u4e2d\u6587|\u6c49\u8bed|\u82f1\u6587|\u82f1\u8bed)(?:\u56de\u7b54|\u89e3\u91ca|\u56de\u590d)?[.!????]*$|^(?:answer|reply) in (chinese|english)[.!?]*$/i.exec(text);
+
+    if (switchLanguage) {
+        addMessage("user", text);
+        question.value = "";
+
+        if (!lastAnswer) {
+            addMessage("assistant", "No previous answer to translate.");
+            return;
+        }
+
+        const language = (
+            /[\u4e2d\u6c49]/.test(text) || /chinese/i.test(text)
+        ) ? "zh" : "en";
+
+        send.disabled = true;
+        const pending = addMessage("assistant", "Translating...");
+
+        try {
+            const response = await fetch("/api/v1/qa/translate", {
+                method: "POST",
+                headers: {"Content-Type": "application/json"},
+                body: JSON.stringify({
+                    text: lastAnswer.answer,
+                    language: language
+                })
+            });
+
+            if (!response.ok) {
+                throw new Error("HTTP " + response.status);
+            }
+
+            const data = await response.json();
+
+            renderMarkdown(pending, data.answer);
+            showEvidence(pending, lastAnswer.evidence);
+
+            const note = document.createElement("div");
+            note.style.cssText =
+                "font-size:11px;color:#888;margin-top:12px";
+
+            note.textContent =
+                "AI translation | Original evidence retained. "
+                + "Scientific accuracy requires review.";
+
+            pending.appendChild(note);
+
+        } catch (error) {
+            pending.textContent =
+                "Translation failed: " + error.message;
+        } finally {
+            send.disabled = false;
+            messages.scrollTop = messages.scrollHeight;
+        }
+
+        return;
+    }
+
+    const resolvedQuestion = resolveQuestion(text);
+
+
+    addMessage("user", text);
+    question.value = "";
+    send.disabled = true;
+    send.textContent = "Searching...";
+
+    const pending = addMessage(
+        "assistant",
+        "Retrieving scientific evidence..."
+    );
+
+    try {
+        const response = await fetch("/api/v1/qa/answer", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({
+                question: resolvedQuestion,
+                retrieval_mode:
+                    document.getElementById("retrieval-mode").value,
+                max_evidence: 12,
+                mode: document.getElementById("qa-mode").value
+            })
+        });
+
+        if (!response.ok) {
+            throw new Error("HTTP " + response.status);
+        }
+
+        const data = await response.json();
+
+        
+        renderMarkdown(
+            pending,
+            (data.answer || "No answer returned.")
+                .replace(/<span[^>]*>[\s\S]*?<\/span>/gi, "")
+                .trim()
+        );
+
+        
+        const genes = Array.isArray(data.gene_ids)
+            ? data.gene_ids : [];
+
+        previousGene = (
+            data.status === "EVIDENCE_FOUND"
+            && genes.length === 1
+        ) ? genes[0] : null;
+
+        
+        if (data.answer && data.status === "EVIDENCE_FOUND") {
+            lastAnswer = {
+                answer: data.answer
+                    .replace(/<span[^>]*>[\s\S]*?<\/span>/gi, "")
+                    .trim(),
+                evidence: data.evidence || []
+            };
+        } else {
+            lastAnswer = null;
+        }
+
+        showEvidence(pending, data.evidence);
+
+
+
+        const meta = document.createElement("div");
+        meta.style.cssText =
+            "font-size:11px;color:#888;margin-top:12px";
+
+        meta.textContent = data.generation_used
+            ? "AI generated | " + (data.generation_model || "")
+            : "Retrieved evidence | No AI generation";
+
+        if (data.evidence_truncated) {
+            meta.textContent += " | Evidence list limited";
+        }
+
+        if (data.source_warnings?.length) {
+            meta.textContent += " | Source warnings: "
+                + data.source_warnings.map(x => x.code).join(", ");
+        }
+
+        if (data.answer_disclaimer?.text) {
+            meta.textContent += "\n" + data.answer_disclaimer.text;
+        }
+
+        pending.appendChild(meta);
+
+    } catch (error) {
+        pending.textContent =
+            "Unable to complete the request: " + error.message;
+    } finally {
+        send.disabled = false;
+        send.textContent = "Send";
+        messages.scrollTop = messages.scrollHeight;
+        question.focus();
+    }
+}
+
+send.addEventListener("click", askQuestion);
+
+question.addEventListener("keydown", event => {
+    if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
+        event.preventDefault();
+        askQuestion();
+    }
+});
+
+checkService();
+</script>
 </body>
 </html>
