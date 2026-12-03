@@ -5,58 +5,44 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Research Assistant | MaizeGene</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/maizegene-favicon-32.png">
 
 <style>
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: "Microsoft YaHei", Arial, sans-serif;
-  background: #f5f8f4;
-  color: #263a2c;
-}
-
-main {
-  max-width: 1050px;
-  margin: 35px auto;
-  padding: 0 20px;
-}
-
-h1 { font-size: 32px; margin-bottom: 8px; }
-a { color: #287a48; }
-.muted { padding: 0 20px 16px; color: #718077; line-height: 1.8; }
-button, textarea { font: inherit; }
-:focus-visible { outline: 2px solid #287a48; outline-offset: 3px; }
-
-.subtitle {
-  color: #728177;
-  line-height: 1.8;
-}
+.muted { padding: 0 20px 16px; color: var(--muted); line-height: 1.8; }
 
 .chat {
-  background: white;
-  border-radius: 14px;
-  box-shadow: 0 4px 16px #00000008;
   overflow: hidden;
-  margin-top: 25px;
+  margin-top: 20px;
 }
 
 .chat-header {
   padding: 20px 25px;
-  background: #e9f5ec;
-  border-bottom: 1px solid #dcebe0;
+  background: var(--sage);
+  border-bottom: 1px solid var(--line);
 }
 
 .chat-header strong {
-  color: #287a48;
+  color: var(--green);
   font-size: 18px;
 }
 
 .chat-header p {
   margin: 8px 0 0;
   font-size: 13px;
-  color: #65766b;
+  color: var(--muted);
 }
+
+.chat-header button {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--green);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.chat-header button:hover { background: var(--paper); }
 
 .messages {
   height: 440px;
@@ -83,67 +69,45 @@ button, textarea { font: inherit; }
 
 .user {
   align-self: flex-end;
-  background: #287a48;
+  background: var(--green);
   color: white;
 }
 
 .input-area {
   padding: 20px;
-  border-top: 1px solid #edf0ed;
+  border-top: 1px solid var(--line);
   display: flex;
   gap: 12px;
 }
 
 textarea {
   flex: 1;
-  min-width: 0;
   height: 65px;
   resize: vertical;
-  padding: 14px;
-  border: 1px solid #d9e5dc;
-  border-radius: 10px;
-  font: inherit;
-}
-
-button {
-  background: #287a48;
-  color: white;
-  border: none;
-  border-radius: 10px;
-  padding: 0 25px;
-  cursor: pointer;
-}
-
-button:hover { background: #1f623a; }
-
-.notice {
-  background: #fff5df;
-  padding: 16px;
-  border-radius: 10px;
-  margin-top: 20px;
-  color: #81622d;
-  line-height: 1.8;
 }
 
 @media (max-width: 600px) {
   .messages { height: 380px; padding: 14px; }
   .message { max-width: 95%; }
   .input-area { padding: 12px; }
-  button { padding: 0 15px; }
+  .input-area:has(#qa-mode) {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+  }
 }
 </style>
 
 <link rel="stylesheet" href="responsive.css">
 <link rel="stylesheet" href="site-nav.css">
+<link rel="stylesheet" href="functional-pages.css">
 
 </head>
 
-<body>
+<body class="function-page">
 
 <header class="home-header has-mobile-menu">
   <a class="home-brand" href="index.html">
-    <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
-    MaizeGene
+    <img class="brand-wordmark" src="assets/brand/maizegene-wordmark.png" alt="MaizeGene" width="2048" height="682">
   </a>
   <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
     aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
@@ -161,7 +125,7 @@ button:hover { background: #1f623a; }
 
 <main>
 
-<h1>🤖 AI Research Assistant</h1>
+<h1>AI Research Assistant</h1>
 <p class="subtitle">
   Explore maize gene functions, genetic mechanisms,
   candidate genes and scientific evidence.

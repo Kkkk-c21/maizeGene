@@ -6,118 +6,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gene Search | MaizeGene</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/maizegene-favicon-32.png">
 
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: "Microsoft YaHei", Arial, sans-serif;
-      background: #f5f8f4;
-      color: #25382b;
-    }
-
-    a { color: #287a48; text-decoration: none; }
-
-    .container {
-      max-width: 1100px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-
-    h1 { font-size: 30px; }
-
-    .subtitle { color: #718076; }
-
-    .search-box {
-      display: flex;
-      background: white;
-      border-radius: 12px;
-      overflow: hidden;
-      margin: 25px 0;
-      box-shadow: 0 4px 16px #0000000a;
-    }
-
-    input {
-      flex: 1;
-      min-width: 0;
-      border: none;
-      padding: 18px;
-      font-size: 16px;
-      outline: none;
-    }
-
-    button {
-      background: #287a48;
-      color: white;
-      border: none;
-      padding: 0 28px;
-      cursor: pointer;
-    }
-
-    button:hover { background: #1b6037; }
-
-    .card {
-      background: white;
-      padding: 25px;
-      border-radius: 14px;
-      margin-top: 20px;
-      box-shadow: 0 4px 16px #00000008;
-    }
-
-    .card h2 {
-      color: #287a48;
-      margin-top: 0;
-    }
-
-    .tag {
-      display: inline-block;
-      padding: 6px 12px;
-      background: #e6f3e9;
-      color: #287a48;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-
-    .button-link {
-      display: inline-block;
-      margin-top: 15px;
-      background: #287a48;
-      color: white;
-      padding: 11px 20px;
-      border-radius: 8px;
-    }
-
-    .notice {
-      background: #fff5df;
-      border-left: 4px solid #d6a14b;
-      padding: 15px;
-      border-radius: 8px;
-      line-height: 1.8;
-    }
-
-    .muted {
-      color: #718076;
-      line-height: 1.8;
-    }
-
-    @media (max-width: 600px) {
-      h1 { font-size: 25px; }
-      .card { padding: 20px; }
-    }
-  </style>
 
 <link rel="stylesheet" href="responsive.css">
 <link rel="stylesheet" href="site-nav.css">
+<link rel="stylesheet" href="functional-pages.css">
 
 </head>
 
-<body>
+<body class="function-page">
 
 <header class="home-header has-mobile-menu">
   <a class="home-brand" href="index.html">
-    <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
-    MaizeGene
+    <img class="brand-wordmark" src="assets/brand/maizegene-wordmark.png" alt="MaizeGene" width="2048" height="682">
   </a>
   <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
     aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
@@ -135,21 +37,18 @@
 
 <main class="container">
 
-  <h1>🔍 Gene Search Results</h1>
+  <h1>Gene Search Results</h1>
   <p class="subtitle">Search maize genes and associated functional information.</p>
 
   <div class="search-box">
-    <input id="searchInput"
-       placeholder="Enter a gene ID or keyword"
-       onkeydown="if(event.key === 'Enter') doSearch()">
+    <input id="searchInput" placeholder="Enter a gene ID or keyword">
     <button onclick="doSearch()">Search</button>
   </div> 
 
-<p class="muted">
+<p class="search-example">
   Example:
   <button
     type="button"
-    style="background: transparent; color: #287a48; border: none; padding: 0; font: inherit; font-weight: 600; cursor: pointer;"
     onclick="document.getElementById('searchInput').value='Zm00001eb081920'">
     Zm00001eb081920
   </button>
@@ -171,28 +70,41 @@
 
 
 <script>
-const params = new URLSearchParams(window.location.search);
-const keyword = params.get("q") || "";
-
 const input = document.getElementById("searchInput");
-const summary = document.getElementById("searchSummary");
-const results = document.getElementById("results");
-
-input.value = keyword;
+let summary = document.getElementById("searchSummary");
+let results = document.getElementById("results");
 
 function doSearch() {
   const value = input.value.trim();
   if (!value) {
+    resetResultArea();
     summary.textContent = "Please enter a gene ID.";
-    results.replaceChildren();
     return;
   }
 
-  window.location.href =
-    "search.html?q=" + encodeURIComponent(value);
+  const query = "?q=" + encodeURIComponent(value);
+  if (window.location.search !== query) history.pushState(null, "", query);
+  renderSearchFromUrl();
 }
 
-function showMessage(titleText, description) {
+function resetResultArea() {
+  // An earlier lookup may finish after this search. Its nodes are now detached.
+  const nextSummary = summary.cloneNode();
+  const nextResults = results.cloneNode();
+  summary.replaceWith(nextSummary);
+  results.replaceWith(nextResults);
+  summary = nextSummary;
+  results = nextResults;
+}
+
+function renderSearchFromUrl() {
+  const keyword = new URLSearchParams(window.location.search).get("q") || "";
+  input.value = keyword;
+  resetResultArea();
+  showResults(keyword, summary, results);
+}
+
+function showMessage(results, titleText, description) {
   const card = document.createElement("div");
   card.className = "card";
 
@@ -207,7 +119,7 @@ function showMessage(titleText, description) {
   results.replaceChildren(card);
 }
 
-async function showResults() {
+async function showResults(keyword, summary, results) {
   if (!keyword.trim()) {
     summary.textContent = "Enter a gene ID to search.";
     return;
@@ -217,7 +129,7 @@ async function showResults() {
   results.replaceChildren();
 
 if (!/^Zm\d{5}eb\d{6}$/i.test(keyword.trim())) {
-  await showSemanticResults(keyword.trim());
+  await showSemanticResults(keyword.trim(), summary, results);
   return;
 
 }
@@ -229,6 +141,7 @@ if (!/^Zm\d{5}eb\d{6}$/i.test(keyword.trim())) {
     if (response.status === 404) {
       summary.textContent = "No matching gene found.";
       showMessage(
+        results,
         "Gene Not Found",
         "No matching gene ID was found. Please check the ID."
       );
@@ -278,13 +191,14 @@ if (!/^Zm\d{5}eb\d{6}$/i.test(keyword.trim())) {
   } catch (error) {
     summary.textContent = "Search failed.";
     showMessage(
+      results,
       "Unable to query database",
       "Please check the backend service. " + error.message
     );
   }
 }
 
-async function showSemanticResults(query) {
+async function showSemanticResults(query, summary, results) {
   summary.textContent = "Searching maize genes by semantic similarity...";
   results.replaceChildren();
 
@@ -303,6 +217,7 @@ async function showSemanticResults(query) {
     if (response.status === 503) {
       summary.textContent = "Semantic keyword search is currently unavailable.";
       showMessage(
+        results,
         "Gene ID search is available",
         "Semantic search needs gene vector files and an embedding service. Enter a full Gene ID such as Zm00001eb081920."
       );
@@ -321,7 +236,7 @@ async function showSemanticResults(query) {
       data.total_genes + " maize genes.";
 
     if (genes.length === 0) {
-      showMessage("No candidates", "No semantic matches were returned.");
+      showMessage(results, "No candidates", "No semantic matches were returned.");
       return;
     }
 
@@ -360,6 +275,7 @@ async function showSemanticResults(query) {
   } catch {
     summary.textContent = "Semantic search failed.";
     showMessage(
+      results,
       "Unable to perform semantic search",
       "Try again later or search for a full Gene ID such as Zm00001eb081920."
     );
@@ -370,7 +286,8 @@ input.addEventListener("keydown", function(event) {
   if (event.key === "Enter") doSearch();
 });
 
-showResults();
+window.addEventListener("popstate", renderSearchFromUrl);
+renderSearchFromUrl();
 </script>
 
 <script src="voice-input.js"></script>

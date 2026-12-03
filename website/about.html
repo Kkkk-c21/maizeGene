@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Learn about MaizeGene’s purpose, reference data, database structure, and research uses.">
   <title>About | MaizeGene</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/maizegene-favicon-32.png">
   <link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="home.css">
   <link rel="stylesheet" href="site-nav.css">
   <style>
-    .home-layout { align-content: start; }
-    .brand-panel .brand-subtitle { margin-top: 0; }
+    .home-layout { grid-template-columns: minmax(0, 1fr); align-content: start; }
     .home-overview .page-intro {
       max-width: 65ch;
       margin: 12px 0 24px;
@@ -45,8 +45,7 @@
 <body class="homepage">
   <header class="home-header has-mobile-menu">
     <a class="home-brand" href="index.html">
-      <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
-      MaizeGene
+      <img class="brand-wordmark" src="assets/brand/maizegene-wordmark.png" alt="MaizeGene" width="2048" height="682">
     </a>
     <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
       aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
@@ -63,11 +62,6 @@
   </header>
 
   <main class="home-layout">
-    <aside class="brand-panel" aria-label="MaizeGene">
-      <p class="brand-subtitle">Functional Dictionary of Maize Genes</p>
-      <img class="brand-maize" src="home-maize.png" alt="" width="384" height="384">
-    </aside>
-
     <section class="home-overview" aria-labelledby="page-title">
       <h1 class="overview-title" id="page-title">About MaizeGene</h1>
       <p class="page-intro">The Functional Dictionary of Maize Genes brings gene models, functional annotations, and comparative records together so researchers can investigate what maize genes may do.</p>

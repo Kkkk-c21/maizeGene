@@ -140,15 +140,13 @@ async function loadGeneHomology() {
   // Create pagination controls
   function createPanPager(previousText, nextText) {
     const container = document.createElement("div");
-    container.style.cssText =
-      "display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0;";
+    container.className = "gene-pager";
 
     const previous = document.createElement("button");
     previous.type = "button";
     previous.textContent = previousText;
 
     const info = document.createElement("span");
-    info.style.color = "#607568";
 
     const next = document.createElement("button");
     next.type = "button";
@@ -359,8 +357,7 @@ async function loadGeneHomology() {
 
   // Create controls
   const controls = document.createElement("form");
-  controls.style.cssText =
-    "display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0;";
+  controls.className = "gene-filter";
 
   const speciesLabel = document.createElement("label");
   speciesLabel.textContent = "Filter by species:";
@@ -370,14 +367,10 @@ async function loadGeneHomology() {
   speciesInput.id = "orthologSpeciesFilter";
   speciesInput.type = "text";
   speciesInput.placeholder = "e.g. Oryza sativa";
-  speciesInput.style.cssText =
-    "padding:9px;border:1px solid #cbd8ce;border-radius:6px;";
 
   const filterButton = document.createElement("button");
   filterButton.type = "submit";
   filterButton.textContent = "Apply Filter";
-  filterButton.style.cssText =
-    "padding:9px 16px;background:#287a48;color:white;border:0;border-radius:6px;cursor:pointer;";
 
   controls.append(speciesLabel, speciesInput, filterButton);
 
@@ -385,8 +378,7 @@ async function loadGeneHomology() {
   list.className = "annotation-list";
 
   const pagination = document.createElement("div");
-  pagination.style.cssText =
-    "display:flex;align-items:center;gap:14px;margin-top:16px;";
+  pagination.className = "gene-pager";
 
   const previousButton = document.createElement("button");
   previousButton.type = "button";

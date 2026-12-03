@@ -369,7 +369,18 @@
   font: 700 clamp(1.1rem, 1.6vw, 1.4rem)/1.25 Georgia, "Times New Roman", serif;
 }
 .landing-page .brand-description { margin-top: 24px; font-size: clamp(1rem, 1.24vw, 1.125rem); line-height: 1.55; }
-.landing-page .brand-maize { width: min(100%, 242px); }
+.landing-page .brand-maize { width: 100%; min-width: 0; }
+
+@media (width > 820px) {
+  .landing-page .brand-maize {
+    flex: 1 1 0;
+    min-height: 0;
+    object-fit: cover;
+    object-position: left center;
+    mask-image: linear-gradient(to bottom, transparent, #000 5%, #000 90%, transparent);
+  }
+}
+
 .landing-page .overview-title::after { content: none; }
 .landing-page .home-search { padding: 4px; border-color: var(--line); box-shadow: none; }
 .landing-page .home-search button[type="submit"] {

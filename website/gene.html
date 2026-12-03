@@ -4,314 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gene Details - MaizeGene</title>
-
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: "Microsoft YaHei", Arial, sans-serif;
-      background: #f5f8f4;
-      color: #25382b;
-    }
-
-    a {
-      color: #287a48;
-      text-decoration: none;
-    }
-
-    .container {
-      max-width: 1100px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 22px;
-    }
-
-    .card {
-      background: white;
-      border-radius: 14px;
-      padding: 28px;
-      margin-bottom: 22px;
-      box-shadow: 0 4px 16px #00000008;
-    }
-
-    h1 { margin: 12px 0; }
-    h2 { font-size: 20px; color: #287a48; }
-
-    .tag {
-      display: inline-block;
-      background: #e4f3e8;
-      color: #287a48;
-      padding: 7px 12px;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-
-    .warning {
-      background: #fff5df;
-      border-left: 4px solid #d6a14b;
-      padding: 15px;
-      border-radius: 6px;
-      margin-top: 20px;
-      line-height: 1.8;
-    }
-
-    .info-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
-
-    .label {
-      color: #859188;
-      font-size: 14px;
-      margin-bottom: 7px;
-    }
-
-    .value {
-      font-size: 16px;
-      overflow-wrap: anywhere;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 15px;
-    }
-
-    th, td {
-      padding: 15px;
-      text-align: left;
-      border-bottom: 1px solid #e9eee9;
-    }
-
-    th { background: #f0f7f1; }
-
-    .gene-action-button {
-      background: #287a48;
-      color: white;
-      border: 1px solid #287a48;
-      border-radius: 8px;
-      padding: 10px 16px;
-      font: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .gene-action-button:hover:not(:disabled) { background: #20633a; }
-    .gene-action-button:focus-visible {
-      outline: 2px solid #287a48;
-      outline-offset: 3px;
-    }
-    .gene-detail-nav {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 14px;
-      margin: 16px 0;
-    }
-    .gene-detail-nav .gene-export-button { margin-left: auto; }
-    .gene-detail-nav [role="status"]:empty { display: none; }
-    .gene-detail-nav [role="status"] { flex-basis: 100%; overflow-wrap: anywhere; }
-    @media (max-width: 600px) {
-      .gene-detail-nav .gene-export-button { width: 100%; margin-left: 0; }
-    }
-
-    .empty {
-      color: #7b8a80;
-      line-height: 1.9;
-    }
-
-    @media (max-width: 600px) {
-      .info-grid { grid-template-columns: 1fr; }
-      .card { padding: 20px; }
-      th, td { padding: 10px; }
-    }
-  
-/* Gene Functional Overview */
-.gene-overview-header {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  background: #eaf3ec;
-  border: 1px solid #d4e5d8;
-  border-left: 5px solid #247a4b;
-  border-radius: 10px;
-  padding: 14px 22px;
-  text-align: left;
-  margin: 16px 0 20px;
-}
-
-.gene-overview-label {
-  color: #528064;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-}
-
-.gene-overview-header h3 {
-  color: #247a4b;
-  font-size: 23px;
-  margin: 4px 0;
-}
-
-.gene-overview-header p {
-  color: #617568;
-  margin: 0;
-  font-size: 13px;
-}
-
-.gene-annotation-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.35fr 1fr;
-  gap: 16px;
-  align-items: stretch;
-}
-
-.annotation-panel {
-  position: relative;
-  min-width: 0;
-  padding: 20px;
-  border-radius: 12px;
-  border: 1px solid #e3e9e4;
-  background: #ffffff;
-}
-
-.annotation-panel h3 {
-  font-size: 17px;
-  margin: 0 0 6px;
-  color: #34483b;
-}
-
-.annotation-description {
-  color: #849188;
-  font-size: 12px;
-  margin: 0 0 16px;
-}
-
-.annotation-count {
-  display: inline-block;
-  color: #617568;
-  background: #f0f4f1;
-  padding: 3px 9px;
-  border-radius: 12px;
-  font-size: 12px;
-  margin-bottom: 12px;
-}
-
-.domain-panel {
-  border-top: 4px solid #d6a04c;
-}
-
-.go-panel {
-  border-top: 4px solid #78a6d5;
-}
-
-.transcript-panel {
-  border-top: 4px solid #a18acb;
-}
-
-.go-category {
-  padding: 12px 0;
-  border-top: 1px solid #edf0ed;
-}
-
-.go-category h4 {
-  color: #426e96;
-  font-size: 13px;
-  margin: 0 0 10px;
-}
-
-.annotation-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-.go-panel .annotation-list {
-  max-height: 180px;
-  overflow-y: auto;
-  padding-right: 5px;
-}
-
-.annotation-list li {
-  background: #f7f9f7;
-  border-radius: 7px;
-  padding: 10px;
-  margin: 7px 0;
-  overflow-wrap: anywhere;
-  font-size: 13px;
-  color: #405247;
-}
-
-.annotation-term-id {
-  display: block;
-  color: #829087;
-  font-size: 11px;
-  margin-top: 4px;
-}
-
-.annotation-empty {
-  color: #9aa49d !important;
-  font-style: italic;
-  background: transparent !important;
-}
-
-@media (max-width: 760px) {
-  .gene-annotation-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* Fixed-height annotation cards with independent scrolling */
-.gene-annotation-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.35fr 1fr;
-  gap: 16px;
-  align-items: stretch;
-}
-
-.gene-annotation-grid .annotation-panel {
-  height: 420px;
-  min-height: 0;
-  overflow-y: auto;
-  scrollbar-width: thin;
-  scrollbar-color: #cbd9cf transparent;
-}
-
-.gene-annotation-grid .go-panel .annotation-list {
-  max-height: none;
-  overflow: visible;
-}
-
-@media (max-width: 760px) {
-  .gene-annotation-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .gene-annotation-grid .annotation-panel {
-    height: auto;
-    max-height: 420px;
-  }
-}
-  </style>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/maizegene-favicon-32.png">
 
 <link rel="stylesheet" href="responsive.css">
 <link rel="stylesheet" href="site-nav.css">
-<script src="https://unpkg.com/cytoscape@3.31.0/dist/cytoscape.min.js"></script>   
+<link rel="stylesheet" href="functional-pages.css">
+<link rel="stylesheet" href="gene-detail.css">
 
 </head>
 
-<body>
+<body class="function-page">
 
 <header class="home-header has-mobile-menu">
   <a class="home-brand" href="index.html">
-    <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
-    MaizeGene
+    <img class="brand-wordmark" src="assets/brand/maizegene-wordmark.png" alt="MaizeGene" width="2048" height="682">
   </a>
   <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
     aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
@@ -327,11 +33,11 @@
   </nav>
 </header>
 
-<main class="container">
+<main class="container gene-detail">
 
   <a href="search.html" class="back">← Back to Gene Search</a>
 
-  <section class="card">
+  <section class="card gene-profile">
     <span class="tag">Gene Details</span>
     <h1 id="geneTitle">	Gene Details</h1>
     <p>Maize Gene Functional Dictionary / Gene Profile</p>
@@ -343,7 +49,7 @@
   </section>
 
   <section class="card">
-    <h2>🧬 	Basic Information</h2>
+    <h2>Basic Information</h2>
 
     <div class="info-grid">
       <div>
@@ -369,23 +75,26 @@
   </section>
 
   <section class="card">
-    <h2>🔬 Functional Annotations</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>Annotation Type</th>
-          <th>Annotation Details</th>
-          <th>Status</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td colspan="3">No annotations loaded. Select a gene and connect to the gene data service to view annotations.</td></tr>
-      </tbody>
-    </table>
+    <h2 id="functional-annotations">Functional Annotations</h2>
+
+    <div class="gene-table-scroll" role="region" aria-labelledby="functional-annotations" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th>Annotation Type</th>
+            <th>Annotation Details</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td colspan="3">No annotations loaded. Select a gene and connect to the gene data service to view annotations.</td></tr>
+        </tbody>
+      </table>
+    </div>
   </section>
     
 <section class="card" id="networkCard">
-  <h2>🧬 Gene Functional Overview</h2>
+  <h2>Gene Functional Overview</h2>
 
   <p class="network-intro">
     Functional annotations associated with the target maize gene.
@@ -454,7 +163,7 @@
 
 <!-- Pan-genome Associations -->
 <section class="card" id="panGenomeCard">
-  <h2>🌽 Pan-genome Associations</h2>
+  <h2>Pan-genome Associations</h2>
 
   <p>
     Pan-gene families and their members across
@@ -473,7 +182,7 @@
 
 <!-- Orthologous Genes -->
 <section class="card" id="orthologCard">
-  <h2>🧬 Orthologous Genes</h2>
+  <h2>Orthologous Genes</h2>
 
   <p>
     Orthologous genes identified across
@@ -494,7 +203,7 @@
     <p><a href="blast.html">Open BLAST</a> to search with a DNA or protein sequence.</p>
   </section>
   <section class="card">
-    <h2>🌱 Associated Traits</h2>
+    <h2>Associated Traits</h2>
     <p class="empty">
   Gene–trait association data have not yet been integrated.
   Associated traits and supporting evidence will be displayed
@@ -505,9 +214,9 @@
 
   
 <section class="card" aria-labelledby="literatureHeading">
-  <h2 id="literatureHeading">📚 Literature and Evidence Sources</h2>
+  <h2 id="literatureHeading">Literature and Evidence Sources</h2>
 
-  <p id="literatureStatus" role="status">
+  <p id="literatureStatus" class="empty" role="status">
     Waiting for gene details…
   </p>
 
@@ -559,12 +268,8 @@
     </button>
   </div>
 </section>
-
-
-  </section>
-
 </main>
-<script src="gene-homology.js"></script>
+<script src="gene-homology.js?v=2"></script>
 <script src="gene-literature.js"></script>
 
 <script>
@@ -894,16 +599,18 @@ async function loadGene() {
     section.className = "card";
 
     const heading = document.createElement("h2");
-    heading.textContent = "🧬 Transcripts";
+    heading.textContent = "Transcripts";
     section.appendChild(heading);
 
     if (!data.transcripts?.length) {
       const p = document.createElement("p");
+      p.className = "empty";
       p.textContent = "No transcript annotation available.";
       section.appendChild(p);
     } else {
       for (const transcript of data.transcripts) {
         const p = document.createElement("p");
+        p.className = "transcript-record";
         p.textContent =
           transcript.transcript_id + " · " +
           (transcript.chromosome || "—") + ":" +
