@@ -1,0 +1,213 @@
+.gene-detail .back {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-weight: 650;
+}
+
+.gene-detail :is(h1, h2, h3, h4) { overflow-wrap: anywhere; }
+.gene-detail :is(h3, h4) { margin: 0 0 6px; color: var(--ink); line-height: 1.35; }
+.gene-detail h3 { font-size: 1rem; }
+.gene-detail h4 { font-size: .9rem; }
+.gene-detail .card > p { margin: 8px 0 0; }
+.gene-detail .card > .warning { margin-bottom: 0; }
+
+.gene-profile .tag { margin-bottom: 10px; }
+.gene-profile > p, .gene-detail .network-intro { color: var(--muted); }
+
+.gene-detail .info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.gene-detail .info-grid > div,
+.gene-detail .gene-overview-header {
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--sage);
+  overflow-wrap: anywhere;
+}
+
+.gene-detail .label,
+.gene-detail .annotation-description,
+.gene-detail .annotation-term-id,
+.gene-detail .gene-pager span { color: var(--muted); font-size: .875rem; }
+.gene-detail .value { margin-top: 3px; font-weight: 650; }
+
+.gene-detail .gene-table-scroll {
+  overflow: auto;
+  margin-top: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.gene-detail table {
+  display: table;
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  white-space: normal;
+}
+
+.gene-detail :is(th, td) {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.gene-detail tbody tr:last-child td { border-bottom: 0; }
+
+.gene-detail :is(.gene-detail-nav, .gene-pager, .gene-filter) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 14px 0;
+}
+
+.gene-detail .gene-detail-nav {
+  margin-top: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.gene-detail .gene-detail-nav a {
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: var(--sage);
+  font-size: .875rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.gene-detail .gene-detail-nav a:hover { text-decoration: underline; }
+.gene-detail .gene-export-button { margin-left: auto; }
+.gene-detail .gene-detail-nav [role="status"] { flex-basis: 100%; }
+.gene-detail .gene-filter input { flex: 1 1 12rem; }
+.gene-detail .gene-filter label { font-weight: 650; }
+
+.gene-detail :is(.gene-action-button, .gene-filter button, .gene-pager button, .literature-group button) {
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--sage);
+  color: var(--green);
+  font: 650 .875rem/1.4 "Segoe UI", system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.gene-detail :is(.gene-action-button, .gene-filter button) {
+  border-color: var(--green);
+  background: var(--green);
+  color: #fff;
+}
+
+.gene-detail :is(.gene-action-button, .gene-filter button, .gene-pager button, .literature-group button):hover:not(:disabled) {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+.gene-detail button:disabled { opacity: .55; cursor: default; }
+
+.gene-detail .gene-overview-header { margin: 14px 0; }
+.gene-detail .gene-overview-header :is(h3, p) { margin: 2px 0 0; }
+.gene-detail .gene-overview-label { color: var(--green); font-size: .75rem; font-weight: 700; }
+
+.gene-detail .gene-annotation-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 12px;
+}
+
+.gene-detail .annotation-panel {
+  min-width: 0;
+  max-height: 420px;
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.gene-detail .annotation-description { margin: 0 0 8px; }
+.gene-detail .annotation-count {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 20px;
+  background: var(--sage);
+  color: var(--green);
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.gene-detail :is(.go-category, #literatureGroups .literature-group) {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.gene-detail :is(.annotation-list, .paper-list) { list-style: none; margin: 8px 0 0; padding: 0; }
+.gene-detail :is(.annotation-list > li, .paper-list > li, .transcript-record) {
+  margin: 6px 0 0;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+
+.gene-detail #orthologResults .annotation-list > li {
+  margin: 0;
+  padding: 8px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.gene-detail #orthologResults .annotation-list > li + li {
+  border-top: 1px solid var(--line);
+}
+
+.gene-detail .annotation-term-id { display: block; margin-top: 3px; }
+.gene-detail .paper-list p { margin: 6px 0; }
+.gene-detail .paper-list summary { color: var(--green); font-weight: 650; cursor: pointer; }
+
+.gene-detail :is(.empty, .annotation-list > .annotation-empty, .card [role="status"]):not(:empty) {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--sage);
+  color: var(--muted);
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+}
+
+.gene-detail :is(
+  #orthologStatus,
+  [aria-labelledby="sequence-tools-title"] + .card > .empty,
+  [aria-labelledby="literatureHeading"] :is(.empty, [role="status"])
+):not(:empty) {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.gene-detail [role="status"]:empty { margin: 0; }
+
+@media (max-width: 760px) {
+  .gene-detail .gene-annotation-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .gene-detail .info-grid { grid-template-columns: minmax(0, 1fr); }
+  .gene-detail .gene-export-button { width: 100%; margin-left: 0; }
+}

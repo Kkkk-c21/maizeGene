@@ -1,63 +1,15 @@
 <!DOCTYPE html>
 	<html lang="en">
-<script src="https://unpkg.com/cytoscape@3.31.0/dist/cytoscape.min.js"></script>   
 <head>
+  <script src="https://unpkg.com/cytoscape@3.31.0/dist/cytoscape.min.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gene Details - MaizeGene</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/maizegene-favicon-32.png">
   <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: "Microsoft YaHei", Arial, sans-serif;
-      background: #f5f8f4;
-      color: #25382b;
-    }
-
-    a {
-      color: #287a48;
-      text-decoration: none;
-    }
-
-    .container {
-      max-width: 1100px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-
     .back {
       display: inline-block;
       margin-bottom: 22px;
-    }
-
-    .card {
-      background: white;
-      border-radius: 14px;
-      padding: 28px;
-      margin-bottom: 22px;
-      box-shadow: 0 4px 16px #00000008;
-    }
-
-    h1 { margin: 12px 0; }
-    h2 { font-size: 20px; color: #287a48; }
-
-    .tag {
-      display: inline-block;
-      background: #e4f3e8;
-      color: #287a48;
-      padding: 7px 12px;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-
-    .warning {
-      background: #fff5df;
-      border-left: 4px solid #d6a14b;
-      padding: 15px;
-      border-radius: 6px;
-      margin-top: 20px;
-      line-height: 1.8;
     }
 
     .info-grid {
@@ -67,7 +19,7 @@
     }
 
     .label {
-      color: #859188;
+      color: var(--muted);
       font-size: 14px;
       margin-bottom: 7px;
     }
@@ -86,34 +38,31 @@
     th, td {
       padding: 15px;
       text-align: left;
-      border-bottom: 1px solid #e9eee9;
+      border-bottom: 1px solid var(--line);
     }
 
-    th { background: #f0f7f1; }
-
     .empty {
-      color: #7b8a80;
+      color: var(--muted);
       line-height: 1.9;
     }
 
     @media (max-width: 600px) {
       .info-grid { grid-template-columns: 1fr; }
-      .card { padding: 20px; }
       th, td { padding: 10px; }
     }
   </style>
 
 <link rel="stylesheet" href="responsive.css">
 <link rel="stylesheet" href="site-nav.css">
+<link rel="stylesheet" href="functional-pages.css">
 
 </head>
 
-<body>
+<body class="function-page">
 
 <header class="home-header has-mobile-menu">
   <a class="home-brand" href="index.html">
-    <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
-    MaizeGene
+    <img class="brand-wordmark" src="assets/brand/maizegene-wordmark.png" alt="MaizeGene" width="2048" height="682">
   </a>
   <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
     aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
@@ -131,10 +80,10 @@
 
 <main class="container">
 
-  <a href="index.html" class="back">鈫?Back to Gene Search</a>
+  <a href="search.html" class="back">← Back to Gene Search</a>
 
   <section class="card">
-    <span class="tag">Gene Details 路 Demonstration</span>
+    <span class="tag">Gene Details · Demonstration</span>
     <h1 id="geneTitle">	Gene Details</h1>
     <p>Maize Gene Functional Dictionary / Gene Profile</p>
  
@@ -148,17 +97,17 @@
   </section>
 
   <section class="card">
-    <h2>馃К 	Basic Information</h2>
+    <h2>Basic Information</h2>
 
     <div class="info-grid">
       <div>
         <div class="label">Gene ID</div>
-        <div class="value" id="geneId">鈥?/div>
+        <div class="value" id="geneId">—</div>
       </div>
 
       <div>
         <div class="label">Species</div>
-        <div class="value">Maize锛圸ea mays锛?/div>
+        <div class="value">Maize (Zea mays)</div>
       </div>
 
       <div>
@@ -174,7 +123,7 @@
   </section>
 
   <section class="card">
-    <h2>馃敩 Functional Annotations</h2>
+    <h2>Functional Annotations</h2>
     <table>
       <thead>
         <tr>
@@ -203,7 +152,7 @@
     </table>
   </section>
     <section class="card" id="networkCard">
-    <h2>馃暩锔?Gene Relationship Network</h2>
+    <h2>Gene Relationship Network</h2>
     <p>
       Interactive visualization of gene-associated annotations.
     </p>
@@ -254,9 +203,9 @@
   </section>
 
   <section class="card">
-    <h2>馃尡 Associated Traits</h2>
+    <h2>Associated Traits</h2>
     <p class="empty">
-  Gene鈥搕rait association data have not yet been integrated.
+  Gene–trait association data have not yet been integrated.
   Associated traits and supporting evidence will be displayed
   here once validated data become available.
 </p>
@@ -265,10 +214,10 @@
 
   
 <section class="card" aria-labelledby="literatureHeading">
-  <h2 id="literatureHeading">馃摎 Literature and Evidence Sources</h2>
+  <h2 id="literatureHeading">Literature and Evidence Sources</h2>
 
   <p id="literatureStatus" role="status">
-    Waiting for gene details鈥?  </p>
+    Waiting for gene details…</p>
 
   <div id="literatureGroups" hidden>
 
@@ -335,7 +284,7 @@ function addRow(tbody, type, detail, source) {
 
   for (const value of [type, detail, source]) {
     const td = document.createElement("td");
-    td.textContent = value || "鈥?;
+    td.textContent = value || "—";
     tr.appendChild(td);
   }
 
@@ -609,7 +558,7 @@ async function loadGene() {
     const gene = data.gene;
     renderGeneNetwork(gene, data);
 
-    // 鍩哄洜鍩烘湰淇℃伅
+    // Basic gene information
     title.textContent = gene.symbol
       ? gene.symbol + " (" + gene.gene_id + ")"
       : gene.gene_id;
@@ -618,17 +567,17 @@ async function loadGene() {
     document.title = gene.gene_id + " | MaizeGene";
 
     const values = document.querySelectorAll(".info-grid .value");
-    values[1].textContent = gene.species || "鈥?;
-    values[2].textContent = gene.symbol || gene.aliases || "鈥?;
-    values[3].textContent = gene.assembly || "鈥?;
+    values[1].textContent = gene.species || "—";
+    values[2].textContent = gene.symbol || gene.aliases || "—";
+    values[3].textContent = gene.assembly || "—";
 
-    // 娉ㄩ噴鏉ユ簮璇存槑
+    // Annotation provenance
     document.querySelector(".warning").textContent =
       "Real annotations from MaizeGDB. " +
       "Database annotations do not necessarily represent " +
       "experimentally validated gene functions.";
 
-    // GO 鍜岃泲鐧界粨鏋勫煙
+    // GO terms and protein domains
     const tbody = document.querySelector("table tbody");
     tbody.replaceChildren();
 
@@ -647,16 +596,16 @@ async function loadGene() {
       addRow(
         tbody,
         "Protein domain: " + domain.domain_id,
-        domain.name + " (" + (domain.signature_id || "鈥?) + ")",
+        domain.name + " (" + (domain.signature_id || "—") + ")",
         domain.source_id
       );
     }
 
-    // 杞綍鏈俊鎭?    const section = document.createElement("section");
+    const section = document.createElement("section");
     section.className = "card";
 
     const heading = document.createElement("h2");
-    heading.textContent = "馃К Transcripts";
+    heading.textContent = "Transcripts";
     section.appendChild(heading);
 
     if (!data.transcripts?.length) {
@@ -667,8 +616,8 @@ async function loadGene() {
       for (const transcript of data.transcripts) {
         const p = document.createElement("p");
         p.textContent =
-          transcript.transcript_id + " 路 " +
-          (transcript.chromosome || "鈥?) + ":" +
+          transcript.transcript_id + " · " +
+          (transcript.chromosome || "—") + ":" +
           transcript.start + "-" + transcript.end;
 
         section.appendChild(p);

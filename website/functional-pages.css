@@ -1,0 +1,134 @@
+/* Shared visual defaults for the functional pages. */
+.function-page {
+  --ink: #173d2a;
+  --green: #246b42;
+  --muted: #4b5f54;
+  --line: #dbe8de;
+  --paper: #fdfcf8;
+  --sage: #eaf5e9;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.55 "Segoe UI", system-ui, sans-serif;
+}
+
+.function-page,
+.function-page * { box-sizing: border-box; }
+
+.function-page > main {
+  width: 100%;
+  max-width: 1120px;
+  margin: clamp(24px, 3.5vw, 48px) auto;
+  padding-inline: clamp(20px, 3vw, 42px);
+}
+
+.function-page main h1 {
+  margin: 0 0 12px;
+  color: var(--ink);
+  font: 500 clamp(2rem, 4vw, 3rem)/1.12 Georgia, "Times New Roman", serif;
+  letter-spacing: -.035em;
+}
+
+.function-page main h2 {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+.function-page main a { color: var(--green); text-underline-offset: 3px; }
+.function-page :is(.subtitle, .muted, .empty, .meta, .status) { color: var(--muted); }
+.function-page .subtitle { max-width: 65ch; margin: 0 0 22px; }
+
+.function-page main :is(.card, .panel, .paper, .chat) {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.function-page main :is(.card, .panel, .paper) {
+  margin-block: 16px;
+  padding: clamp(16px, 2.5vw, 26px);
+}
+
+.function-page main :is(.search-box, .search) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.function-page main :is(input, select, textarea) {
+  min-width: 0;
+  max-width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.function-page main :is(.search-box, .search) input { flex: 1; }
+
+.function-page main :is(.search-box > button, .search > button, .input-area > button, .ranking-pagination button, a.button-link) {
+  padding: 10px 20px;
+  border: 1px solid var(--green);
+  border-radius: 8px;
+  background: var(--green);
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.function-page main :is(.search-box > button, .search > button, .input-area > button, .ranking-pagination button, a.button-link):hover:not(:disabled) {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.function-page .button-link { display: inline-block; margin-top: 8px; }
+
+.function-page main :focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.function-page .search-example { color: var(--muted); }
+.function-page .search-example button {
+  border: 0;
+  border-radius: 20px;
+  padding: 3px 12px;
+  background: var(--sage);
+  color: var(--green);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.function-page .tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: var(--sage);
+  color: var(--green);
+  font-size: .875rem;
+}
+
+.function-page main :is(.notice, .warning, .note) {
+  margin-block: 16px;
+  padding: 12px 16px;
+  border-left: 3px solid #d6a14b;
+  border-radius: 8px;
+  background: #fff5df;
+  color: #694d20;
+  overflow-wrap: anywhere;
+}
+
+.function-page main :is(th, td) { border-bottom-color: var(--line); }
+.function-page main th { background: var(--sage); color: var(--ink); }
+
+@media (max-width: 600px) {
+  .function-page main h1 { font-size: clamp(1.75rem, 7vw, 2.125rem); }
+}

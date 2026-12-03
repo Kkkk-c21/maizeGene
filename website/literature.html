@@ -5,41 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Literature Search | MaizeGene</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/maizegene-favicon-32.png">
   <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: #f5f8f4;
-      color: #26382b;
-      font-family: "Microsoft YaHei", Arial, sans-serif;
-    }
-
-    a { color: #287a48; text-decoration: none; }
-
-    main {
-      max-width: 1100px;
-      margin: 45px auto;
-      padding: 0 20px;
-    }
-
-    h1 { font-size: 34px; }
-
-    .subtitle {
-      color: #718077;
-      line-height: 1.8;
-    }
-
-    .panel, .paper {
-      background: white;
-      border-radius: 14px;
-      padding: 26px;
-      margin-top: 20px;
-      box-shadow: 0 4px 16px #00000009;
-    }
-
     .upload {
-      background: #edf6ee;
+      background: var(--sage);
       border: 1px dashed #82b895;
       border-radius: 12px;
       padding: 22px;
@@ -52,34 +21,19 @@
       max-width: 100%;
     }
 
-    .search {
-      display: flex;
-      gap: 10px;
-    }
-
-    #keyword {
-      flex: 1;
-      min-width: 0;
-      border: 1px solid #dce8df;
-      border-radius: 8px;
-      padding: 15px;
-      font-size: 16px;
-    }
-
-    button {
-      border: none;
-      background: #287a48;
-      color: white;
-      padding: 0 24px;
-      border-radius: 8px;
+    input[type="file"]::file-selector-button {
+      margin-right: 8px;
+      padding: 6px 10px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--sage);
+      color: var(--green);
+      font: inherit;
       cursor: pointer;
-      font-size: 15px;
     }
-
-    button:hover { background: #1d6037; }
 
     .status {
-      color: #718077;
+      color: var(--muted);
       margin: 22px 0;
       line-height: 1.8;
     }
@@ -90,23 +44,14 @@
       line-height: 1.5;
     }
 
-    .tag {
-      display: inline-block;
-      color: #287a48;
-      background: #e5f3e8;
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 13px;
-    }
-
     .meta {
-      color: #7b8a80;
+      color: var(--muted);
       font-size: 14px;
       overflow-wrap: anywhere;
     }
 
     .abstract {
-      color: #536358;
+      color: var(--muted);
       line-height: 1.9;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
@@ -118,34 +63,22 @@
       font-weight: bold;
     }
 
-    .note {
-      margin-top: 20px;
-      color: #80632d;
-      background: #fff6df;
-      padding: 15px;
-      border-radius: 8px;
-      line-height: 1.8;
-    }
-
     @media (max-width: 600px) {
-      h1 { font-size: 27px; }
-      .panel, .paper { padding: 18px; }
       .search { flex-direction: column; }
-      button { padding: 13px; }
     }
   </style>
 
 <link rel="stylesheet" href="responsive.css">
 <link rel="stylesheet" href="site-nav.css">
+<link rel="stylesheet" href="functional-pages.css">
 
 </head>
 
-<body>
+<body class="function-page">
 
 <header class="home-header has-mobile-menu">
   <a class="home-brand" href="index.html">
-    <span class="brand-mark"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20v-6M12 15C6 15 4 11 4 6c5 0 8 3 8 8m0 2c0-5 3-9 8-10 0 6-2 10-8 10Z"/></svg></span>
-    MaizeGene
+    <img class="brand-wordmark" src="assets/brand/maizegene-wordmark.png" alt="MaizeGene" width="2048" height="682">
   </a>
   <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu"
     aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
@@ -163,7 +96,7 @@
 
 <main>
 
-  <h1>📚 Maize Scientific Literature Search</h1>
+  <h1>Maize Scientific Literature Search</h1>
   <p class="subtitle">
     Search maize-related scientific literature and examine article titles, abstracts, and original publication sources.
   </p>
